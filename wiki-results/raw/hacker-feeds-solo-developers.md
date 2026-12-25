@@ -1,6 +1,6 @@
 # Hacker Feeds Outcomes - Solo Developers
 
-Generated on: 2026-04-28 07:11:52 UTC
+Generated on: 2026-12-25 06:25:45 UTC
 
 Runtime note: executed with NODE_OPTIONS=--require /tmp/hf-polyfill.js
 
@@ -23,128 +23,16 @@ echo '[info] Product Hunt skipped: HF_PRODUCTHUNT_TOKEN is not set' ; node bin/m
   "language": "typescript",
   "items": [
     {
-      "author": "zilliztech",
-      "repo": "claude-context",
-      "avatar": "https://github.com/zilliztech.png",
-      "repo_link": "https://github.com/zilliztech/claude-context",
-      "desc": "Code search MCP for Claude Code. Make entire codebase the context for any coding agent.",
+      "author": "Leonxlnx",
+      "repo": "cinetic",
+      "avatar": "https://github.com/Leonxlnx.png",
+      "repo_link": "https://github.com/Leonxlnx/cinetic",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "lang": "TypeScript",
       "languageColor": "#3178c6",
       "stars": 0,
-      "forks": 750,
-      "added_stars": 3725,
-      "builtBy": [
-        {
-          "username": "zc277584121",
-          "href": "https://github.com/zc277584121",
-          "avatar": "https://avatars.githubusercontent.com/u/17022025"
-        },
-        {
-          "username": "Shawnzheng011019",
-          "href": "https://github.com/Shawnzheng011019",
-          "avatar": "https://avatars.githubusercontent.com/u/88486803"
-        },
-        {
-          "username": "codingjaguar",
-          "href": "https://github.com/codingjaguar",
-          "avatar": "https://avatars.githubusercontent.com/u/7064054"
-        },
-        {
-          "username": "mvanhorn",
-          "href": "https://github.com/mvanhorn",
-          "avatar": "https://avatars.githubusercontent.com/u/455140"
-        },
-        {
-          "username": "jaxkodex",
-          "href": "https://github.com/jaxkodex",
-          "avatar": "https://avatars.githubusercontent.com/u/2271391"
-        }
-      ]
-    },
-    {
-      "author": "mksglu",
-      "repo": "context-mode",
-      "avatar": "https://github.com/mksglu.png",
-      "repo_link": "https://github.com/mksglu/context-mode",
-      "desc": "Context window optimization for AI coding agents. Sandboxes tool output, 98% reduction. 14 platforms",
-      "lang": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 0,
-      "forks": 743,
-      "added_stars": 2346,
-      "builtBy": [
-        {
-          "username": "mksglu",
-          "href": "https://github.com/mksglu",
-          "avatar": "https://avatars.githubusercontent.com/u/6067714"
-        },
-        {
-          "username": "claude",
-          "href": "https://github.com/claude",
-          "avatar": "https://avatars.githubusercontent.com/u/81847"
-        },
-        {
-          "username": "ipedro",
-          "href": "https://github.com/ipedro",
-          "avatar": "https://avatars.githubusercontent.com/u/380338"
-        },
-        {
-          "username": "rjkaes",
-          "href": "https://github.com/rjkaes",
-          "avatar": "https://avatars.githubusercontent.com/u/128173"
-        }
-      ]
-    },
-    {
-      "author": "thunderbird",
-      "repo": "thunderbolt",
-      "avatar": "https://github.com/thunderbird.png",
-      "repo_link": "https://github.com/thunderbird/thunderbolt",
-      "desc": "AI You Control: Choose your models. Own your data. Eliminate vendor lock-in.",
-      "lang": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 0,
-      "forks": 281,
-      "added_stars": 1675,
-      "builtBy": [
-        {
-          "username": "cjroth",
-          "href": "https://github.com/cjroth",
-          "avatar": "https://avatars.githubusercontent.com/u/582130"
-        },
-        {
-          "username": "raivieiraadriano92",
-          "href": "https://github.com/raivieiraadriano92",
-          "avatar": "https://avatars.githubusercontent.com/u/14861463"
-        },
-        {
-          "username": "ital0",
-          "href": "https://github.com/ital0",
-          "avatar": "https://avatars.githubusercontent.com/u/5700402"
-        },
-        {
-          "username": "darkbanjo",
-          "href": "https://github.com/darkbanjo",
-          "avatar": "https://avatars.githubusercontent.com/u/75756250"
-        },
-        {
-          "username": "arienemaiara",
-          "href": "https://github.com/arienemaiara",
-          "avatar": "https://avatars.githubusercontent.com/u/5312296"
-        }
-      ]
-    },
-    {
-      "author": "multica-ai",
-      "repo": "multica",
-      "avatar": "https://github.com/multica-ai.png",
-      "repo_link": "https://github.com/multica-ai/multica",
-      "desc": "The open-source managed agents platform. Turn coding agents into real teammates — assign tasks, track progress, compound skills.",
-      "lang": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 0,
-      "forks": 2700,
-      "added_stars": 4532,
+      "forks": 780,
+      "added_stars": 9476,
       "builtBy": [
         {
           "username": "claude",
@@ -152,63 +40,403 @@ echo '[info] Product Hunt skipped: HF_PRODUCTHUNT_TOKEN is not set' ; node bin/m
           "avatar": "https://avatars.githubusercontent.com/u/81847"
         },
         {
-          "username": "forrestchang",
-          "href": "https://github.com/forrestchang",
-          "avatar": "https://avatars.githubusercontent.com/u/7857126"
+          "username": "Leonxlnx",
+          "href": "https://github.com/Leonxlnx",
+          "avatar": "https://avatars.githubusercontent.com/u/219127460"
         },
         {
-          "username": "NevilleQingNY",
-          "href": "https://github.com/NevilleQingNY",
-          "avatar": "https://avatars.githubusercontent.com/u/145280634"
+          "username": "ThomasKirst",
+          "href": "https://github.com/ThomasKirst",
+          "avatar": "https://avatars.githubusercontent.com/u/4458383"
         },
         {
-          "username": "Bohan-J",
-          "href": "https://github.com/Bohan-J",
-          "avatar": "https://avatars.githubusercontent.com/u/52446949"
-        },
-        {
-          "username": "ldnvnbl",
-          "href": "https://github.com/ldnvnbl",
-          "avatar": "https://avatars.githubusercontent.com/u/3798479"
+          "username": "mogheess",
+          "href": "https://github.com/mogheess",
+          "avatar": "https://avatars.githubusercontent.com/u/49838847"
         }
       ]
     },
     {
-      "author": "langfuse",
-      "repo": "langfuse",
-      "avatar": "https://github.com/langfuse.png",
-      "repo_link": "https://github.com/langfuse/langfuse",
-      "desc": "🪢 Open source LLM engineering platform: LLM Observability, metrics, evals, prompt management, playground, datasets. Integrates with OpenTelemetry, Langchain, OpenAI SDK, LiteLLM, and more. 🍊YC W23",
+      "author": "immich-app",
+      "repo": "immich",
+      "avatar": "https://github.com/immich-app.png",
+      "repo_link": "https://github.com/immich-app/immich",
+      "desc": "High performance self-hosted photo and video management solution.",
       "lang": "TypeScript",
       "languageColor": "#3178c6",
       "stars": 0,
-      "forks": 2652,
-      "added_stars": 987,
+      "forks": 8075,
+      "added_stars": 2210,
       "builtBy": [
         {
-          "username": "marcklingen",
-          "href": "https://github.com/marcklingen",
-          "avatar": "https://avatars.githubusercontent.com/u/2834609"
+          "username": "alextran1502",
+          "href": "https://github.com/alextran1502",
+          "avatar": "https://avatars.githubusercontent.com/u/27055614"
         },
         {
-          "username": "maxdeichmann",
-          "href": "https://github.com/maxdeichmann",
-          "avatar": "https://avatars.githubusercontent.com/u/17686849"
+          "username": "jrasm91",
+          "href": "https://github.com/jrasm91",
+          "avatar": "https://avatars.githubusercontent.com/u/4334196"
         },
         {
-          "username": "Steffen911",
-          "href": "https://github.com/Steffen911",
-          "avatar": "https://avatars.githubusercontent.com/u/14163614"
+          "username": "danieldietzler",
+          "href": "https://github.com/danieldietzler",
+          "avatar": "https://avatars.githubusercontent.com/u/36593685"
         },
         {
-          "username": "marliessophie",
-          "href": "https://github.com/marliessophie",
-          "avatar": "https://avatars.githubusercontent.com/u/74332854"
+          "username": "mertalev",
+          "href": "https://github.com/mertalev",
+          "avatar": "https://avatars.githubusercontent.com/u/101130780"
+        }
+      ]
+    },
+    {
+      "author": "stablyai",
+      "repo": "orca",
+      "avatar": "https://github.com/stablyai.png",
+      "repo_link": "https://github.com/stablyai/orca",
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "lang": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 0,
+      "forks": 13753,
+      "added_stars": 19389,
+      "builtBy": [
+        {
+          "username": "nwparker",
+          "href": "https://github.com/nwparker",
+          "avatar": "https://avatars.githubusercontent.com/u/4138956"
         },
         {
-          "username": "nimarb",
-          "href": "https://github.com/nimarb",
-          "avatar": "https://avatars.githubusercontent.com/u/246059"
+          "username": "brennanb2025",
+          "href": "https://github.com/brennanb2025",
+          "avatar": "https://avatars.githubusercontent.com/u/79079362"
+        },
+        {
+          "username": "AmethystLiang",
+          "href": "https://github.com/AmethystLiang",
+          "avatar": "https://avatars.githubusercontent.com/u/6427696"
+        },
+        {
+          "username": "Jinwoo-H",
+          "href": "https://github.com/Jinwoo-H",
+          "avatar": "https://avatars.githubusercontent.com/u/73622457"
+        },
+        {
+          "username": "OrcaWin",
+          "href": "https://github.com/OrcaWin",
+          "avatar": "https://avatars.githubusercontent.com/u/293788423"
+        }
+      ]
+    },
+    {
+      "author": "vitejs",
+      "repo": "vite",
+      "avatar": "https://github.com/vitejs.png",
+      "repo_link": "https://github.com/vitejs/vite",
+      "desc": "Next generation frontend tooling. It's fast!",
+      "lang": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 0,
+      "forks": 9336,
+      "added_stars": 576,
+      "builtBy": [
+        {
+          "username": "sapphi-red",
+          "href": "https://github.com/sapphi-red",
+          "avatar": "https://avatars.githubusercontent.com/u/49056869"
+        },
+        {
+          "username": "yyx990803",
+          "href": "https://github.com/yyx990803",
+          "avatar": "https://avatars.githubusercontent.com/u/499550"
+        },
+        {
+          "username": "patak-cat",
+          "href": "https://github.com/patak-cat",
+          "avatar": "https://avatars.githubusercontent.com/u/583075"
+        },
+        {
+          "username": "bluwy",
+          "href": "https://github.com/bluwy",
+          "avatar": "https://avatars.githubusercontent.com/u/34116392"
+        }
+      ]
+    },
+    {
+      "author": "CodebuffAI",
+      "repo": "freebuff",
+      "avatar": "https://github.com/CodebuffAI.png",
+      "repo_link": "https://github.com/CodebuffAI/freebuff",
+      "desc": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
+      "lang": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 0,
+      "forks": 1662,
+      "added_stars": 330,
+      "builtBy": [
+        {
+          "username": "jahooma",
+          "href": "https://github.com/jahooma",
+          "avatar": "https://avatars.githubusercontent.com/u/1593821"
+        },
+        {
+          "username": "brandonkachen",
+          "href": "https://github.com/brandonkachen",
+          "avatar": "https://avatars.githubusercontent.com/u/9735006"
+        },
+        {
+          "username": "charleslien",
+          "href": "https://github.com/charleslien",
+          "avatar": "https://avatars.githubusercontent.com/u/26100741"
+        },
+        {
+          "username": "venkr",
+          "href": "https://github.com/venkr",
+          "avatar": "https://avatars.githubusercontent.com/u/21302375"
+        }
+      ]
+    },
+    {
+      "author": "ant-design",
+      "repo": "ant-design",
+      "avatar": "https://github.com/ant-design.png",
+      "repo_link": "https://github.com/ant-design/ant-design",
+      "desc": "An enterprise-class UI design language and React UI library",
+      "lang": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 0,
+      "forks": 54612,
+      "added_stars": 145,
+      "builtBy": [
+        {
+          "username": "afc163",
+          "href": "https://github.com/afc163",
+          "avatar": "https://avatars.githubusercontent.com/u/507615"
+        },
+        {
+          "username": "zombieJ",
+          "href": "https://github.com/zombieJ",
+          "avatar": "https://avatars.githubusercontent.com/u/5378891"
+        },
+        {
+          "username": "li-jia-nan",
+          "href": "https://github.com/li-jia-nan",
+          "avatar": "https://avatars.githubusercontent.com/u/49217418"
+        },
+        {
+          "username": "MadCcc",
+          "href": "https://github.com/MadCcc",
+          "avatar": "https://avatars.githubusercontent.com/u/27722486"
+        },
+        {
+          "username": "benjycui",
+          "href": "https://github.com/benjycui",
+          "avatar": "https://avatars.githubusercontent.com/u/3580607"
+        }
+      ]
+    },
+    {
+      "author": "honojs",
+      "repo": "hono",
+      "avatar": "https://github.com/honojs.png",
+      "repo_link": "https://github.com/honojs/hono",
+      "desc": "Web framework built on Web Standards",
+      "lang": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 0,
+      "forks": 1662,
+      "added_stars": 207,
+      "builtBy": [
+        {
+          "username": "yusukebe",
+          "href": "https://github.com/yusukebe",
+          "avatar": "https://avatars.githubusercontent.com/u/10682"
+        },
+        {
+          "username": "usualoma",
+          "href": "https://github.com/usualoma",
+          "avatar": "https://avatars.githubusercontent.com/u/30598"
+        },
+        {
+          "username": "EdamAme-x",
+          "href": "https://github.com/EdamAme-x",
+          "avatar": "https://avatars.githubusercontent.com/u/121654029"
+        },
+        {
+          "username": "watany-dev",
+          "href": "https://github.com/watany-dev",
+          "avatar": "https://avatars.githubusercontent.com/u/76135106"
+        }
+      ]
+    },
+    {
+      "author": "trpc",
+      "repo": "trpc",
+      "avatar": "https://github.com/trpc.png",
+      "repo_link": "https://github.com/trpc/trpc",
+      "desc": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
+      "lang": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 0,
+      "forks": 1831,
+      "added_stars": 153,
+      "builtBy": [
+        {
+          "username": "KATT",
+          "href": "https://github.com/KATT",
+          "avatar": "https://avatars.githubusercontent.com/u/459267"
+        },
+        {
+          "username": "juliusmarminge",
+          "href": "https://github.com/juliusmarminge",
+          "avatar": "https://avatars.githubusercontent.com/u/51714798"
+        }
+      ]
+    },
+    {
+      "author": "RocketChat",
+      "repo": "Rocket.Chat",
+      "avatar": "https://github.com/RocketChat.png",
+      "repo_link": "https://github.com/RocketChat/Rocket.Chat",
+      "desc": "Open-source, secure collaboration for defense and government.",
+      "lang": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 0,
+      "forks": 14368,
+      "added_stars": 174,
+      "builtBy": [
+        {
+          "username": "sampaiodiego",
+          "href": "https://github.com/sampaiodiego",
+          "avatar": "https://avatars.githubusercontent.com/u/8591547"
+        },
+        {
+          "username": "engelgabriel",
+          "href": "https://github.com/engelgabriel",
+          "avatar": "https://avatars.githubusercontent.com/u/1000217"
+        },
+        {
+          "username": "ggazzo",
+          "href": "https://github.com/ggazzo",
+          "avatar": "https://avatars.githubusercontent.com/u/5263975"
+        },
+        {
+          "username": "rodrigok",
+          "href": "https://github.com/rodrigok",
+          "avatar": "https://avatars.githubusercontent.com/u/234261"
+        },
+        {
+          "username": "MartinSchoeler",
+          "href": "https://github.com/MartinSchoeler",
+          "avatar": "https://avatars.githubusercontent.com/u/20868078"
+        }
+      ]
+    },
+    {
+      "author": "bookorbit",
+      "repo": "bookorbit",
+      "avatar": "https://github.com/bookorbit.png",
+      "repo_link": "https://github.com/bookorbit/bookorbit",
+      "desc": "BookOrbit: Your Reading Space",
+      "lang": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 0,
+      "forks": 682,
+      "added_stars": 685,
+      "builtBy": [
+        {
+          "username": "neonsolstice",
+          "href": "https://github.com/neonsolstice",
+          "avatar": "https://avatars.githubusercontent.com/u/18559658"
+        },
+        {
+          "username": "chrismansell26",
+          "href": "https://github.com/chrismansell26",
+          "avatar": "https://avatars.githubusercontent.com/u/213777310"
+        },
+        {
+          "username": "jadehawk",
+          "href": "https://github.com/jadehawk",
+          "avatar": "https://avatars.githubusercontent.com/u/333657"
+        }
+      ]
+    },
+    {
+      "author": "awslabs",
+      "repo": "aidlc-workflows",
+      "avatar": "https://github.com/awslabs.png",
+      "repo_link": "https://github.com/awslabs/aidlc-workflows",
+      "desc": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
+      "lang": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 0,
+      "forks": 1283,
+      "added_stars": 659,
+      "builtBy": [
+        {
+          "username": "apackeer",
+          "href": "https://github.com/apackeer",
+          "avatar": "https://avatars.githubusercontent.com/u/2102737"
+        },
+        {
+          "username": "wowzoo",
+          "href": "https://github.com/wowzoo",
+          "avatar": "https://avatars.githubusercontent.com/u/16586104"
+        },
+        {
+          "username": "leandrodamascena",
+          "href": "https://github.com/leandrodamascena",
+          "avatar": "https://avatars.githubusercontent.com/u/4295173"
+        },
+        {
+          "username": "claude",
+          "href": "https://github.com/claude",
+          "avatar": "https://avatars.githubusercontent.com/u/81847"
+        },
+        {
+          "username": "maksymskuibida",
+          "href": "https://github.com/maksymskuibida",
+          "avatar": "https://avatars.githubusercontent.com/u/57814533"
+        }
+      ]
+    },
+    {
+      "author": "earendil-works",
+      "repo": "pi",
+      "avatar": "https://github.com/earendil-works.png",
+      "repo_link": "https://github.com/earendil-works/pi",
+      "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "lang": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 0,
+      "forks": 16827,
+      "added_stars": 1825,
+      "builtBy": [
+        {
+          "username": "badlogic",
+          "href": "https://github.com/badlogic",
+          "avatar": "https://avatars.githubusercontent.com/u/514052"
+        },
+        {
+          "username": "mitsuhiko",
+          "href": "https://github.com/mitsuhiko",
+          "avatar": "https://avatars.githubusercontent.com/u/7396"
+        },
+        {
+          "username": "christianklotz",
+          "href": "https://github.com/christianklotz",
+          "avatar": "https://avatars.githubusercontent.com/u/69443"
+        },
+        {
+          "username": "davidbrai",
+          "href": "https://github.com/davidbrai",
+          "avatar": "https://avatars.githubusercontent.com/u/351026"
+        },
+        {
+          "username": "cristinaponcela",
+          "href": "https://github.com/cristinaponcela",
+          "avatar": "https://avatars.githubusercontent.com/u/140309543"
         }
       ]
     },
@@ -217,12 +445,12 @@ echo '[info] Product Hunt skipped: HF_PRODUCTHUNT_TOKEN is not set' ; node bin/m
       "repo": "cherry-studio",
       "avatar": "https://github.com/CherryHQ.png",
       "repo_link": "https://github.com/CherryHQ/cherry-studio",
-      "desc": "AI productivity studio with smart chat, autonomous agents, and 300+ assistants. Unified access to frontier LLMs",
+      "desc": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
       "lang": "TypeScript",
       "languageColor": "#3178c6",
       "stars": 0,
-      "forks": 4235,
-      "added_stars": 729,
+      "forks": 5448,
+      "added_stars": 332,
       "builtBy": [
         {
           "username": "kangfenmao",
@@ -230,43 +458,14 @@ echo '[info] Product Hunt skipped: HF_PRODUCTHUNT_TOKEN is not set' ; node bin/m
           "avatar": "https://avatars.githubusercontent.com/u/8253512"
         },
         {
-          "username": "EurFelux",
-          "href": "https://github.com/EurFelux",
-          "avatar": "https://avatars.githubusercontent.com/u/59059173"
-        },
-        {
           "username": "DeJeune",
           "href": "https://github.com/DeJeune",
           "avatar": "https://avatars.githubusercontent.com/u/67425183"
         },
         {
-          "username": "claude",
-          "href": "https://github.com/claude",
-          "avatar": "https://avatars.githubusercontent.com/u/81847"
-        },
-        {
-          "username": "alephpiece",
-          "href": "https://github.com/alephpiece",
-          "avatar": "https://avatars.githubusercontent.com/u/22237751"
-        }
-      ]
-    },
-    {
-      "author": "jamiepine",
-      "repo": "voicebox",
-      "avatar": "https://github.com/jamiepine.png",
-      "repo_link": "https://github.com/jamiepine/voicebox",
-      "desc": "The open-source AI voice studio. Clone, dictate, create.",
-      "lang": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 0,
-      "forks": 2809,
-      "added_stars": 2123,
-      "builtBy": [
-        {
-          "username": "jamiepine",
-          "href": "https://github.com/jamiepine",
-          "avatar": "https://avatars.githubusercontent.com/u/32987599"
+          "username": "0xfullex",
+          "href": "https://github.com/0xfullex",
+          "avatar": "https://avatars.githubusercontent.com/u/106392080"
         },
         {
           "username": "claude",
@@ -274,77 +473,72 @@ echo '[info] Product Hunt skipped: HF_PRODUCTHUNT_TOKEN is not set' ; node bin/m
           "avatar": "https://avatars.githubusercontent.com/u/81847"
         },
         {
-          "username": "tomasmach",
-          "href": "https://github.com/tomasmach",
-          "avatar": "https://avatars.githubusercontent.com/u/52257177"
-        },
-        {
-          "username": "mvanhorn",
-          "href": "https://github.com/mvanhorn",
-          "avatar": "https://avatars.githubusercontent.com/u/455140"
-        },
-        {
-          "username": "selop",
-          "href": "https://github.com/selop",
-          "avatar": "https://avatars.githubusercontent.com/u/5173254"
+          "username": "EurFelux",
+          "href": "https://github.com/EurFelux",
+          "avatar": "https://avatars.githubusercontent.com/u/59059173"
         }
       ]
     },
     {
-      "author": "badlogic",
-      "repo": "pi-mono",
-      "avatar": "https://github.com/badlogic.png",
-      "repo_link": "https://github.com/badlogic/pi-mono",
-      "desc": "AI agent toolkit: coding agent CLI, unified LLM API, TUI & web UI libraries, Slack bot, vLLM pods",
+      "author": "jitsi",
+      "repo": "jitsi-meet",
+      "avatar": "https://github.com/jitsi.png",
+      "repo_link": "https://github.com/jitsi/jitsi-meet",
+      "desc": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
       "lang": "TypeScript",
       "languageColor": "#3178c6",
       "stars": 0,
-      "forks": 4882,
-      "added_stars": 3727,
+      "forks": 8249,
+      "added_stars": 72,
       "builtBy": [
         {
-          "username": "badlogic",
-          "href": "https://github.com/badlogic",
-          "avatar": "https://avatars.githubusercontent.com/u/514052"
+          "username": "saghul",
+          "href": "https://github.com/saghul",
+          "avatar": "https://avatars.githubusercontent.com/u/317464"
         },
         {
-          "username": "hjanuschka",
-          "href": "https://github.com/hjanuschka",
-          "avatar": "https://avatars.githubusercontent.com/u/2891702"
+          "username": "damencho",
+          "href": "https://github.com/damencho",
+          "avatar": "https://avatars.githubusercontent.com/u/3263098"
         },
         {
-          "username": "mitsuhiko",
-          "href": "https://github.com/mitsuhiko",
-          "avatar": "https://avatars.githubusercontent.com/u/7396"
+          "username": "hristoterezov",
+          "href": "https://github.com/hristoterezov",
+          "avatar": "https://avatars.githubusercontent.com/u/1729265"
         },
         {
-          "username": "aliou",
-          "href": "https://github.com/aliou",
-          "avatar": "https://avatars.githubusercontent.com/u/980367"
+          "username": "paweldomas",
+          "href": "https://github.com/paweldomas",
+          "avatar": "https://avatars.githubusercontent.com/u/2965063"
+        },
+        {
+          "username": "lyubomir",
+          "href": "https://github.com/lyubomir",
+          "avatar": "https://avatars.githubusercontent.com/u/3251887"
         }
       ]
     },
     {
-      "author": "mnfst",
-      "repo": "manifest",
-      "avatar": "https://github.com/mnfst.png",
-      "repo_link": "https://github.com/mnfst/manifest",
-      "desc": "Smart Model Routing for Personal AI Agents. Cut Costs up to 70% 🦞👧🦚",
+      "author": "pascalorg",
+      "repo": "editor",
+      "avatar": "https://github.com/pascalorg.png",
+      "repo_link": "https://github.com/pascalorg/editor",
+      "desc": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
       "lang": "TypeScript",
       "languageColor": "#3178c6",
       "stars": 0,
-      "forks": 331,
-      "added_stars": 430,
+      "forks": 3368,
+      "added_stars": 584,
       "builtBy": [
         {
-          "username": "brunobuddy",
-          "href": "https://github.com/brunobuddy",
-          "avatar": "https://avatars.githubusercontent.com/u/6626184"
+          "username": "wass08",
+          "href": "https://github.com/wass08",
+          "avatar": "https://avatars.githubusercontent.com/u/6551176"
         },
         {
-          "username": "SebConejo",
-          "href": "https://github.com/SebConejo",
-          "avatar": "https://avatars.githubusercontent.com/u/11723962"
+          "username": "Aymericr",
+          "href": "https://github.com/Aymericr",
+          "avatar": "https://avatars.githubusercontent.com/u/4444492"
         },
         {
           "username": "claude",
@@ -352,38 +546,9 @@ echo '[info] Product Hunt skipped: HF_PRODUCTHUNT_TOKEN is not set' ; node bin/m
           "avatar": "https://avatars.githubusercontent.com/u/81847"
         },
         {
-          "username": "guillaumegay13",
-          "href": "https://github.com/guillaumegay13",
-          "avatar": "https://avatars.githubusercontent.com/u/141296636"
-        }
-      ]
-    },
-    {
-      "author": "playcanvas",
-      "repo": "supersplat",
-      "avatar": "https://github.com/playcanvas.png",
-      "repo_link": "https://github.com/playcanvas/supersplat",
-      "desc": "3D Gaussian Splat Editor",
-      "lang": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 0,
-      "forks": 585,
-      "added_stars": 468,
-      "builtBy": [
-        {
-          "username": "slimbuck",
-          "href": "https://github.com/slimbuck",
-          "avatar": "https://avatars.githubusercontent.com/u/11276292"
-        },
-        {
-          "username": "willeastcott",
-          "href": "https://github.com/willeastcott",
-          "avatar": "https://avatars.githubusercontent.com/u/697563"
-        },
-        {
-          "username": "simonbethke",
-          "href": "https://github.com/simonbethke",
-          "avatar": "https://avatars.githubusercontent.com/u/11922599"
+          "username": "sudhir9297",
+          "href": "https://github.com/sudhir9297",
+          "avatar": "https://avatars.githubusercontent.com/u/19578447"
         },
         {
           "username": "cursoragent",
@@ -393,143 +558,31 @@ echo '[info] Product Hunt skipped: HF_PRODUCTHUNT_TOKEN is not set' ; node bin/m
       ]
     },
     {
-      "author": "gitroomhq",
-      "repo": "postiz-app",
-      "avatar": "https://github.com/gitroomhq.png",
-      "repo_link": "https://github.com/gitroomhq/postiz-app",
-      "desc": "📨 The ultimate agentic social media scheduling tool 🤖",
+      "author": "elder-plinius",
+      "repo": "T3MP3ST",
+      "avatar": "https://github.com/elder-plinius.png",
+      "repo_link": "https://github.com/elder-plinius/T3MP3ST",
+      "desc": "autonomous red teaming platform; multi-agent offensive-security meta-harness",
       "lang": "TypeScript",
       "languageColor": "#3178c6",
       "stars": 0,
-      "forks": 5360,
-      "added_stars": 580,
+      "forks": 1655,
+      "added_stars": 227,
       "builtBy": [
         {
-          "username": "nevo-david",
-          "href": "https://github.com/nevo-david",
-          "avatar": "https://avatars.githubusercontent.com/u/100117126"
+          "username": "jmagly",
+          "href": "https://github.com/jmagly",
+          "avatar": "https://avatars.githubusercontent.com/u/1159087"
         },
         {
-          "username": "egelhaus",
-          "href": "https://github.com/egelhaus",
-          "avatar": "https://avatars.githubusercontent.com/u/156946629"
+          "username": "elder-plinius",
+          "href": "https://github.com/elder-plinius",
+          "avatar": "https://avatars.githubusercontent.com/u/133052465"
         },
         {
-          "username": "jamesread",
-          "href": "https://github.com/jamesread",
-          "avatar": "https://avatars.githubusercontent.com/u/2025715"
-        },
-        {
-          "username": "jonathan-irvin",
-          "href": "https://github.com/jonathan-irvin",
-          "avatar": "https://avatars.githubusercontent.com/u/2481437"
-        },
-        {
-          "username": "weblate",
-          "href": "https://github.com/weblate",
-          "avatar": "https://avatars.githubusercontent.com/u/1607653"
-        }
-      ]
-    },
-    {
-      "author": "n8n-io",
-      "repo": "n8n",
-      "avatar": "https://github.com/n8n-io.png",
-      "repo_link": "https://github.com/n8n-io/n8n",
-      "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "lang": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 0,
-      "forks": 57183,
-      "added_stars": 1197,
-      "builtBy": [
-        {
-          "username": "janober",
-          "href": "https://github.com/janober",
-          "avatar": "https://avatars.githubusercontent.com/u/6249596"
-        },
-        {
-          "username": "ivov",
-          "href": "https://github.com/ivov",
-          "avatar": "https://avatars.githubusercontent.com/u/44588767"
-        },
-        {
-          "username": "netroy",
-          "href": "https://github.com/netroy",
-          "avatar": "https://avatars.githubusercontent.com/u/196144"
-        },
-        {
-          "username": "RicardoE105",
-          "href": "https://github.com/RicardoE105",
-          "avatar": "https://avatars.githubusercontent.com/u/16496553"
-        },
-        {
-          "username": "michael-radency",
-          "href": "https://github.com/michael-radency",
-          "avatar": "https://avatars.githubusercontent.com/u/88898367"
-        }
-      ]
-    },
-    {
-      "author": "EvolutionAPI",
-      "repo": "evolution-api",
-      "avatar": "https://github.com/EvolutionAPI.png",
-      "repo_link": "https://github.com/EvolutionAPI/evolution-api",
-      "desc": "Evolution API is an open-source WhatsApp integration API",
-      "lang": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 0,
-      "forks": 6141,
-      "added_stars": 110,
-      "builtBy": [
-        {
-          "username": "DavidsonGomes",
-          "href": "https://github.com/DavidsonGomes",
-          "avatar": "https://avatars.githubusercontent.com/u/24706726"
-        },
-        {
-          "username": "dgcode-tec",
-          "href": "https://github.com/dgcode-tec",
-          "avatar": "https://avatars.githubusercontent.com/u/135461850"
-        },
-        {
-          "username": "judsonjuniorr",
-          "href": "https://github.com/judsonjuniorr",
-          "avatar": "https://avatars.githubusercontent.com/u/44608323"
-        },
-        {
-          "username": "KokeroO",
-          "href": "https://github.com/KokeroO",
-          "avatar": "https://avatars.githubusercontent.com/u/29261763"
-        },
-        {
-          "username": "jaison-x",
-          "href": "https://github.com/jaison-x",
-          "avatar": "https://avatars.githubusercontent.com/u/5599142"
-        }
-      ]
-    },
-    {
-      "author": "KeygraphHQ",
-      "repo": "shannon",
-      "avatar": "https://github.com/KeygraphHQ.png",
-      "repo_link": "https://github.com/KeygraphHQ/shannon",
-      "desc": "Shannon Lite is an autonomous, white-box AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "lang": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 0,
-      "forks": 4542,
-      "added_stars": 1976,
-      "builtBy": [
-        {
-          "username": "ajmallesh",
-          "href": "https://github.com/ajmallesh",
-          "avatar": "https://avatars.githubusercontent.com/u/178829317"
-        },
-        {
-          "username": "ezl-keygraph",
-          "href": "https://github.com/ezl-keygraph",
-          "avatar": "https://avatars.githubusercontent.com/u/252853768"
+          "username": "codex",
+          "href": "https://github.com/codex",
+          "avatar": "https://avatars.githubusercontent.com/u/267193182"
         },
         {
           "username": "claude",
@@ -537,375 +590,207 @@ echo '[info] Product Hunt skipped: HF_PRODUCTHUNT_TOKEN is not set' ; node bin/m
           "avatar": "https://avatars.githubusercontent.com/u/81847"
         },
         {
-          "username": "keygraphVarun",
-          "href": "https://github.com/keygraphVarun",
-          "avatar": "https://avatars.githubusercontent.com/u/182007681"
-        },
-        {
-          "username": "Khaushik-keygraph",
-          "href": "https://github.com/Khaushik-keygraph",
-          "avatar": "https://avatars.githubusercontent.com/u/197124057"
+          "username": "lyubomir-bozhinov",
+          "href": "https://github.com/lyubomir-bozhinov",
+          "avatar": "https://avatars.githubusercontent.com/u/12250247"
         }
       ]
     },
     {
-      "author": "siyuan-note",
-      "repo": "siyuan",
-      "avatar": "https://github.com/siyuan-note.png",
-      "repo_link": "https://github.com/siyuan-note/siyuan",
-      "desc": "A privacy-first, self-hosted, fully open source personal knowledge management software, written in typescript and golang.",
+      "author": "l0ng-ai",
+      "repo": "openidea",
+      "avatar": "https://github.com/l0ng-ai.png",
+      "repo_link": "https://github.com/l0ng-ai/openidea",
+      "desc": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "lang": "TypeScript",
       "languageColor": "#3178c6",
       "stars": 0,
-      "forks": 2730,
-      "added_stars": 249,
+      "forks": 1696,
+      "added_stars": 1745,
       "builtBy": [
         {
-          "username": "Vanessa219",
-          "href": "https://github.com/Vanessa219",
-          "avatar": "https://avatars.githubusercontent.com/u/970828"
+          "username": "l0ng-ai",
+          "href": "https://github.com/l0ng-ai",
+          "avatar": "https://avatars.githubusercontent.com/u/24760907"
         },
         {
-          "username": "88250",
-          "href": "https://github.com/88250",
-          "avatar": "https://avatars.githubusercontent.com/u/873584"
+          "username": "mansur-akhmadi",
+          "href": "https://github.com/mansur-akhmadi",
+          "avatar": "https://avatars.githubusercontent.com/u/10739460"
         },
         {
-          "username": "TCOTC",
-          "href": "https://github.com/TCOTC",
-          "avatar": "https://avatars.githubusercontent.com/u/78434827"
+          "username": "wildcatDownstairs",
+          "href": "https://github.com/wildcatDownstairs",
+          "avatar": "https://avatars.githubusercontent.com/u/26499420"
         },
         {
-          "username": "Zuoqiu-Yingyi",
-          "href": "https://github.com/Zuoqiu-Yingyi",
-          "avatar": "https://avatars.githubusercontent.com/u/49649786"
+          "username": "audichuang",
+          "href": "https://github.com/audichuang",
+          "avatar": "https://avatars.githubusercontent.com/u/72485427"
+        },
+        {
+          "username": "dengliu",
+          "href": "https://github.com/dengliu",
+          "avatar": "https://avatars.githubusercontent.com/u/5108773"
         }
       ]
     },
     {
-      "author": "open-metadata",
-      "repo": "OpenMetadata",
-      "avatar": "https://github.com/open-metadata.png",
-      "repo_link": "https://github.com/open-metadata/OpenMetadata",
-      "desc": "OpenMetadata is a unified metadata platform for data discovery, data observability, and data governance powered by a central metadata repository, in-depth column level lineage, and seamless team collaboration.",
+      "author": "cloudflare",
+      "repo": "cloudflare-os",
+      "avatar": "https://github.com/cloudflare.png",
+      "repo_link": "https://github.com/cloudflare/cloudflare-os",
+      "desc": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
       "lang": "TypeScript",
       "languageColor": "#3178c6",
       "stars": 0,
-      "forks": 2058,
-      "added_stars": 2499,
+      "forks": 1545,
+      "added_stars": 139,
       "builtBy": [
         {
-          "username": "pmbrull",
-          "href": "https://github.com/pmbrull",
-          "avatar": "https://avatars.githubusercontent.com/u/35870520"
+          "username": "kentonv",
+          "href": "https://github.com/kentonv",
+          "avatar": "https://avatars.githubusercontent.com/u/4001805"
         },
         {
-          "username": "harshach",
-          "href": "https://github.com/harshach",
-          "avatar": "https://avatars.githubusercontent.com/u/38649"
+          "username": "ndisidore",
+          "href": "https://github.com/ndisidore",
+          "avatar": "https://avatars.githubusercontent.com/u/1103087"
         },
         {
-          "username": "ShaileshParmar11",
-          "href": "https://github.com/ShaileshParmar11",
-          "avatar": "https://avatars.githubusercontent.com/u/71748675"
+          "username": "Maximo-Guk",
+          "href": "https://github.com/Maximo-Guk",
+          "avatar": "https://avatars.githubusercontent.com/u/62088388"
         },
         {
-          "username": "chirag-madlani",
-          "href": "https://github.com/chirag-madlani",
-          "avatar": "https://avatars.githubusercontent.com/u/12962843"
+          "username": "jonesphillip",
+          "href": "https://github.com/jonesphillip",
+          "avatar": "https://avatars.githubusercontent.com/u/7978631"
         },
         {
-          "username": "Sachin-chaurasiya",
-          "href": "https://github.com/Sachin-chaurasiya",
-          "avatar": "https://avatars.githubusercontent.com/u/59080942"
+          "username": "maxwellpeterson",
+          "href": "https://github.com/maxwellpeterson",
+          "avatar": "https://avatars.githubusercontent.com/u/64494795"
+        }
+      ]
+    },
+    {
+      "author": "pixijs",
+      "repo": "pixijs",
+      "avatar": "https://github.com/pixijs.png",
+      "repo_link": "https://github.com/pixijs/pixijs",
+      "desc": "The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.",
+      "lang": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 0,
+      "forks": 5275,
+      "added_stars": 156,
+      "builtBy": [
+        {
+          "username": "GoodBoyDigital",
+          "href": "https://github.com/GoodBoyDigital",
+          "avatar": "https://avatars.githubusercontent.com/u/3112434"
+        },
+        {
+          "username": "Zyie",
+          "href": "https://github.com/Zyie",
+          "avatar": "https://avatars.githubusercontent.com/u/24736175"
+        },
+        {
+          "username": "englercj",
+          "href": "https://github.com/englercj",
+          "avatar": "https://avatars.githubusercontent.com/u/944497"
+        },
+        {
+          "username": "bigtimebuddy",
+          "href": "https://github.com/bigtimebuddy",
+          "avatar": "https://avatars.githubusercontent.com/u/864393"
+        },
+        {
+          "username": "ivanpopelyshev",
+          "href": "https://github.com/ivanpopelyshev",
+          "avatar": "https://avatars.githubusercontent.com/u/695831"
+        }
+      ]
+    },
+    {
+      "author": "medusajs",
+      "repo": "medusa",
+      "avatar": "https://github.com/medusajs.png",
+      "repo_link": "https://github.com/medusajs/medusa",
+      "desc": "The world's most flexible commerce platform for agents and developers",
+      "lang": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 0,
+      "forks": 5676,
+      "added_stars": 149,
+      "builtBy": [
+        {
+          "username": "shahednasser",
+          "href": "https://github.com/shahednasser",
+          "avatar": "https://avatars.githubusercontent.com/u/27354907"
+        },
+        {
+          "username": "olivermrbl",
+          "href": "https://github.com/olivermrbl",
+          "avatar": "https://avatars.githubusercontent.com/u/59018053"
+        },
+        {
+          "username": "srindom",
+          "href": "https://github.com/srindom",
+          "avatar": "https://avatars.githubusercontent.com/u/7554214"
+        },
+        {
+          "username": "adrien2p",
+          "href": "https://github.com/adrien2p",
+          "avatar": "https://avatars.githubusercontent.com/u/25098370"
+        }
+      ]
+    },
+    {
+      "author": "directus",
+      "repo": "directus",
+      "avatar": "https://github.com/directus.png",
+      "repo_link": "https://github.com/directus/directus",
+      "desc": "The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.",
+      "lang": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 0,
+      "forks": 5017,
+      "added_stars": 426,
+      "builtBy": [
+        {
+          "username": "rijkvanzanten",
+          "href": "https://github.com/rijkvanzanten",
+          "avatar": "https://avatars.githubusercontent.com/u/9141017"
+        },
+        {
+          "username": "paescuj",
+          "href": "https://github.com/paescuj",
+          "avatar": "https://avatars.githubusercontent.com/u/5363448"
+        },
+        {
+          "username": "Nitwel",
+          "href": "https://github.com/Nitwel",
+          "avatar": "https://avatars.githubusercontent.com/u/22577866"
+        },
+        {
+          "username": "licitdev",
+          "href": "https://github.com/licitdev",
+          "avatar": "https://avatars.githubusercontent.com/u/26413686"
+        },
+        {
+          "username": "br41nslug",
+          "href": "https://github.com/br41nslug",
+          "avatar": "https://avatars.githubusercontent.com/u/9389634"
         }
       ]
     }
   ]
 }
 - Fetching feeds...
-{
-  "source": "reddit",
-  "topic": "webdev",
-  "sort": "top",
-  "items": [
-    {
-      "title": "Agentic Coding is a Trap | Remaining vigilant about cognitive debt and atrophy",
-      "url": "https://larsfaye.com/articles/agentic-coding-is-a-trap",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sx3ygy/agentic_coding_is_a_trap_remaining_vigilant_about/",
-      "author": "/u/creaturefeature16",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "&#32; submitted by &#32; /u/creaturefeature16 [link] &#32; [comments]",
-      "published": "2026-04-27T13:37:56+00:00"
-    },
-    {
-      "title": "What’s the most overhyped trend in modern web design right now?",
-      "url": "https://www.reddit.com/r/webdev/comments/1sx2417/whats_the_most_overhyped_trend_in_modern_web/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sx2417/whats_the_most_overhyped_trend_in_modern_web/",
-      "author": "/u/Afsheen_dev",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "We’ve gone through glassmorphism, neumorphism, excessive animations, and scroll-heavy storytelling. Lately even AI-generated UI styles and ultra-minimal “clean” layouts are everywhere. Some of it looks great at first glance but adds little value. What’s a design trend you think is all style and no real substance? &#32; submitted by &#32; /u/Afsheen_dev [link] &#32; [comments]",
-      "published": "2026-04-27T12:24:45+00:00"
-    },
-    {
-      "title": "two types of clients in development are keeping me busy in 2026 and both think what they need is simple",
-      "url": "https://www.reddit.com/r/webdev/comments/1swxnhi/two_types_of_clients_in_development_are_keeping/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1swxnhi/two_types_of_clients_in_development_are_keeping/",
-      "author": "/u/Academic_Flamingo302",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "every project falls into one of two buckets. bucket one: the indian startup founder comes in with a vibe coded app. it works. genuinely, it works, users are on it, sometimes there is even revenue. they are proud of it and they should be, getting to that point without a technical background is not nothing. then they want to add a payment gateway. or an API integration. or user roles. &quot;everything is already built so it should be easy right, just adding something on top&quot; open the codebase. one file. six thousand lines. no separation of concerns. state managed in ways that made sense to whoever was prompting at 2am. the payment gateway integration requires touching seventeen different places because nothing is modular. adding user roles means the entire auth logic needs to be rewritten because it was not designed with that in mind. explaining this to the client is its own skill. they built something real. i am not dismissing that. but &quot;just adding&quot; to a vibe coded codebase is sometimes harder than starting clean. bucket two: the US based client different problem entirely. we built their site. good build. clean code. they were happy. then they came back because their competitor, objectively worse site, was showing up in AI recommendations for their category and theirs was not. they wanted to know what we did wrong. we had not done anything wrong by the standards we were building to six months ago. but their competitor had all their key content in plain semantic HTML on initial load. ours had content in javascript rendered components. parser hits the page, reads whatever is in the document on first parse, moves on. the good stuff never gets read. we sorted it last year. restructured the document layer without touching the visual design. they show up in AI recommendations now. it is fine. but both of these things are now part of every project conversation whether we planned for them or not. anyway. it is monday. there is a new client in the inbox who wants to &quot;just add&quot; something. the estimate is going to hurt them. such is life. &#32; submitted by &#32; /u/Academic_Flamingo302 [link] &#32; [comments]",
-      "published": "2026-04-27T08:29:04+00:00"
-    },
-    {
-      "title": "Can someone explain to me why the font is rendered in this way in safari?",
-      "url": "https://i.redd.it/2dlbp28fwrxg1.jpeg",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sxbl7d/can_someone_explain_to_me_why_the_font_is/",
-      "author": "/u/princessinsomnia",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "&#32; submitted by &#32; /u/princessinsomnia [link] &#32; [comments]",
-      "published": "2026-04-27T18:05:27+00:00"
-    },
-    {
-      "title": "Crazy story: ImgBB added JXL support just three days after I requested it",
-      "url": "https://i.redd.it/0urvsfaadsxg1.png",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sxecve/crazy_story_imgbb_added_jxl_support_just_three/",
-      "author": "/u/anestling",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "And here&#39;s probably the first ever JXL image: ibb.co/qYhKZSVP (a 1893 byte &quot;screenshot&quot; of Volcov Commander running in MS-DOS). &#32; submitted by &#32; /u/anestling [link] &#32; [comments]",
-      "published": "2026-04-27T19:42:32+00:00"
-    },
-    {
-      "title": "Vultr blocks legitimate payments and suspends accounts. Doesnot even blink before deactivating users invited as devs, managers.",
-      "url": "https://www.reddit.com/r/webdev/comments/1sx8t4i/vultr_blocks_legitimate_payments_and_suspends/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sx8t4i/vultr_blocks_legitimate_payments_and_suspends/",
-      "author": "/u/Future_Carpenter_910",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "Due to what i faced today, I don&#39;t recommend Vultr at all. Please read this: I run a software company and of course I manage cloud infrastructure for clients on Vultr as an authorised invited manager. Basically each client has his account as administrator, and they add my account to their org as manager. But one of my client had his payment delayed due to card limits, their account had a warning on suspension, and it affected my personal account as well. Mine also got deactivated/suspended. I also got &quot;you need to pay $75 amount&quot; warning on my account so i tried to pay that amount from my account using paypal, card, alipay, but it denies me every time saying &quot;this paypal account is used by other vultr account&quot;. Now my account is deactivated, my other clients will face side-effects as well as i can&#39;t dig into their cloud services without their admin accounts and i am sure it will flag my device fingerprint and hurt their account. And Yes sir, that other vultr account that uses the paypal account is my account that is invited to this client&#39;s org. This got escalated like &quot;Your client&#39;s account hasn&#39;t paid, you pay it personally, but you can&#39;t use the paypal or card linked to your account even if it&#39;s you paying as a invited manager. If you don&#39;t pay for their expense, your account will get disabled as well. The payment method you will use must be unique every time for every linked org&quot;. I never faced this on OVH, Digitalocean, linode, aws. Now my personal account is deactivated as well. What kind of shitty policy is this? Why don&#39;t they just keep the money and shut up and let users do their regular work with servers? Please share if you have similar experiences with other cloud providers. &#32; submitted by &#32; /u/Future_Carpenter_910 [link] &#32; [comments]",
-      "published": "2026-04-27T16:30:00+00:00"
-    },
-    {
-      "title": "What’s a tool or abstraction you regret adopting too early?",
-      "url": "https://www.reddit.com/r/webdev/comments/1sxcihu/whats_a_tool_or_abstraction_you_regret_adopting/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sxcihu/whats_a_tool_or_abstraction_you_regret_adopting/",
-      "author": "/u/TariqKhalaf",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "Curious how others have navigated this. Over the years I’ve jumped on a few tools/frameworks that felt like “the future” at the time, but ended up adding more complexity than value for my actual projects For me, it’s usually abstractions that promise cleaner architecture or better scalability, but in practice introduce indirection that makes onboarding harder and debugging slower. Sometimes the ecosystem just wasn’t mature yet, other times I didn’t really need the extra layer at all I’ve started leaning more toward boring, well-understood solutions unless there’s a clear, immediate benefit. But I still worry about missing out on tools that could genuinely improve workflow if adopted at the right time. So I’m wondering: What’s something you adopted early that you later rolled back or stopped using? Was it the tool itself, or how/when you applied it? Do you have a personal rule now for deciding when to adopt something new vs sticking with the basics? Would be interesting to hear both frontend and backend perspectives here. &#32; submitted by &#32; /u/TariqKhalaf [link] &#32; [comments]",
-      "published": "2026-04-27T18:38:05+00:00"
-    },
-    {
-      "title": "PyPI supply chain compromise via GitHub Actions → elementary-data backdoored with .pth infostealer (exec on interpreter startup)",
-      "url": "https://thecybersecguru.com/news/elementary-data-pypi-hack-infostealer/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sxr5o6/pypi_supply_chain_compromise_via_github_actions/",
-      "author": "/u/raptorhunter22",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "A recent supply chain attack targeted the elementary-data Python package on PyPI, where an attacker exploited a GitHub Actions script injection vulnerability to abuse the repository’s GITHUB_TOKEN and push a forged release without modifying the main branch. The malicious version (0.23.3) was published to PyPI and container registries, embedding a .pth file that executes automatically whenever the Python interpreter starts—no explicit import required. The payload was obfuscated (base64-encoded) and designed to quietly run in any environment that installed the compromised package, effectively turning routine dependency installs into remote code execution. This incident stands out because it bypassed traditional trust signals by leveraging the legitimate CI/CD pipeline rather than typosquatting or rogue packages, and it also affected unpinned Docker pulls that defaulted to latest. &#32; submitted by &#32; /u/raptorhunter22 [link] &#32; [comments]",
-      "published": "2026-04-28T04:33:11+00:00"
-    },
-    {
-      "title": "How to make Laspass ignore certain Input fields [html, css]?",
-      "url": "https://www.reddit.com/r/webdev/comments/1sxevg0/how_to_make_laspass_ignore_certain_input_fields/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sxevg0/how_to_make_laspass_ignore_certain_input_fields/",
-      "author": "/u/TheConceptBoy",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "I&#39;m working on a web-tool - drawing / story boarding app. I placed a few input elements - range and number input and Lastpass went bonkers assuming these were username and password fields. I know - &quot;Two input tags near each other? Not on my watch&quot; - LastPass probably. Anyways. is there a way to hint lastpass to ignore these tags? I tried: autocomplete=&quot;off&quot; data-1p-ignore data-bwignore data-lpignore=&quot;true&quot; data-form-type=&quot;other&quot;autocomplete=&quot;off&quot; data-1p-ignore data-bwignore data-lpignore=&quot;true&quot; data-form-type=&quot;other&quot; based on this post: https://www.stefanjudis.com/snippets/turn-off-password-managers/ but it did not work. &#32; submitted by &#32; /u/TheConceptBoy [link] &#32; [comments]",
-      "published": "2026-04-27T20:00:17+00:00"
-    },
-    {
-      "title": "Visual, step-by-step explainers for how the web actually works.",
-      "url": "https://toolkit.whysonil.dev/how-it-works/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sx66st/visual_stepbystep_explainers_for_how_the_web/",
-      "author": "/u/nulless",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "Includes: DNS HTTPS (TLS handshake) caching + CDNs load balancing Much easier to follow than static docs. https://toolkit.whysonil.dev/how-it-works/ &#32; submitted by &#32; /u/nulless [link] &#32; [comments]",
-      "published": "2026-04-27T14:58:27+00:00"
-    },
-    {
-      "title": "anyone else had a rough time testing datadog api integrations?",
-      "url": "https://www.reddit.com/r/webdev/comments/1sxl1vg/anyone_else_had_a_rough_time_testing_datadog_api/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sxl1vg/anyone_else_had_a_rough_time_testing_datadog_api/",
-      "author": "/u/Striking_Weird_8540",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "i have been testing an integration that pulls logs/instrumentions metrics and incidents from datadog. the api itself is fine but getting to the point where you can actually test anything is painful. we need two keys for them to test api key and application key, each with different permission scopes, and you can&#39;t get either without a paid account. free trial wants a credit card and installs an agent on your infra. all that just to check if my code handles their pagination format correctly. when i started looking at github issues and it&#39;s the same pain everywhere. people running into auth scope mismatches, incident state transitions not working how the docs describe, monitors returning different shapes depending on the type. tbh i don&#39;t even need real data. i just need some fake responses that match the actual shape — what does a monitor with no tags look like, what happens when you create an incident and immediately query it, does the status actually transition the way the docs say it does. anyone integrating with datadog found a decent workflow for this? or do you just eat the setup cost and test against your real org? &#32; submitted by &#32; /u/Striking_Weird_8540 [link] &#32; [comments]",
-      "published": "2026-04-27T23:57:14+00:00"
-    },
-    {
-      "title": "How to make an element extend to the bottom of the screen, regardless of its content?",
-      "url": "https://www.reddit.com/r/webdev/comments/1sxie1g/how_to_make_an_element_extend_to_the_bottom_of/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sxie1g/how_to_make_an_element_extend_to_the_bottom_of/",
-      "author": "/u/ThrowAway237s",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "Is there any way to make the bottom cell of the table in this demo extend until the bottom of the screen, regardless of how much it contains? One possible way would be to &quot;cheat&quot; using JavaScript by detecting the screen height and setting the table to that height whenever the screen height changes. But is there any way to accomplish this using bare HTML and CSS? &lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Strict//EN&quot; &quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd&quot;&gt; &lt;html xmlns=&quot;http://www.w3.org/1999/xhtml&quot; xml:lang=&quot;en&quot; style=&quot;height:100%;&quot;&gt; &lt;head&gt; &lt;title&gt;Variable height demo&lt;/title&gt; &lt;style type=&quot;text/css&quot;&gt; body { background-color: #222; color:#ccc; font-family: sans-serif; } &lt;/style&gt; &lt;/head&gt; &lt;body style=&quot;height:100%; margin:0;&quot;&gt; &lt;table style=&quot;width: 100%; height:100%; table-layout: fixed;&quot; border=&quot;1&quot;&gt; &lt;tr style=&quot;height:50px;&quot;&gt; &lt;th&gt;Fixed-height row&lt;/th&gt; &lt;/tr&gt; &lt;tr style=&quot;height:100%;&quot;&gt; &lt;td style=&quot;overflow-y: scroll; vertical-align:top;&quot;&gt; &lt;ul&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;li&gt;Scrollable list&lt;/li&gt; &lt;/ul&gt; &lt;/td&gt; &lt;/tr&gt; &lt;/table&gt; &lt;/body&gt; &lt;/html&gt; &#32; submitted by &#32; /u/ThrowAway237s [link] &#32; [comments]",
-      "published": "2026-04-27T22:07:43+00:00"
-    },
-    {
-      "title": "Which early decisions in a web project tend to have the biggest long-term impact?",
-      "url": "https://www.reddit.com/r/webdev/comments/1sxtw2m/which_early_decisions_in_a_web_project_tend_to/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sxtw2m/which_early_decisions_in_a_web_project_tend_to/",
-      "author": "/u/Gullible_Prior9448",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "In my experience, things like structure and data flow become hard to change later. What decisions have mattered most in your projects? &#32; submitted by &#32; /u/Gullible_Prior9448 [link] &#32; [comments]",
-      "published": "2026-04-28T07:01:49+00:00"
-    },
-    {
-      "title": "Automating nicely displayed events from Google Calendar/forms on Cascade webpage without the need to click on event?",
-      "url": "https://i.redd.it/6vezcrdnerxg1.jpeg",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sx8owf/automating_nicely_displayed_events_from_google/",
-      "author": "/u/PeaBandJ",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "Hi all, I&#39;m currently working on god awful Cascade here at my job, and our website has two calendars for events (both of which I have to update the Google Calendar for) And we also have a weekly newsletter that I use Google Calendar for using Styled Calendars to put on Cascade as the &quot;schedule for the week&quot;. Of course this is 1,000% easier that I don&#39;t have to touch the newsletter template anymore since it&#39;s automatically updated. However, every event has it&#39;s own webpage, in classic table fashion, with the SAME information I put on all two webpages and the email I send out with the reader. Having a styled calendar is not enough information/looks good for each event since there is no title, speaker, or abstract of course, and you have to click on each event to see the information. I&#39;m including an example of what the pages currently look like now. Does anyone know of a way I can auto force it to fill out the information in the layout from Google Calendar or even the email I send out? Some website similar to Styled Calendars maybe, that looks a little better for the public. I&#39;m tired of having to do this weekly, when it&#39;s the same information everywhere, I&#39;m too busy for this to be a main job, but it&#39;s needed for stuff like grant funding/having a past title list. I will also have to stay away from AI, so please don&#39;t suggest it. Thank you for your help! &#32; submitted by &#32; /u/PeaBandJ [link] &#32; [comments]",
-      "published": "2026-04-27T16:25:50+00:00"
-    },
-    {
-      "title": "Was Postman down again?",
-      "url": "https://www.reddit.com/r/webdev/comments/1swztuk/was_postman_down_again/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1swztuk/was_postman_down_again/",
-      "author": "/u/Successful_Bowl2564",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "What are you guys mostly switching too. &#32; submitted by &#32; /u/Successful_Bowl2564 [link] &#32; [comments]",
-      "published": "2026-04-27T10:36:00+00:00"
-    },
-    {
-      "title": "Looking for developer communities to join",
-      "url": "https://www.reddit.com/r/webdev/comments/1sx6khk/looking_for_developer_communities_to_join/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sx6khk/looking_for_developer_communities_to_join/",
-      "author": "/u/riti_rathod",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "I’m looking to join some active and helpful communities where I can learn, share knowledge, and connect with others. I’m especially interested in platforms similar to Reddit (discussion-based communities), but I’m also open to Discord servers, forums, or any other groups you’ve found valuable. I’d really appreciate your suggestions! &#32; submitted by &#32; /u/riti_rathod [link] &#32; [comments]",
-      "published": "2026-04-27T15:11:29+00:00"
-    },
-    {
-      "title": "Working around incomplete `webNavigation.transitionType` support in Safari and Firefox extensions",
-      "url": "https://i.redd.it/syqi83bhgpxg1.png",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1swz3v1/working_around_incomplete/",
-      "author": "/u/rxliuli",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "I&#39;m building a translation browser extension. One requirement: when the user reloads a page, stop translating; but when they click a link or use back/forward, keep translating on the new page. The natural fit is webNavigation.onCommitted with transitionType and transitionQualifiers : ts browser.webNavigation.onCommitted.addListener((details) =&gt; { if (details.frameId !== 0) return const isForwardBack = (details as any).transitionQualifiers?.includes(&#39;forward_back&#39;) if (!isForwardBack &amp;&amp; details.transitionType === &#39;reload&#39;) { setTabTranslatingLang(details.tabId, null) } }) Works fine on Chrome. On Safari, the API exists but several properties just aren&#39;t there. Checked MDN and the compatibility story is rougher than I expected — Safari is missing a lot, and Firefox isn&#39;t great here either. transitionQualifiers and transitionType are both unsupported on Safari and Firefox for Android. Ended up working around it with webNavigation.onDOMContentLoaded plus an injected script that reads performance.getEntriesByType(&#39;navigation&#39;) : ts try { const [result] = await browser.scripting.executeScript({ target: { tabId: details.tabId }, func: () =&gt; (performance.getEntriesByType(&#39;navigation&#39;) as PerformanceNavigationTiming[])[0]?.type, }) if (result?.result === &#39;reload&#39;) { await setTabTranslatingLang(details.tabId, null) return } } catch { // scripting may fail on restricted pages; skip reload check } Trade-off: I can no longer distinguish between typed URLs and link clicks, but for this use case it doesn&#39;t matter — I only need to detect reloads. Compatibility table for reference: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/webNavigation/onCommitted#browser_compatibility Anyone found a cleaner approach? Or is dropping these features on non-Chromium browsers just the standard playbook now? &#32; submitted by &#32; /u/rxliuli [link] &#32; [comments]",
-      "published": "2026-04-27T09:56:09+00:00"
-    },
-    {
-      "title": "Production lessons from building AI agents into a web app",
-      "url": "https://www.reddit.com/r/webdev/comments/1sxfd27/production_lessons_from_building_ai_agents_into_a/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sxfd27/production_lessons_from_building_ai_agents_into_a/",
-      "author": "/u/middlerange",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "At this point we have rebuilt our AI agent implementation 4 times from scratch. Wrote up on the architecture that we finally feel good about and the tradeoffs here: https://userorbit.com/blog/how-to-build-production-grade-ai-agents Curious how others are handling tool permissions and undo for agents that can mutate product state. &#32; submitted by &#32; /u/middlerange [link] &#32; [comments]",
-      "published": "2026-04-27T20:17:06+00:00"
-    },
-    {
-      "title": "View transitions look great on mobile but terrible on desktop: is it okay if I disable them just for the latter?",
-      "url": "https://www.reddit.com/r/webdev/comments/1sxdfzi/view_transitions_look_great_on_mobile_but/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sxdfzi/view_transitions_look_great_on_mobile_but/",
-      "author": "/u/Wise_Stick9613",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "I&#39;m experimenting with the View Transition API on a personal project. I&#39;ve managed to replicate the iOS and Android animations quite well, and everything looks great; it really feels like a native app. However, on the desktop, they look terrible and out of place, so I was wondering, is it okay to enable them only on mobile? I&#39;m asking this question because when I look for JavaScript solutions to detect a mobile device, they all seem like ugly hacks: if(/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)){ // mobile device } Is there an elegant way to do this? &#32; submitted by &#32; /u/Wise_Stick9613 [link] &#32; [comments]",
-      "published": "2026-04-27T19:10:23+00:00"
-    },
-    {
-      "title": "BEM Styling Convention Newbie",
-      "url": "https://www.reddit.com/r/webdev/comments/1swyeq9/bem_styling_convention_newbie/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1swyeq9/bem_styling_convention_newbie/",
-      "author": "/u/Wotsits1984",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "Having recently inherited a bit of a mess in a legacy systems, I&#39;ve recently started using BEM to clen up it&#39;s styling. The more I use it, the more I enjoy the principles of it hoever I&#39;ve found pure BEM a bit of a challenge at times. I&#39;ve supplemented it with a few alterations and it got me wondering what any other BEM users have done. My alterations: Perhaps wrongly, I started off very pure (don&#39;t judge me). I would create a &quot;.p&quot; class and apply that to all my &lt;p&gt; elements. I stopped doing this very early on, and now I set global styles against HTML elements which are overridden by BEM classes. I use utility classes to modify instead of modifiers. This means that the same utility class can be used instead of rewriting the same modifier logic against every B-E combination. Imagine a &quot;.page-title&quot; and &quot;.main-paragraph&quot;. If I want a &quot;text-align: center&quot; modifier on each, in true BEM, I would create &quot;.page-title--centered&quot; and &quot;.main-paragraph--centered&quot;. Instead, I create &quot;.centered&quot; and apply that as a second class to both elements. I&#39;m interested to know what other BEM users have done with a view to improving my own BEM workflows. TIA Simon &#32; submitted by &#32; /u/Wotsits1984 [link] &#32; [comments]",
-      "published": "2026-04-27T09:15:13+00:00"
-    },
-    {
-      "title": "Lightport – AI gateway that makes LLM providers OpenAI-compatible",
-      "url": "https://github.com/glama-ai/lightport",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sxodbh/lightport_ai_gateway_that_makes_llm_providers/",
-      "author": "/u/punkpeye",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "We are making Lightport open-source – it&#39;s the AI gateway that&#39;s been powering Glama AI Gateway. GitHub: https://github.com/glama-ai/lightport Why? We&#39;re going all-in on the MCP ecosystem – it&#39;s what we&#39;re best at. Open-sourcing the gateway is both a thank-you to the community that helped us grow and a way to keep us focused. The short backstory: Lightport began as a fork of Portkey. We needed a way to make various LLM providers OpenAI-compatible, and Portkey provided a solid foundation. But it also came with many higher-level features (guardrails, billing, etc.) that we didn&#39;t think belonged at this layer – and that made it hard to iterate on provider compatibility. So we slimmed it down, fixed bugs, added integration tests for 80+ providers, and shaped it into one thing: a reliable, lightweight layer that makes any LLM provider OpenAI-compatible. What&#39;s next: More modules will follow – guardrails, billing, retries, telemetry – each open-sourced as standalone middleware. We&#39;ll continue to maintain Lightport in the open, with a focus on OpenAI compatibility across LLM providers. For Glama users: The Glama AI gateway will continue to function as a privacy-first gateway, but we will support only a curated set of providers (OpenAI, Anthropic, Google, Grok, Groq, DeepSeek, Alibaba, Moonshot, and a few others). For everything else, OpenRouter is a great alternative. Try it, break it, build with it. I can&#39;t wait to see what you make. &#32; submitted by &#32; /u/punkpeye [link] &#32; [comments]",
-      "published": "2026-04-28T02:22:33+00:00"
-    },
-    {
-      "title": "Beyond the Chatbot Multi-AI Agentic system with Proxima",
-      "url": "https://www.reddit.com/r/webdev/comments/1sxawhg/beyond_the_chatbot_multiai_agentic_system_with/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sxawhg/beyond_the_chatbot_multiai_agentic_system_with/",
-      "author": "/u/Personal_Offer1551",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "I’ve been experimenting with agentic workflows lately, but the API costs for running multiple models Claude + GPT + Gemini + Perplexity) simultaneously were getting ridiculous. Also, most single-model prompts kept failing on complex architecture because there was no &quot;second opinion&quot; or verification. I spent few months building Proxima . It’s an open-source local server that connects your active browser providers to your IDE via MCP or RestAPI. What it actually does differently: Multi-Model Synergy: Instead of trusting one AI, I built a debate tool. You can make Claude and GPT argue over a technical decision in your terminal. Usually, the &quot;winner&quot; of that debate produces much cleaner code. Agentic Verification: I added a verify tool where one model writes the logic and another audits it, giving a confidence score. It’s been a lifesaver for catching hallucinated library methods before they hit my codebase. No API Keys: It uses a native provider engine to stream responses directly from the sessions you&#39;re already logged into. Deep Context Fixing: You can pipe build errors directly from the terminal: npm run build 2&gt;&amp;1 | proxima fix. It looks at the whole context to suggest a fix rather than just guessing. It’s got about 45+ tools for everything from security audits to building modular blueprints. I built it for my own workflow because I wanted a &quot;team of AIs&quot; rather than just a agent. It’s all on GitHub and runs locally on localhost:3210. If you’re into MCP or looking for a way to use multiple AIs without the API tax, check it out. Github: https://github.com/Zen4-bit/Proxima &#32; submitted by &#32; /u/Personal_Offer1551 [link] &#32; [comments]",
-      "published": "2026-04-27T17:42:23+00:00"
-    },
-    {
-      "title": "Glyphborn — Language Learning as a Roguelike",
-      "url": "https://www.reddit.com/r/webdev/comments/1sxcsrq/glyphborn_language_learning_as_a_roguelike/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sxcsrq/glyphborn_language_learning_as_a_roguelike/",
-      "author": "/u/Remohw",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "Glyphborn — Language Learning as a Roguelike I built a roguelike where language is the magic system. It&#39;s open source, half-finished, and I&#39;d love help breaking it. The problem Three years of streaks, flashcards, and very polite owls have given me roughly the vocabulary of a tired toddler. I love learning languages. I hate every app that&#39;s tried to teach me one. So I built the thing I actually wanted to play. What it is Glyphborn is a browser roguelike where every enemy on the floor is a real word in the language you&#39;re learning. The fire elemental is 火. To kill it, you decode it. Get the quiz right — the door opens. Master a glyph, and the next time it appears on a tile, it shows up dim and weak. Spaced repetition, but with a sword. The architecture The LLM is the Dungeon Master. One Claude call at the start of a run generates the entire dungeon — floors, enemies, quizzes calibrated to your level, a boss riddle, and a merchant who insists on haggling in Mandarin. Then the game runs fully offline. Adding a new language is basically: drop some seed words in a file, let Claude do the worldbuilding. Adding Russian took an afternoon. Adding Arabic took an afternoon and a small existential crisis about right-to-left text. The honest part It&#39;s not finished. The Arabic still has rough edges. The mobile controls technically work, in the way a folding chair technically works. There&#39;s a TODO list I refuse to look at directly. I&#39;m publishing it anyway — because the alternative is polishing it forever in private and never showing anyone. Why I want collaborators The languages I most want to add are ones I don&#39;t speak well enough to seed alone. The community-runs system is already wired: anyone can publish a generated bundle to the shared library. It&#39;s only as good as the people uploading. If you&#39;re a language learner, a teacher, a gamedev person, or someone who&#39;s looked at a Duolingo streak and felt absolutely nothing — please come help. For devs Stack: React 19 + TypeScript (strict), Vite, Zustand, HTML5 Canvas No game framework — handwritten FOV and scanlines No Math.random() — every run is seeded for replays and deterministic tests Auth/sync: Supabase (optional cloud sync) LLM: Anthropic Onboarding: there&#39;s a CLAUDE.md that explains the rules so you don&#39;t have to spelunk ⭐ the repo, open an issue, fork it and break it. I&#39;ll be in the issues, gently apologising. https://github.com/sullytobias/GLYPHBORN (The REPO) https://sullytobias.github.io/GLYPHBORN/ (The APP) &#32; submitted by &#32; /u/Remohw [link] &#32; [comments]",
-      "published": "2026-04-27T18:48:02+00:00"
-    },
-    {
-      "title": "Genuinely starting to get bored of my portfolio, i am in dire need for advice.",
-      "url": "http://www.kitmane.com",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sx6g54/genuinely_starting_to_get_bored_of_my_portfolio_i/",
-      "author": "/u/ismailkit",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "Not an ad to my services although the site advertises my services, i built this a year ago, i was hyped about threejs and took time to learn both 3d and threejs for a single globe animation i was fantasizing about for years, then i made it... A year later it started looking like the most mid portfolio out there, i am a UX developer, a portfolio is representation of my work. &#32; submitted by &#32; /u/ismailkit [link] &#32; [comments]",
-      "published": "2026-04-27T15:07:21+00:00"
-    },
-    {
-      "title": "Getting started with freelancing landing pages and simple static sites",
-      "url": "https://www.reddit.com/r/webdev/comments/1sx56ue/getting_started_with_freelancing_landing_pages/",
-      "permalink": "https://www.reddit.com/r/webdev/comments/1sx56ue/getting_started_with_freelancing_landing_pages/",
-      "author": "/u/Dtarvin",
-      "subreddit": "webdev",
-      "score": null,
-      "num_comments": null,
-      "selftext": "I hope I’m not breaking the rules. I’m trying to be specific with my questions. If I am breaking the rules with this post, I would appreciate suggestions on making my questions specific enough to be allowed on here. I am an Associate Software Engineer full-time and instructor part-time. I have taught Web Development for a few years as a second job. However, I have never actually done web development for actual clients before. The teaching job is now on hold while the nonprofit running it reorients itself. So I would like to start doing freelance web development work in the meantime. I want to start off simple with some basic landing pages and simple static sites. So my first question is, in this day and age, what types of clients would still benefit from landing pages and simple static sites? Or does everything need to be interactive now? Second question: for local work (not Upwork, etc), what is a good way to find clients? With my full-time job I don’t know that I would be able to attend networking events, and past experience with those when I did other types of work seemed to never really produce leads anyway. Participants never really gave each other work. So how else would you find clients? Third question: should I make pages from scratch, or should I take advantage of something like Wix to start with and customize? It seems many freelancers use Wix or similar website building resources. But how do you explain that use to a client without having them thinking they could have just created something Wix themselves? Fourth question: how much should one charge for a simple landing site or a simple five page static site? &#32; submitted by &#32; /u/Dtarvin [link] &#32; [comments]",
-      "published": "2026-04-27T14:22:47+00:00"
-    }
-  ]
-}
+Request error: Request failed with status code 429
+✖ Request failed. Check network/API settings and try again.
 ```
 
 ## 2. Monthly Stack Trends
@@ -926,31 +811,26 @@ node bin/main.js --json github -s monthly -l go ; node bin/main.js --json github
   "language": "go",
   "items": [
     {
-      "author": "Wei-Shaw",
-      "repo": "sub2api",
-      "avatar": "https://github.com/Wei-Shaw.png",
-      "repo_link": "https://github.com/Wei-Shaw/sub2api",
-      "desc": "Sub2API-CRS2 一站式开源中转服务，让 Claude、Openai 、Gemini、Antigravity订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+      "author": "BaaRai",
+      "repo": "ARTEX",
+      "avatar": "https://github.com/BaaRai.png",
+      "repo_link": "https://github.com/BaaRai/ARTEX",
+      "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "lang": "Go",
       "languageColor": "#00ADD8",
       "stars": 0,
-      "forks": 2867,
-      "added_stars": 7435,
+      "forks": 18709,
+      "added_stars": 33170,
       "builtBy": [
         {
-          "username": "Wei-Shaw",
-          "href": "https://github.com/Wei-Shaw",
-          "avatar": "https://avatars.githubusercontent.com/u/26101719"
+          "username": "BaaRai",
+          "href": "https://github.com/BaaRai",
+          "avatar": "https://avatars.githubusercontent.com/u/130491490"
         },
         {
-          "username": "IanShaw027",
-          "href": "https://github.com/IanShaw027",
-          "avatar": "https://avatars.githubusercontent.com/u/131567472"
-        },
-        {
-          "username": "touwaeriol",
-          "href": "https://github.com/touwaeriol",
-          "avatar": "https://avatars.githubusercontent.com/u/52620633"
+          "username": "Autumn-27",
+          "href": "https://github.com/Autumn-27",
+          "avatar": "https://avatars.githubusercontent.com/u/53844290"
         },
         {
           "username": "claude",
@@ -958,150 +838,106 @@ node bin/main.js --json github -s monthly -l go ; node bin/main.js --json github
           "avatar": "https://avatars.githubusercontent.com/u/81847"
         },
         {
-          "username": "slovx2",
-          "href": "https://github.com/slovx2",
-          "avatar": "https://avatars.githubusercontent.com/u/2713715"
+          "username": "renaesop",
+          "href": "https://github.com/renaesop",
+          "avatar": "https://avatars.githubusercontent.com/u/5894477"
+        },
+        {
+          "username": "Coff0xc",
+          "href": "https://github.com/Coff0xc",
+          "avatar": "https://avatars.githubusercontent.com/u/184964491"
         }
       ]
     },
     {
-      "author": "harness",
-      "repo": "harness",
-      "avatar": "https://github.com/harness.png",
-      "repo_link": "https://github.com/harness/harness",
-      "desc": "Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries.",
+      "author": "grafana",
+      "repo": "grafana",
+      "avatar": "https://github.com/grafana.png",
+      "repo_link": "https://github.com/grafana/grafana",
+      "desc": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "lang": "Go",
       "languageColor": "#00ADD8",
       "stars": 0,
-      "forks": 3064,
-      "added_stars": 1550,
+      "forks": 15121,
+      "added_stars": 976,
       "builtBy": [
         {
-          "username": "johannesHarness",
-          "href": "https://github.com/johannesHarness",
-          "avatar": "https://avatars.githubusercontent.com/u/98799615"
+          "username": "torkelo",
+          "href": "https://github.com/torkelo",
+          "avatar": "https://avatars.githubusercontent.com/u/10999"
         },
         {
-          "username": "marko-gacesa",
-          "href": "https://github.com/marko-gacesa",
-          "avatar": "https://avatars.githubusercontent.com/u/1862257"
+          "username": "bergquist",
+          "href": "https://github.com/bergquist",
+          "avatar": "https://avatars.githubusercontent.com/u/618863"
         },
         {
-          "username": "cjlee01",
-          "href": "https://github.com/cjlee01",
-          "avatar": "https://avatars.githubusercontent.com/u/92757601"
+          "username": "ryantxu",
+          "href": "https://github.com/ryantxu",
+          "avatar": "https://avatars.githubusercontent.com/u/705951"
         },
         {
-          "username": "shivanand-harness",
-          "href": "https://github.com/shivanand-harness",
-          "avatar": "https://avatars.githubusercontent.com/u/148759765"
-        },
-        {
-          "username": "tan-nhu",
-          "href": "https://github.com/tan-nhu",
-          "avatar": "https://avatars.githubusercontent.com/u/29714664"
+          "username": "ashharrison90",
+          "href": "https://github.com/ashharrison90",
+          "avatar": "https://avatars.githubusercontent.com/u/20999846"
         }
       ]
     },
     {
-      "author": "QuantumNous",
-      "repo": "new-api",
-      "avatar": "https://github.com/QuantumNous.png",
-      "repo_link": "https://github.com/QuantumNous/new-api",
-      "desc": "A unified AI model hub for aggregation & distribution. It supports cross-converting various LLMs into OpenAI-compatible, Claude-compatible, or Gemini-compatible formats. A centralized gateway for personal and enterprise model management. 🍥",
+      "author": "cli",
+      "repo": "cli",
+      "avatar": "https://github.com/cli.png",
+      "repo_link": "https://github.com/cli/cli",
+      "desc": "GitHub’s official command line tool",
       "lang": "Go",
       "languageColor": "#00ADD8",
       "stars": 0,
-      "forks": 6234,
-      "added_stars": 6083,
+      "forks": 9491,
+      "added_stars": 933,
       "builtBy": [
         {
-          "username": "Calcium-Ion",
-          "href": "https://github.com/Calcium-Ion",
-          "avatar": "https://avatars.githubusercontent.com/u/61247483"
+          "username": "mislav",
+          "href": "https://github.com/mislav",
+          "avatar": "https://avatars.githubusercontent.com/u/887"
         },
         {
-          "username": "seefs001",
-          "href": "https://github.com/seefs001",
-          "avatar": "https://avatars.githubusercontent.com/u/40468931"
+          "username": "vilmibm",
+          "href": "https://github.com/vilmibm",
+          "avatar": "https://avatars.githubusercontent.com/u/98482"
         },
         {
-          "username": "t0ng7u",
-          "href": "https://github.com/t0ng7u",
-          "avatar": "https://avatars.githubusercontent.com/u/133845290"
+          "username": "BagToad",
+          "href": "https://github.com/BagToad",
+          "avatar": "https://avatars.githubusercontent.com/u/47394200"
         },
         {
-          "username": "songquanpeng",
-          "href": "https://github.com/songquanpeng",
-          "avatar": "https://avatars.githubusercontent.com/u/39998050"
+          "username": "williammartin",
+          "href": "https://github.com/williammartin",
+          "avatar": "https://avatars.githubusercontent.com/u/1611510"
+        },
+        {
+          "username": "babakks",
+          "href": "https://github.com/babakks",
+          "avatar": "https://avatars.githubusercontent.com/u/36728931"
         }
       ]
     },
     {
-      "author": "steipete",
-      "repo": "wacli",
-      "avatar": "https://github.com/steipete.png",
-      "repo_link": "https://github.com/steipete/wacli",
-      "desc": "WhatsApp CLI",
+      "author": "multica-ai",
+      "repo": "multica",
+      "avatar": "https://github.com/multica-ai.png",
+      "repo_link": "https://github.com/multica-ai/multica",
+      "desc": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "lang": "Go",
       "languageColor": "#00ADD8",
       "stars": 0,
-      "forks": 250,
-      "added_stars": 1456,
+      "forks": 8113,
+      "added_stars": 4160,
       "builtBy": [
         {
-          "username": "steipete",
-          "href": "https://github.com/steipete",
-          "avatar": "https://avatars.githubusercontent.com/u/58493"
-        },
-        {
-          "username": "draix",
-          "href": "https://github.com/draix",
-          "avatar": "https://avatars.githubusercontent.com/u/270983"
-        },
-        {
-          "username": "dinakars777",
-          "href": "https://github.com/dinakars777",
-          "avatar": "https://avatars.githubusercontent.com/u/250428393"
-        },
-        {
-          "username": "shaun0927",
-          "href": "https://github.com/shaun0927",
-          "avatar": "https://avatars.githubusercontent.com/u/70629228"
-        },
-        {
-          "username": "plattenschieber",
-          "href": "https://github.com/plattenschieber",
-          "avatar": "https://avatars.githubusercontent.com/u/1213794"
-        }
-      ]
-    },
-    {
-      "author": "Gentleman-Programming",
-      "repo": "gentle-ai",
-      "avatar": "https://github.com/Gentleman-Programming.png",
-      "repo_link": "https://github.com/Gentleman-Programming/gentle-ai",
-      "desc": "",
-      "lang": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 0,
-      "forks": 301,
-      "added_stars": 1361,
-      "builtBy": [
-        {
-          "username": "Alan-TheGentleman",
-          "href": "https://github.com/Alan-TheGentleman",
-          "avatar": "https://avatars.githubusercontent.com/u/6935240"
-        },
-        {
-          "username": "tonyblu331",
-          "href": "https://github.com/tonyblu331",
-          "avatar": "https://avatars.githubusercontent.com/u/16378197"
-        },
-        {
-          "username": "IrrealV",
-          "href": "https://github.com/IrrealV",
-          "avatar": "https://avatars.githubusercontent.com/u/56964704"
+          "username": "multica-agent",
+          "href": "https://github.com/multica-agent",
+          "avatar": "https://avatars.githubusercontent.com/u/280515704"
         },
         {
           "username": "claude",
@@ -1109,379 +945,136 @@ node bin/main.js --json github -s monthly -l go ; node bin/main.js --json github
           "avatar": "https://avatars.githubusercontent.com/u/81847"
         },
         {
-          "username": "Tech-Codde",
-          "href": "https://github.com/Tech-Codde",
-          "avatar": "https://avatars.githubusercontent.com/u/77520396"
+          "username": "Bohan-J",
+          "href": "https://github.com/Bohan-J",
+          "avatar": "https://avatars.githubusercontent.com/u/52446949"
+        },
+        {
+          "username": "forrestchang",
+          "href": "https://github.com/forrestchang",
+          "avatar": "https://avatars.githubusercontent.com/u/7857126"
+        },
+        {
+          "username": "NevilleQingNY",
+          "href": "https://github.com/NevilleQingNY",
+          "avatar": "https://avatars.githubusercontent.com/u/145280634"
         }
       ]
     },
     {
-      "author": "maximhq",
-      "repo": "bifrost",
-      "avatar": "https://github.com/maximhq.png",
-      "repo_link": "https://github.com/maximhq/bifrost",
-      "desc": "Fastest enterprise AI gateway (50x faster than LiteLLM) with adaptive load balancer, cluster mode, guardrails, 1000+ models support & <100 µs overhead at 5k RPS.",
+      "author": "tailscale",
+      "repo": "tailscale",
+      "avatar": "https://github.com/tailscale.png",
+      "repo_link": "https://github.com/tailscale/tailscale",
+      "desc": "The easiest, most secure way to use WireGuard and 2FA.",
       "lang": "Go",
       "languageColor": "#00ADD8",
       "stars": 0,
-      "forks": 518,
-      "added_stars": 1120,
+      "forks": 3745,
+      "added_stars": 2338,
       "builtBy": [
         {
-          "username": "akshaydeo",
-          "href": "https://github.com/akshaydeo",
-          "avatar": "https://avatars.githubusercontent.com/u/1050029"
+          "username": "bradfitz",
+          "href": "https://github.com/bradfitz",
+          "avatar": "https://avatars.githubusercontent.com/u/2621"
         },
         {
-          "username": "Pratham-Mishra04",
-          "href": "https://github.com/Pratham-Mishra04",
-          "avatar": "https://avatars.githubusercontent.com/u/99235987"
+          "username": "danderson",
+          "href": "https://github.com/danderson",
+          "avatar": "https://avatars.githubusercontent.com/u/1918"
         },
         {
-          "username": "TejasGhatte",
-          "href": "https://github.com/TejasGhatte",
-          "avatar": "https://avatars.githubusercontent.com/u/64637256"
+          "username": "raggi",
+          "href": "https://github.com/raggi",
+          "avatar": "https://avatars.githubusercontent.com/u/348"
         },
         {
-          "username": "impoiler",
-          "href": "https://github.com/impoiler",
-          "avatar": "https://avatars.githubusercontent.com/u/83772622"
+          "username": "josharian",
+          "href": "https://github.com/josharian",
+          "avatar": "https://avatars.githubusercontent.com/u/67496"
+        },
+        {
+          "username": "andrew-d",
+          "href": "https://github.com/andrew-d",
+          "avatar": "https://avatars.githubusercontent.com/u/1079173"
         }
       ]
     },
     {
-      "author": "chenhg5",
-      "repo": "cc-connect",
-      "avatar": "https://github.com/chenhg5.png",
-      "repo_link": "https://github.com/chenhg5/cc-connect",
-      "desc": "Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to messaging platforms (Feishu/Lark, DingTalk, Slack, Telegram, Discord, LINE, WeChat Work). Chat with your AI dev assistant from anywhere — no public IP required for most platforms.",
+      "author": "traefik",
+      "repo": "traefik",
+      "avatar": "https://github.com/traefik.png",
+      "repo_link": "https://github.com/traefik/traefik",
+      "desc": "The Cloud Native Application Proxy",
       "lang": "Go",
       "languageColor": "#00ADD8",
       "stars": 0,
-      "forks": 610,
-      "added_stars": 3196,
+      "forks": 6422,
+      "added_stars": 787,
       "builtBy": [
         {
-          "username": "claude",
-          "href": "https://github.com/claude",
-          "avatar": "https://avatars.githubusercontent.com/u/81847"
+          "username": "ldez",
+          "href": "https://github.com/ldez",
+          "avatar": "https://avatars.githubusercontent.com/u/5674651"
         },
         {
-          "username": "chenhg5",
-          "href": "https://github.com/chenhg5",
-          "avatar": "https://avatars.githubusercontent.com/u/4344486"
+          "username": "emilevauge",
+          "href": "https://github.com/emilevauge",
+          "avatar": "https://avatars.githubusercontent.com/u/6207234"
         },
         {
-          "username": "kevinWangSheng",
-          "href": "https://github.com/kevinWangSheng",
-          "avatar": "https://avatars.githubusercontent.com/u/118158941"
+          "username": "rtribotte",
+          "href": "https://github.com/rtribotte",
+          "avatar": "https://avatars.githubusercontent.com/u/13045437"
         },
         {
-          "username": "q107580018",
-          "href": "https://github.com/q107580018",
-          "avatar": "https://avatars.githubusercontent.com/u/44695873"
+          "username": "kevinpollet",
+          "href": "https://github.com/kevinpollet",
+          "avatar": "https://avatars.githubusercontent.com/u/299142"
         },
         {
-          "username": "xxb",
-          "href": "https://github.com/xxb",
-          "avatar": "https://avatars.githubusercontent.com/u/1808765"
+          "username": "mmatur",
+          "href": "https://github.com/mmatur",
+          "avatar": "https://avatars.githubusercontent.com/u/1776972"
         }
       ]
     },
     {
-      "author": "mostlygeek",
-      "repo": "llama-swap",
-      "avatar": "https://github.com/mostlygeek.png",
-      "repo_link": "https://github.com/mostlygeek/llama-swap",
-      "desc": "Reliable model swapping for any local OpenAI/Anthropic compatible server - llama.cpp, vllm, etc",
+      "author": "google-gemini",
+      "repo": "gemini-api-cli",
+      "avatar": "https://github.com/google-gemini.png",
+      "repo_link": "https://github.com/google-gemini/gemini-api-cli",
+      "desc": "An (experimental) CLI for the Gemini API",
       "lang": "Go",
       "languageColor": "#00ADD8",
       "stars": 0,
-      "forks": 290,
-      "added_stars": 767,
+      "forks": 418,
+      "added_stars": 3631,
       "builtBy": [
         {
-          "username": "mostlygeek",
-          "href": "https://github.com/mostlygeek",
-          "avatar": "https://avatars.githubusercontent.com/u/83972"
+          "username": "philschmid",
+          "href": "https://github.com/philschmid",
+          "avatar": "https://avatars.githubusercontent.com/u/32632186"
         },
         {
-          "username": "claude",
-          "href": "https://github.com/claude",
-          "avatar": "https://avatars.githubusercontent.com/u/81847"
+          "username": "wanlin31",
+          "href": "https://github.com/wanlin31",
+          "avatar": "https://avatars.githubusercontent.com/u/67486458"
         },
         {
-          "username": "ryan-steed-usa",
-          "href": "https://github.com/ryan-steed-usa",
-          "avatar": "https://avatars.githubusercontent.com/u/240190636"
+          "username": "MarkDaoust",
+          "href": "https://github.com/MarkDaoust",
+          "avatar": "https://avatars.githubusercontent.com/u/1414837"
         },
         {
-          "username": "shirayu",
-          "href": "https://github.com/shirayu",
-          "avatar": "https://avatars.githubusercontent.com/u/963961"
+          "username": "LyalinDotCom",
+          "href": "https://github.com/LyalinDotCom",
+          "avatar": "https://avatars.githubusercontent.com/u/2363526"
         },
         {
-          "username": "Thammachart",
-          "href": "https://github.com/Thammachart",
-          "avatar": "https://avatars.githubusercontent.com/u/1731496"
-        }
-      ]
-    },
-    {
-      "author": "XTLS",
-      "repo": "Xray-core",
-      "avatar": "https://github.com/XTLS.png",
-      "repo_link": "https://github.com/XTLS/Xray-core",
-      "desc": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-      "lang": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 0,
-      "forks": 5274,
-      "added_stars": 1768,
-      "builtBy": [
-        {
-          "username": "RPRX",
-          "href": "https://github.com/RPRX",
-          "avatar": "https://avatars.githubusercontent.com/u/63339210"
-        },
-        {
-          "username": "yuhan6665",
-          "href": "https://github.com/yuhan6665",
-          "avatar": "https://avatars.githubusercontent.com/u/1588741"
-        },
-        {
-          "username": "Fangliding",
-          "href": "https://github.com/Fangliding",
-          "avatar": "https://avatars.githubusercontent.com/u/45535409"
-        },
-        {
-          "username": "mmmray",
-          "href": "https://github.com/mmmray",
-          "avatar": "https://avatars.githubusercontent.com/u/142015632"
-        }
-      ]
-    },
-    {
-      "author": "googleapis",
-      "repo": "mcp-toolbox",
-      "avatar": "https://github.com/googleapis.png",
-      "repo_link": "https://github.com/googleapis/mcp-toolbox",
-      "desc": "MCP Toolbox for Databases is an open source MCP server for databases.",
-      "lang": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 0,
-      "forks": 1486,
-      "added_stars": 1330,
-      "builtBy": [
-        {
-          "username": "Yuan325",
-          "href": "https://github.com/Yuan325",
-          "avatar": "https://avatars.githubusercontent.com/u/45984206"
-        },
-        {
-          "username": "twishabansal",
-          "href": "https://github.com/twishabansal",
-          "avatar": "https://avatars.githubusercontent.com/u/58483338"
-        },
-        {
-          "username": "duwenxin99",
-          "href": "https://github.com/duwenxin99",
-          "avatar": "https://avatars.githubusercontent.com/u/117315983"
-        },
-        {
-          "username": "averikitsch",
-          "href": "https://github.com/averikitsch",
-          "avatar": "https://avatars.githubusercontent.com/u/6519888"
-        }
-      ]
-    },
-    {
-      "author": "SagerNet",
-      "repo": "sing-box",
-      "avatar": "https://github.com/SagerNet.png",
-      "repo_link": "https://github.com/SagerNet/sing-box",
-      "desc": "The universal proxy platform",
-      "lang": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 0,
-      "forks": 3910,
-      "added_stars": 1498,
-      "builtBy": [
-        {
-          "username": "nekohasekai",
-          "href": "https://github.com/nekohasekai",
-          "avatar": "https://avatars.githubusercontent.com/u/56506714"
-        },
-        {
-          "username": "dyhkwong",
-          "href": "https://github.com/dyhkwong",
-          "avatar": "https://avatars.githubusercontent.com/u/50692134"
-        },
-        {
-          "username": "H1JK",
-          "href": "https://github.com/H1JK",
-          "avatar": "https://avatars.githubusercontent.com/u/106379370"
-        },
-        {
-          "username": "arm64v8a",
-          "href": "https://github.com/arm64v8a",
-          "avatar": "https://avatars.githubusercontent.com/u/48624112"
-        }
-      ]
-    },
-    {
-      "author": "ollama",
-      "repo": "ollama",
-      "avatar": "https://github.com/ollama.png",
-      "repo_link": "https://github.com/ollama/ollama",
-      "desc": "Get up and running with Kimi-K2.5, GLM-5, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "lang": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 0,
-      "forks": 15846,
-      "added_stars": 4615,
-      "builtBy": [
-        {
-          "username": "mxyng",
-          "href": "https://github.com/mxyng",
-          "avatar": "https://avatars.githubusercontent.com/u/2372640"
-        },
-        {
-          "username": "jmorganca",
-          "href": "https://github.com/jmorganca",
-          "avatar": "https://avatars.githubusercontent.com/u/251292"
-        },
-        {
-          "username": "dhiltgen",
-          "href": "https://github.com/dhiltgen",
-          "avatar": "https://avatars.githubusercontent.com/u/4033016"
-        },
-        {
-          "username": "BruceMacD",
-          "href": "https://github.com/BruceMacD",
-          "avatar": "https://avatars.githubusercontent.com/u/5853428"
-        },
-        {
-          "username": "jessegross",
-          "href": "https://github.com/jessegross",
-          "avatar": "https://avatars.githubusercontent.com/u/6468499"
-        }
-      ]
-    },
-    {
-      "author": "henrygd",
-      "repo": "beszel",
-      "avatar": "https://github.com/henrygd.png",
-      "repo_link": "https://github.com/henrygd/beszel",
-      "desc": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-      "lang": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 0,
-      "forks": 753,
-      "added_stars": 1227,
-      "builtBy": [
-        {
-          "username": "henrygd",
-          "href": "https://github.com/henrygd",
-          "avatar": "https://avatars.githubusercontent.com/u/8519632"
-        },
-        {
-          "username": "svenvg93",
-          "href": "https://github.com/svenvg93",
-          "avatar": "https://avatars.githubusercontent.com/u/4511676"
-        },
-        {
-          "username": "a-mnich",
-          "href": "https://github.com/a-mnich",
-          "avatar": "https://avatars.githubusercontent.com/u/56564725"
-        },
-        {
-          "username": "stanol",
-          "href": "https://github.com/stanol",
-          "avatar": "https://avatars.githubusercontent.com/u/27770896"
-        },
-        {
-          "username": "arsfy",
-          "href": "https://github.com/arsfy",
-          "avatar": "https://avatars.githubusercontent.com/u/93700457"
-        }
-      ]
-    },
-    {
-      "author": "masterking32",
-      "repo": "MasterDnsVPN",
-      "avatar": "https://github.com/masterking32.png",
-      "repo_link": "https://github.com/masterking32/MasterDnsVPN",
-      "desc": "Advanced DNS tunneling VPN for censorship bypass, optimized beyond DNSTT and SlipStream with low-overhead ARQ, resolver load balancing, high packet-loss stability and speed.",
-      "lang": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 0,
-      "forks": 93,
-      "added_stars": 833,
-      "builtBy": [
-        {
-          "username": "masterking32",
-          "href": "https://github.com/masterking32",
-          "avatar": "https://avatars.githubusercontent.com/u/1076030"
-        },
-        {
-          "username": "abolix",
-          "href": "https://github.com/abolix",
-          "avatar": "https://avatars.githubusercontent.com/u/20380298"
-        },
-        {
-          "username": "PentSec",
-          "href": "https://github.com/PentSec",
-          "avatar": "https://avatars.githubusercontent.com/u/11955573"
-        },
-        {
-          "username": "MahdiMirzadeh",
-          "href": "https://github.com/MahdiMirzadeh",
-          "avatar": "https://avatars.githubusercontent.com/u/63877463"
-        },
-        {
-          "username": "typerhack",
-          "href": "https://github.com/typerhack",
-          "avatar": "https://avatars.githubusercontent.com/u/22979706"
-        }
-      ]
-    },
-    {
-      "author": "evcc-io",
-      "repo": "evcc",
-      "avatar": "https://github.com/evcc-io.png",
-      "repo_link": "https://github.com/evcc-io/evcc",
-      "desc": "solar charging ☀️🚘",
-      "lang": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 0,
-      "forks": 1295,
-      "added_stars": 205,
-      "builtBy": [
-        {
-          "username": "andig",
-          "href": "https://github.com/andig",
-          "avatar": "https://avatars.githubusercontent.com/u/184815"
-        },
-        {
-          "username": "naltatis",
-          "href": "https://github.com/naltatis",
-          "avatar": "https://avatars.githubusercontent.com/u/152287"
-        },
-        {
-          "username": "premultiply",
-          "href": "https://github.com/premultiply",
-          "avatar": "https://avatars.githubusercontent.com/u/4681172"
-        },
-        {
-          "username": "weblate",
-          "href": "https://github.com/weblate",
-          "avatar": "https://avatars.githubusercontent.com/u/1607653"
-        },
-        {
-          "username": "DerAndereAndi",
-          "href": "https://github.com/DerAndereAndi",
-          "avatar": "https://avatars.githubusercontent.com/u/42185"
+          "username": "2ynn",
+          "href": "https://github.com/2ynn",
+          "avatar": "https://avatars.githubusercontent.com/u/41802320"
         }
       ]
     },
@@ -1494,8 +1087,8 @@ node bin/main.js --json github -s monthly -l go ; node bin/main.js --json github
       "lang": "Go",
       "languageColor": "#00ADD8",
       "stars": 0,
-      "forks": 5128,
-      "added_stars": 2136,
+      "forks": 5722,
+      "added_stars": 1684,
       "builtBy": [
         {
           "username": "calmh",
@@ -1525,65 +1118,576 @@ node bin/main.js --json github -s monthly -l go ; node bin/main.js --json github
       ]
     },
     {
-      "author": "versity",
-      "repo": "versitygw",
-      "avatar": "https://github.com/versity.png",
-      "repo_link": "https://github.com/versity/versitygw",
-      "desc": "A simple to deploy but feature rich S3 object storage server for your filesystem",
+      "author": "gofiber",
+      "repo": "fiber",
+      "avatar": "https://github.com/gofiber.png",
+      "repo_link": "https://github.com/gofiber/fiber",
+      "desc": "⚡️ Express inspired web framework written in Go",
       "lang": "Go",
       "languageColor": "#00ADD8",
       "stars": 0,
-      "forks": 247,
-      "added_stars": 964,
+      "forks": 2206,
+      "added_stars": 1064,
       "builtBy": [
         {
-          "username": "benmcclelland",
-          "href": "https://github.com/benmcclelland",
-          "avatar": "https://avatars.githubusercontent.com/u/2184287"
+          "username": "ReneWerner87",
+          "href": "https://github.com/ReneWerner87",
+          "avatar": "https://avatars.githubusercontent.com/u/7063188"
         },
         {
-          "username": "mlt180",
-          "href": "https://github.com/mlt180",
-          "avatar": "https://avatars.githubusercontent.com/u/62040422"
+          "username": "Fenny",
+          "href": "https://github.com/Fenny",
+          "avatar": "https://avatars.githubusercontent.com/u/25108519"
         },
         {
-          "username": "niksis02",
-          "href": "https://github.com/niksis02",
-          "avatar": "https://avatars.githubusercontent.com/u/82755277"
+          "username": "gaby",
+          "href": "https://github.com/gaby",
+          "avatar": "https://avatars.githubusercontent.com/u/835733"
         },
         {
-          "username": "lrm25",
-          "href": "https://github.com/lrm25",
-          "avatar": "https://avatars.githubusercontent.com/u/19983726"
+          "username": "claude",
+          "href": "https://github.com/claude",
+          "avatar": "https://avatars.githubusercontent.com/u/81847"
         }
       ]
     },
     {
-      "author": "anchore",
-      "repo": "syft",
-      "avatar": "https://github.com/anchore.png",
-      "repo_link": "https://github.com/anchore/syft",
-      "desc": "CLI tool and library for generating a Software Bill of Materials from container images and filesystems",
+      "author": "aquasecurity",
+      "repo": "trivy",
+      "avatar": "https://github.com/aquasecurity.png",
+      "repo_link": "https://github.com/aquasecurity/trivy",
+      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "lang": "Go",
       "languageColor": "#00ADD8",
       "stars": 0,
-      "forks": 845,
-      "added_stars": 248,
+      "forks": 1129,
+      "added_stars": 1749,
       "builtBy": [
         {
-          "username": "wagoodman",
-          "href": "https://github.com/wagoodman",
-          "avatar": "https://avatars.githubusercontent.com/u/590471"
+          "username": "knqyf263",
+          "href": "https://github.com/knqyf263",
+          "avatar": "https://avatars.githubusercontent.com/u/2253692"
         },
         {
-          "username": "spiffcs",
-          "href": "https://github.com/spiffcs",
-          "avatar": "https://avatars.githubusercontent.com/u/32073428"
+          "username": "DmitriyLewen",
+          "href": "https://github.com/DmitriyLewen",
+          "avatar": "https://avatars.githubusercontent.com/u/91113035"
         },
         {
-          "username": "kzantow",
-          "href": "https://github.com/kzantow",
-          "avatar": "https://avatars.githubusercontent.com/u/3009477"
+          "username": "nikpivkin",
+          "href": "https://github.com/nikpivkin",
+          "avatar": "https://avatars.githubusercontent.com/u/100182843"
+        },
+        {
+          "username": "simar7",
+          "href": "https://github.com/simar7",
+          "avatar": "https://avatars.githubusercontent.com/u/1254783"
+        }
+      ]
+    },
+    {
+      "author": "k3s-io",
+      "repo": "k3s",
+      "avatar": "https://github.com/k3s-io.png",
+      "repo_link": "https://github.com/k3s-io/k3s",
+      "desc": "Lightweight Kubernetes",
+      "lang": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 0,
+      "forks": 2838,
+      "added_stars": 436,
+      "builtBy": [
+        {
+          "username": "brandond",
+          "href": "https://github.com/brandond",
+          "avatar": "https://avatars.githubusercontent.com/u/370103"
+        },
+        {
+          "username": "erikwilson",
+          "href": "https://github.com/erikwilson",
+          "avatar": "https://avatars.githubusercontent.com/u/1999874"
+        },
+        {
+          "username": "dereknola",
+          "href": "https://github.com/dereknola",
+          "avatar": "https://avatars.githubusercontent.com/u/11727736"
+        },
+        {
+          "username": "ibuildthecloud",
+          "href": "https://github.com/ibuildthecloud",
+          "avatar": "https://avatars.githubusercontent.com/u/1754002"
+        },
+        {
+          "username": "manuelbuil",
+          "href": "https://github.com/manuelbuil",
+          "avatar": "https://avatars.githubusercontent.com/u/16151814"
+        }
+      ]
+    },
+    {
+      "author": "avelino",
+      "repo": "awesome-go",
+      "avatar": "https://github.com/avelino.png",
+      "repo_link": "https://github.com/avelino/awesome-go",
+      "desc": "A curated list of awesome Go frameworks, libraries and software",
+      "lang": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 0,
+      "forks": 13908,
+      "added_stars": 6371,
+      "builtBy": [
+        {
+          "username": "avelino",
+          "href": "https://github.com/avelino",
+          "avatar": "https://avatars.githubusercontent.com/u/31996"
+        },
+        {
+          "username": "mholt",
+          "href": "https://github.com/mholt",
+          "avatar": "https://avatars.githubusercontent.com/u/1128849"
+        },
+        {
+          "username": "kirillDanshin",
+          "href": "https://github.com/kirillDanshin",
+          "avatar": "https://avatars.githubusercontent.com/u/9026581"
+        },
+        {
+          "username": "dmitshur",
+          "href": "https://github.com/dmitshur",
+          "avatar": "https://avatars.githubusercontent.com/u/1924134"
+        },
+        {
+          "username": "kazhuravlev",
+          "href": "https://github.com/kazhuravlev",
+          "avatar": "https://avatars.githubusercontent.com/u/7666955"
+        }
+      ]
+    },
+    {
+      "author": "spf13",
+      "repo": "viper",
+      "avatar": "https://github.com/spf13.png",
+      "repo_link": "https://github.com/spf13/viper",
+      "desc": "Go configuration with fangs",
+      "lang": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 0,
+      "forks": 2176,
+      "added_stars": 237,
+      "builtBy": [
+        {
+          "username": "sagikazarmark",
+          "href": "https://github.com/sagikazarmark",
+          "avatar": "https://avatars.githubusercontent.com/u/1226384"
+        },
+        {
+          "username": "spf13",
+          "href": "https://github.com/spf13",
+          "avatar": "https://avatars.githubusercontent.com/u/173412"
+        },
+        {
+          "username": "bep",
+          "href": "https://github.com/bep",
+          "avatar": "https://avatars.githubusercontent.com/u/394382"
+        },
+        {
+          "username": "spacez320",
+          "href": "https://github.com/spacez320",
+          "avatar": "https://avatars.githubusercontent.com/u/805695"
+        }
+      ]
+    },
+    {
+      "author": "t8y2",
+      "repo": "motty",
+      "avatar": "https://github.com/t8y2.png",
+      "repo_link": "https://github.com/t8y2/motty",
+      "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "lang": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 0,
+      "forks": 523,
+      "added_stars": 3728,
+      "builtBy": [
+        {
+          "username": "t8y2",
+          "href": "https://github.com/t8y2",
+          "avatar": "https://avatars.githubusercontent.com/u/77960507"
+        },
+        {
+          "username": "DeanCen",
+          "href": "https://github.com/DeanCen",
+          "avatar": "https://avatars.githubusercontent.com/u/241120292"
+        },
+        {
+          "username": "Ezreal-byte",
+          "href": "https://github.com/Ezreal-byte",
+          "avatar": "https://avatars.githubusercontent.com/u/71426102"
+        },
+        {
+          "username": "docooler",
+          "href": "https://github.com/docooler",
+          "avatar": "https://avatars.githubusercontent.com/u/3860625"
+        },
+        {
+          "username": "ken0912",
+          "href": "https://github.com/ken0912",
+          "avatar": "https://avatars.githubusercontent.com/u/37362567"
+        }
+      ]
+    },
+    {
+      "author": "gohugoio",
+      "repo": "hugo",
+      "avatar": "https://github.com/gohugoio.png",
+      "repo_link": "https://github.com/gohugoio/hugo",
+      "desc": "The world’s fastest framework for building websites.",
+      "lang": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 0,
+      "forks": 8498,
+      "added_stars": 608,
+      "builtBy": [
+        {
+          "username": "bep",
+          "href": "https://github.com/bep",
+          "avatar": "https://avatars.githubusercontent.com/u/394382"
+        },
+        {
+          "username": "jmooring",
+          "href": "https://github.com/jmooring",
+          "avatar": "https://avatars.githubusercontent.com/u/335669"
+        },
+        {
+          "username": "spf13",
+          "href": "https://github.com/spf13",
+          "avatar": "https://avatars.githubusercontent.com/u/173412"
+        },
+        {
+          "username": "anthonyfok",
+          "href": "https://github.com/anthonyfok",
+          "avatar": "https://avatars.githubusercontent.com/u/1274764"
+        }
+      ]
+    },
+    {
+      "author": "rancher",
+      "repo": "rancher",
+      "avatar": "https://github.com/rancher.png",
+      "repo_link": "https://github.com/rancher/rancher",
+      "desc": "Complete container management platform",
+      "lang": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 0,
+      "forks": 3273,
+      "added_stars": 470,
+      "builtBy": [
+        {
+          "username": "ibuildthecloud",
+          "href": "https://github.com/ibuildthecloud",
+          "avatar": "https://avatars.githubusercontent.com/u/1754002"
+        },
+        {
+          "username": "kinarashah",
+          "href": "https://github.com/kinarashah",
+          "avatar": "https://avatars.githubusercontent.com/u/16870565"
+        },
+        {
+          "username": "dramich",
+          "href": "https://github.com/dramich",
+          "avatar": "https://avatars.githubusercontent.com/u/13897607"
+        },
+        {
+          "username": "jakefhyde",
+          "href": "https://github.com/jakefhyde",
+          "avatar": "https://avatars.githubusercontent.com/u/33796120"
+        },
+        {
+          "username": "jiaqiluo",
+          "href": "https://github.com/jiaqiluo",
+          "avatar": "https://avatars.githubusercontent.com/u/6218999"
+        }
+      ]
+    },
+    {
+      "author": "fluxcd",
+      "repo": "flux2",
+      "avatar": "https://github.com/fluxcd.png",
+      "repo_link": "https://github.com/fluxcd/flux2",
+      "desc": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "lang": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 0,
+      "forks": 858,
+      "added_stars": 367,
+      "builtBy": [
+        {
+          "username": "stefanprodan",
+          "href": "https://github.com/stefanprodan",
+          "avatar": "https://avatars.githubusercontent.com/u/3797675"
+        },
+        {
+          "username": "hiddeco",
+          "href": "https://github.com/hiddeco",
+          "avatar": "https://avatars.githubusercontent.com/u/10063039"
+        },
+        {
+          "username": "matheuscscp",
+          "href": "https://github.com/matheuscscp",
+          "avatar": "https://avatars.githubusercontent.com/u/2975506"
+        },
+        {
+          "username": "fluxcdbot",
+          "href": "https://github.com/fluxcdbot",
+          "avatar": "https://avatars.githubusercontent.com/u/53427796"
+        }
+      ]
+    },
+    {
+      "author": "juanfont",
+      "repo": "headscale",
+      "avatar": "https://github.com/juanfont.png",
+      "repo_link": "https://github.com/juanfont/headscale",
+      "desc": "An open source, self-hosted implementation of the Tailscale control server",
+      "lang": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 0,
+      "forks": 2694,
+      "added_stars": 1376,
+      "builtBy": [
+        {
+          "username": "kradalby",
+          "href": "https://github.com/kradalby",
+          "avatar": "https://avatars.githubusercontent.com/u/98431"
+        },
+        {
+          "username": "juanfont",
+          "href": "https://github.com/juanfont",
+          "avatar": "https://avatars.githubusercontent.com/u/181059"
+        },
+        {
+          "username": "nblock",
+          "href": "https://github.com/nblock",
+          "avatar": "https://avatars.githubusercontent.com/u/131119"
+        }
+      ]
+    },
+    {
+      "author": "rclone",
+      "repo": "rclone",
+      "avatar": "https://github.com/rclone.png",
+      "repo_link": "https://github.com/rclone/rclone",
+      "desc": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
+      "lang": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 0,
+      "forks": 5938,
+      "added_stars": 869,
+      "builtBy": [
+        {
+          "username": "ncw",
+          "href": "https://github.com/ncw",
+          "avatar": "https://avatars.githubusercontent.com/u/536803"
+        },
+        {
+          "username": "albertony",
+          "href": "https://github.com/albertony",
+          "avatar": "https://avatars.githubusercontent.com/u/12441419"
+        },
+        {
+          "username": "nielash",
+          "href": "https://github.com/nielash",
+          "avatar": "https://avatars.githubusercontent.com/u/31582349"
+        },
+        {
+          "username": "ivandeex",
+          "href": "https://github.com/ivandeex",
+          "avatar": "https://avatars.githubusercontent.com/u/9028053"
+        },
+        {
+          "username": "B4dM4n",
+          "href": "https://github.com/B4dM4n",
+          "avatar": "https://avatars.githubusercontent.com/u/448169"
+        }
+      ]
+    },
+    {
+      "author": "grafana",
+      "repo": "loki",
+      "avatar": "https://github.com/grafana.png",
+      "repo_link": "https://github.com/grafana/loki",
+      "desc": "Like Prometheus, but for logs.",
+      "lang": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 0,
+      "forks": 4264,
+      "added_stars": 576,
+      "builtBy": [
+        {
+          "username": "JStickler",
+          "href": "https://github.com/JStickler",
+          "avatar": "https://avatars.githubusercontent.com/u/4106682"
+        },
+        {
+          "username": "chaudum",
+          "href": "https://github.com/chaudum",
+          "avatar": "https://avatars.githubusercontent.com/u/281260"
+        },
+        {
+          "username": "cyriltovena",
+          "href": "https://github.com/cyriltovena",
+          "avatar": "https://avatars.githubusercontent.com/u/1053421"
+        }
+      ]
+    },
+    {
+      "author": "ollama",
+      "repo": "ollama",
+      "avatar": "https://github.com/ollama.png",
+      "repo_link": "https://github.com/ollama/ollama",
+      "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "lang": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 0,
+      "forks": 19874,
+      "added_stars": 4134,
+      "builtBy": [
+        {
+          "username": "mxyng",
+          "href": "https://github.com/mxyng",
+          "avatar": "https://avatars.githubusercontent.com/u/2372640"
+        },
+        {
+          "username": "dhiltgen",
+          "href": "https://github.com/dhiltgen",
+          "avatar": "https://avatars.githubusercontent.com/u/4033016"
+        },
+        {
+          "username": "jmorganca",
+          "href": "https://github.com/jmorganca",
+          "avatar": "https://avatars.githubusercontent.com/u/251292"
+        },
+        {
+          "username": "BruceMacD",
+          "href": "https://github.com/BruceMacD",
+          "avatar": "https://avatars.githubusercontent.com/u/5853428"
+        },
+        {
+          "username": "jessegross",
+          "href": "https://github.com/jessegross",
+          "avatar": "https://avatars.githubusercontent.com/u/6468499"
+        }
+      ]
+    },
+    {
+      "author": "jaegertracing",
+      "repo": "jaeger",
+      "avatar": "https://github.com/jaegertracing.png",
+      "repo_link": "https://github.com/jaegertracing/jaeger",
+      "desc": "CNCF Jaeger, a Distributed Tracing Platform",
+      "lang": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 0,
+      "forks": 3406,
+      "added_stars": 199,
+      "builtBy": [
+        {
+          "username": "yurishkuro",
+          "href": "https://github.com/yurishkuro",
+          "avatar": "https://avatars.githubusercontent.com/u/3523016"
+        },
+        {
+          "username": "renovate-bot",
+          "href": "https://github.com/renovate-bot",
+          "avatar": "https://avatars.githubusercontent.com/u/25180681"
+        },
+        {
+          "username": "claude",
+          "href": "https://github.com/claude",
+          "avatar": "https://avatars.githubusercontent.com/u/81847"
+        },
+        {
+          "username": "ysh-bot",
+          "href": "https://github.com/ysh-bot",
+          "avatar": "https://avatars.githubusercontent.com/u/262046922"
+        }
+      ]
+    },
+    {
+      "author": "goharbor",
+      "repo": "harbor",
+      "avatar": "https://github.com/goharbor.png",
+      "repo_link": "https://github.com/goharbor/harbor",
+      "desc": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "lang": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 0,
+      "forks": 5527,
+      "added_stars": 543,
+      "builtBy": [
+        {
+          "username": "ywk253100",
+          "href": "https://github.com/ywk253100",
+          "avatar": "https://avatars.githubusercontent.com/u/5835782"
+        },
+        {
+          "username": "reasonerjt",
+          "href": "https://github.com/reasonerjt",
+          "avatar": "https://avatars.githubusercontent.com/u/2390463"
+        },
+        {
+          "username": "wy65701436",
+          "href": "https://github.com/wy65701436",
+          "avatar": "https://avatars.githubusercontent.com/u/2841473"
+        },
+        {
+          "username": "steven-zou",
+          "href": "https://github.com/steven-zou",
+          "avatar": "https://avatars.githubusercontent.com/u/5753287"
+        },
+        {
+          "username": "wknet123",
+          "href": "https://github.com/wknet123",
+          "avatar": "https://avatars.githubusercontent.com/u/5027302"
+        }
+      ]
+    },
+    {
+      "author": "istio",
+      "repo": "istio",
+      "avatar": "https://github.com/istio.png",
+      "repo_link": "https://github.com/istio/istio",
+      "desc": "Connect, secure, control, and observe services.",
+      "lang": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 0,
+      "forks": 8520,
+      "added_stars": 151,
+      "builtBy": [
+        {
+          "username": "istio-testing",
+          "href": "https://github.com/istio-testing",
+          "avatar": "https://avatars.githubusercontent.com/u/25311884"
+        },
+        {
+          "username": "howardjohn",
+          "href": "https://github.com/howardjohn",
+          "avatar": "https://avatars.githubusercontent.com/u/623453"
+        },
+        {
+          "username": "hzxuzhonghu",
+          "href": "https://github.com/hzxuzhonghu",
+          "avatar": "https://avatars.githubusercontent.com/u/13374016"
+        },
+        {
+          "username": "ramaraochavali",
+          "href": "https://github.com/ramaraochavali",
+          "avatar": "https://avatars.githubusercontent.com/u/17204904"
+        },
+        {
+          "username": "kyessenov",
+          "href": "https://github.com/kyessenov",
+          "avatar": "https://avatars.githubusercontent.com/u/9537734"
         }
       ]
     }
@@ -1596,6 +1700,536 @@ node bin/main.js --json github -s monthly -l go ; node bin/main.js --json github
   "language": "python",
   "items": [
     {
+      "author": "p-e-w",
+      "repo": "heretic",
+      "avatar": "https://github.com/p-e-w.png",
+      "repo_link": "https://github.com/p-e-w/heretic",
+      "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "lang": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 11349,
+      "added_stars": 7115,
+      "builtBy": [
+        {
+          "username": "p-e-w",
+          "href": "https://github.com/p-e-w",
+          "avatar": "https://avatars.githubusercontent.com/u/2702526"
+        },
+        {
+          "username": "Vinay-Umrethe",
+          "href": "https://github.com/Vinay-Umrethe",
+          "avatar": "https://avatars.githubusercontent.com/u/175500353"
+        },
+        {
+          "username": "anrp",
+          "href": "https://github.com/anrp",
+          "avatar": "https://avatars.githubusercontent.com/u/1325515"
+        },
+        {
+          "username": "spikymoth",
+          "href": "https://github.com/spikymoth",
+          "avatar": "https://avatars.githubusercontent.com/u/133602907"
+        }
+      ]
+    },
+    {
+      "author": "langbot-app",
+      "repo": "LangBot",
+      "avatar": "https://github.com/langbot-app.png",
+      "repo_link": "https://github.com/langbot-app/LangBot",
+      "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "lang": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 2546,
+      "added_stars": 7830,
+      "builtBy": [
+        {
+          "username": "RockChinQ",
+          "href": "https://github.com/RockChinQ",
+          "avatar": "https://avatars.githubusercontent.com/u/45992437"
+        },
+        {
+          "username": "huanghuoguoguo",
+          "href": "https://github.com/huanghuoguoguo",
+          "avatar": "https://avatars.githubusercontent.com/u/60681390"
+        },
+        {
+          "username": "multica-agent",
+          "href": "https://github.com/multica-agent",
+          "avatar": "https://avatars.githubusercontent.com/u/280515704"
+        },
+        {
+          "username": "claude",
+          "href": "https://github.com/claude",
+          "avatar": "https://avatars.githubusercontent.com/u/81847"
+        },
+        {
+          "username": "dadachann",
+          "href": "https://github.com/dadachann",
+          "avatar": "https://avatars.githubusercontent.com/u/185672915"
+        }
+      ]
+    },
+    {
+      "author": "mvanhorn",
+      "repo": "last30days-skill",
+      "avatar": "https://github.com/mvanhorn.png",
+      "repo_link": "https://github.com/mvanhorn/last30days-skill",
+      "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "lang": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 7780,
+      "added_stars": 13821,
+      "builtBy": [
+        {
+          "username": "mvanhorn",
+          "href": "https://github.com/mvanhorn",
+          "avatar": "https://avatars.githubusercontent.com/u/455140"
+        },
+        {
+          "username": "claude",
+          "href": "https://github.com/claude",
+          "avatar": "https://avatars.githubusercontent.com/u/81847"
+        },
+        {
+          "username": "tmchow",
+          "href": "https://github.com/tmchow",
+          "avatar": "https://avatars.githubusercontent.com/u/517103"
+        },
+        {
+          "username": "iliaal",
+          "href": "https://github.com/iliaal",
+          "avatar": "https://avatars.githubusercontent.com/u/158724"
+        }
+      ]
+    },
+    {
+      "author": "google-gemini",
+      "repo": "gemini-skills",
+      "avatar": "https://github.com/google-gemini.png",
+      "repo_link": "https://github.com/google-gemini/gemini-skills",
+      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+      "lang": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 799,
+      "added_stars": 3352,
+      "builtBy": [
+        {
+          "username": "philschmid",
+          "href": "https://github.com/philschmid",
+          "avatar": "https://avatars.githubusercontent.com/u/32632186"
+        },
+        {
+          "username": "markmcd",
+          "href": "https://github.com/markmcd",
+          "avatar": "https://avatars.githubusercontent.com/u/109308"
+        },
+        {
+          "username": "Giom-V",
+          "href": "https://github.com/Giom-V",
+          "avatar": "https://avatars.githubusercontent.com/u/3638972"
+        },
+        {
+          "username": "thorwebdev",
+          "href": "https://github.com/thorwebdev",
+          "avatar": "https://avatars.githubusercontent.com/u/5748289"
+        }
+      ]
+    },
+    {
+      "author": "elementalsouls",
+      "repo": "Claude-BugHunter",
+      "avatar": "https://github.com/elementalsouls.png",
+      "repo_link": "https://github.com/elementalsouls/Claude-BugHunter",
+      "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "lang": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 3533,
+      "added_stars": 20419,
+      "builtBy": [
+        {
+          "username": "elementalsouls",
+          "href": "https://github.com/elementalsouls",
+          "avatar": "https://avatars.githubusercontent.com/u/49252733"
+        },
+        {
+          "username": "claude",
+          "href": "https://github.com/claude",
+          "avatar": "https://avatars.githubusercontent.com/u/81847"
+        },
+        {
+          "username": "injectifytest",
+          "href": "https://github.com/injectifytest",
+          "avatar": "https://avatars.githubusercontent.com/u/66463177"
+        },
+        {
+          "username": "rudycelekli",
+          "href": "https://github.com/rudycelekli",
+          "avatar": "https://avatars.githubusercontent.com/u/47457359"
+        }
+      ]
+    },
+    {
+      "author": "anthropics",
+      "repo": "skills",
+      "avatar": "https://github.com/anthropics.png",
+      "repo_link": "https://github.com/anthropics/skills",
+      "desc": "Public repository for Agent Skills",
+      "lang": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 24714,
+      "added_stars": 12436,
+      "builtBy": [
+        {
+          "username": "rlancemartin",
+          "href": "https://github.com/rlancemartin",
+          "avatar": "https://avatars.githubusercontent.com/u/122662504"
+        },
+        {
+          "username": "klazuka",
+          "href": "https://github.com/klazuka",
+          "avatar": "https://avatars.githubusercontent.com/u/84525"
+        },
+        {
+          "username": "claude",
+          "href": "https://github.com/claude",
+          "avatar": "https://avatars.githubusercontent.com/u/81847"
+        },
+        {
+          "username": "cj-ant",
+          "href": "https://github.com/cj-ant",
+          "avatar": "https://avatars.githubusercontent.com/u/286490957"
+        },
+        {
+          "username": "ericharmeling",
+          "href": "https://github.com/ericharmeling",
+          "avatar": "https://avatars.githubusercontent.com/u/27286675"
+        }
+      ]
+    },
+    {
+      "author": "unslothai",
+      "repo": "unsloth",
+      "avatar": "https://github.com/unslothai.png",
+      "repo_link": "https://github.com/unslothai/unsloth",
+      "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "lang": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 7992,
+      "added_stars": 5215,
+      "builtBy": [
+        {
+          "username": "danielhanchen",
+          "href": "https://github.com/danielhanchen",
+          "avatar": "https://avatars.githubusercontent.com/u/23090290"
+        },
+        {
+          "username": "shimmyshimmer",
+          "href": "https://github.com/shimmyshimmer",
+          "avatar": "https://avatars.githubusercontent.com/u/107991372"
+        },
+        {
+          "username": "NilayYadav",
+          "href": "https://github.com/NilayYadav",
+          "avatar": "https://avatars.githubusercontent.com/u/118994073"
+        },
+        {
+          "username": "oobabooga",
+          "href": "https://github.com/oobabooga",
+          "avatar": "https://avatars.githubusercontent.com/u/112222186"
+        }
+      ]
+    },
+    {
+      "author": "jundot",
+      "repo": "omlx",
+      "avatar": "https://github.com/jundot.png",
+      "repo_link": "https://github.com/jundot/omlx",
+      "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "lang": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 2535,
+      "added_stars": 2411,
+      "builtBy": [
+        {
+          "username": "jundot",
+          "href": "https://github.com/jundot",
+          "avatar": "https://avatars.githubusercontent.com/u/64250138"
+        },
+        {
+          "username": "claude",
+          "href": "https://github.com/claude",
+          "avatar": "https://avatars.githubusercontent.com/u/81847"
+        },
+        {
+          "username": "cfbraun",
+          "href": "https://github.com/cfbraun",
+          "avatar": "https://avatars.githubusercontent.com/u/6842433"
+        },
+        {
+          "username": "LXD-8",
+          "href": "https://github.com/LXD-8",
+          "avatar": "https://avatars.githubusercontent.com/u/308763019"
+        },
+        {
+          "username": "yanzhaohui1999",
+          "href": "https://github.com/yanzhaohui1999",
+          "avatar": "https://avatars.githubusercontent.com/u/64406210"
+        }
+      ]
+    },
+    {
+      "author": "HKUDS",
+      "repo": "CLI-Anything",
+      "avatar": "https://github.com/HKUDS.png",
+      "repo_link": "https://github.com/HKUDS/CLI-Anything",
+      "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "lang": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 6836,
+      "added_stars": 11688,
+      "builtBy": [
+        {
+          "username": "yuh-yang",
+          "href": "https://github.com/yuh-yang",
+          "avatar": "https://avatars.githubusercontent.com/u/43330997"
+        },
+        {
+          "username": "claude",
+          "href": "https://github.com/claude",
+          "avatar": "https://avatars.githubusercontent.com/u/81847"
+        },
+        {
+          "username": "AiMiDi",
+          "href": "https://github.com/AiMiDi",
+          "avatar": "https://avatars.githubusercontent.com/u/76622021"
+        },
+        {
+          "username": "omerarslan0",
+          "href": "https://github.com/omerarslan0",
+          "avatar": "https://avatars.githubusercontent.com/u/76780961"
+        },
+        {
+          "username": "hito0512",
+          "href": "https://github.com/hito0512",
+          "avatar": "https://avatars.githubusercontent.com/u/26110883"
+        }
+      ]
+    },
+    {
+      "author": "kajisho5",
+      "repo": "ffmpeg-skill",
+      "avatar": "https://github.com/kajisho5.png",
+      "repo_link": "https://github.com/kajisho5/ffmpeg-skill",
+      "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "lang": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 1421,
+      "added_stars": 8248,
+      "builtBy": [
+        {
+          "username": "claude",
+          "href": "https://github.com/claude",
+          "avatar": "https://avatars.githubusercontent.com/u/81847"
+        },
+        {
+          "username": "kajisho5",
+          "href": "https://github.com/kajisho5",
+          "avatar": "https://avatars.githubusercontent.com/u/20648875"
+        },
+        {
+          "username": "Ethereal49",
+          "href": "https://github.com/Ethereal49",
+          "avatar": "https://avatars.githubusercontent.com/u/128294874"
+        }
+      ]
+    },
+    {
+      "author": "sickn33",
+      "repo": "agentic-awesome-skills",
+      "avatar": "https://github.com/sickn33.png",
+      "repo_link": "https://github.com/sickn33/agentic-awesome-skills",
+      "desc": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "lang": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 7862,
+      "added_stars": 4757,
+      "builtBy": [
+        {
+          "username": "sickn33",
+          "href": "https://github.com/sickn33",
+          "avatar": "https://avatars.githubusercontent.com/u/184072420"
+        },
+        {
+          "username": "sck000",
+          "href": "https://github.com/sck000",
+          "avatar": "https://avatars.githubusercontent.com/u/188885273"
+        },
+        {
+          "username": "WHOISABHISHEKADHIKARI",
+          "href": "https://github.com/WHOISABHISHEKADHIKARI",
+          "avatar": "https://avatars.githubusercontent.com/u/84014263"
+        },
+        {
+          "username": "claude",
+          "href": "https://github.com/claude",
+          "avatar": "https://avatars.githubusercontent.com/u/81847"
+        }
+      ]
+    },
+    {
+      "author": "forcedotcom",
+      "repo": "sf-skills",
+      "avatar": "https://github.com/forcedotcom.png",
+      "repo_link": "https://github.com/forcedotcom/sf-skills",
+      "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "lang": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 485,
+      "added_stars": 623,
+      "builtBy": [
+        {
+          "username": "svc-idee-bot",
+          "href": "https://github.com/svc-idee-bot",
+          "avatar": "https://avatars.githubusercontent.com/u/116660077"
+        },
+        {
+          "username": "actions-user",
+          "href": "https://github.com/actions-user",
+          "avatar": "https://avatars.githubusercontent.com/u/65916846"
+        },
+        {
+          "username": "hsinghbisht-sfdc",
+          "href": "https://github.com/hsinghbisht-sfdc",
+          "avatar": "https://avatars.githubusercontent.com/u/235436070"
+        },
+        {
+          "username": "k-j-kim",
+          "href": "https://github.com/k-j-kim",
+          "avatar": "https://avatars.githubusercontent.com/u/17989954"
+        },
+        {
+          "username": "gbockus-sf",
+          "href": "https://github.com/gbockus-sf",
+          "avatar": "https://avatars.githubusercontent.com/u/76090802"
+        }
+      ]
+    },
+    {
+      "author": "openai",
+      "repo": "skills",
+      "avatar": "https://github.com/openai.png",
+      "repo_link": "https://github.com/openai/skills",
+      "desc": "Skills Catalog for Codex",
+      "lang": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 2214,
+      "added_stars": 1804,
+      "builtBy": [
+        {
+          "username": "dkundel-openai",
+          "href": "https://github.com/dkundel-openai",
+          "avatar": "https://avatars.githubusercontent.com/u/200841172"
+        },
+        {
+          "username": "gverma-openai",
+          "href": "https://github.com/gverma-openai",
+          "avatar": "https://avatars.githubusercontent.com/u/235382312"
+        },
+        {
+          "username": "vb-openai",
+          "href": "https://github.com/vb-openai",
+          "avatar": "https://avatars.githubusercontent.com/u/250380837"
+        },
+        {
+          "username": "ae-openai",
+          "href": "https://github.com/ae-openai",
+          "avatar": "https://avatars.githubusercontent.com/u/173195103"
+        },
+        {
+          "username": "quuu",
+          "href": "https://github.com/quuu",
+          "avatar": "https://avatars.githubusercontent.com/u/32676955"
+        }
+      ]
+    },
+    {
+      "author": "bradautomates",
+      "repo": "claude-video",
+      "avatar": "https://github.com/bradautomates.png",
+      "repo_link": "https://github.com/bradautomates/claude-video",
+      "desc": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
+      "lang": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 2712,
+      "added_stars": 2675,
+      "builtBy": [
+        {
+          "username": "bradautomates",
+          "href": "https://github.com/bradautomates",
+          "avatar": "https://avatars.githubusercontent.com/u/186665980"
+        },
+        {
+          "username": "claude",
+          "href": "https://github.com/claude",
+          "avatar": "https://avatars.githubusercontent.com/u/81847"
+        }
+      ]
+    },
+    {
+      "author": "ethanplusai",
+      "repo": "sellbird",
+      "avatar": "https://github.com/ethanplusai.png",
+      "repo_link": "https://github.com/ethanplusai/sellbird",
+      "desc": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "lang": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 2484,
+      "added_stars": 5462,
+      "builtBy": [
+        {
+          "username": "ethanplusai",
+          "href": "https://github.com/ethanplusai",
+          "avatar": "https://avatars.githubusercontent.com/u/249879463"
+        },
+        {
+          "username": "claude",
+          "href": "https://github.com/claude",
+          "avatar": "https://avatars.githubusercontent.com/u/81847"
+        },
+        {
+          "username": "gabrielaoimevbore-beep",
+          "href": "https://github.com/gabrielaoimevbore-beep",
+          "avatar": "https://avatars.githubusercontent.com/u/324858924"
+        },
+        {
+          "username": "thekasyap",
+          "href": "https://github.com/thekasyap",
+          "avatar": "https://avatars.githubusercontent.com/u/113460291"
+        },
+        {
+          "username": "xiaoheiai4719-collab",
+          "href": "https://github.com/xiaoheiai4719-collab",
+          "avatar": "https://avatars.githubusercontent.com/u/336808523"
+        }
+      ]
+    },
+    {
       "author": "NousResearch",
       "repo": "hermes-agent",
       "avatar": "https://github.com/NousResearch.png",
@@ -1604,8 +2238,8 @@ node bin/main.js --json github -s monthly -l go ; node bin/main.js --json github
       "lang": "Python",
       "languageColor": "#3572A5",
       "stars": 0,
-      "forks": 18050,
-      "added_stars": 106290,
+      "forks": 63314,
+      "added_stars": 11467,
       "builtBy": [
         {
           "username": "teknium1",
@@ -1613,194 +2247,126 @@ node bin/main.js --json github -s monthly -l go ; node bin/main.js --json github
           "avatar": "https://avatars.githubusercontent.com/u/127238744"
         },
         {
-          "username": "OutThisLife",
-          "href": "https://github.com/OutThisLife",
-          "avatar": "https://avatars.githubusercontent.com/u/770929"
-        },
-        {
-          "username": "0xbyt4",
-          "href": "https://github.com/0xbyt4",
-          "avatar": "https://avatars.githubusercontent.com/u/35742124"
-        },
-        {
           "username": "kshitijk4poor",
           "href": "https://github.com/kshitijk4poor",
           "avatar": "https://avatars.githubusercontent.com/u/82637225"
         },
         {
-          "username": "claude",
-          "href": "https://github.com/claude",
-          "avatar": "https://avatars.githubusercontent.com/u/81847"
-        }
-      ]
-    },
-    {
-      "author": "shiyu-coder",
-      "repo": "Kronos",
-      "avatar": "https://github.com/shiyu-coder.png",
-      "repo_link": "https://github.com/shiyu-coder/Kronos",
-      "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "lang": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "forks": 3853,
-      "added_stars": 10523,
-      "builtBy": [
-        {
-          "username": "shiyu-coder",
-          "href": "https://github.com/shiyu-coder",
-          "avatar": "https://avatars.githubusercontent.com/u/65760973"
+          "username": "OutThisLife",
+          "href": "https://github.com/OutThisLife",
+          "avatar": "https://avatars.githubusercontent.com/u/770929"
         },
         {
-          "username": "Luciferbobo",
-          "href": "https://github.com/Luciferbobo",
-          "avatar": "https://avatars.githubusercontent.com/u/54936491"
+          "username": "c2h5oh",
+          "href": "https://github.com/c2h5oh",
+          "avatar": "https://avatars.githubusercontent.com/u/446070"
         },
         {
-          "username": "CharlesJ-ABu",
-          "href": "https://github.com/CharlesJ-ABu",
-          "avatar": "https://avatars.githubusercontent.com/u/18326516"
-        },
-        {
-          "username": "AnMakc",
-          "href": "https://github.com/AnMakc",
-          "avatar": "https://avatars.githubusercontent.com/u/1777564"
-        },
-        {
-          "username": "randyy179",
-          "href": "https://github.com/randyy179",
-          "avatar": "https://avatars.githubusercontent.com/u/129808685"
-        }
-      ]
-    },
-    {
-      "author": "Fincept-Corporation",
-      "repo": "FinceptTerminal",
-      "avatar": "https://github.com/Fincept-Corporation.png",
-      "repo_link": "https://github.com/Fincept-Corporation/FinceptTerminal",
-      "desc": "FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making in a user-friendly environment.",
-      "lang": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "forks": 2243,
-      "added_stars": 13159,
-      "builtBy": [
-        {
-          "username": "tilakpatel22",
-          "href": "https://github.com/tilakpatel22",
-          "avatar": "https://avatars.githubusercontent.com/u/66294702"
-        },
-        {
-          "username": "claude",
-          "href": "https://github.com/claude",
-          "avatar": "https://avatars.githubusercontent.com/u/81847"
-        },
-        {
-          "username": "Jaimin-ptl07",
-          "href": "https://github.com/Jaimin-ptl07",
-          "avatar": "https://avatars.githubusercontent.com/u/92565248"
-        },
-        {
-          "username": "rudrasheth",
-          "href": "https://github.com/rudrasheth",
-          "avatar": "https://avatars.githubusercontent.com/u/170165924"
-        }
-      ]
-    },
-    {
-      "author": "luongnv89",
-      "repo": "claude-howto",
-      "avatar": "https://github.com/luongnv89.png",
-      "repo_link": "https://github.com/luongnv89/claude-howto",
-      "desc": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
-      "lang": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "forks": 3631,
-      "added_stars": 27117,
-      "builtBy": [
-        {
-          "username": "luongnv89",
-          "href": "https://github.com/luongnv89",
-          "avatar": "https://avatars.githubusercontent.com/u/3288457"
-        },
-        {
-          "username": "claude",
-          "href": "https://github.com/claude",
-          "avatar": "https://avatars.githubusercontent.com/u/81847"
-        },
-        {
-          "username": "edocltd",
-          "href": "https://github.com/edocltd",
-          "avatar": "https://avatars.githubusercontent.com/u/258913972"
-        },
-        {
-          "username": "toanalien",
-          "href": "https://github.com/toanalien",
-          "avatar": "https://avatars.githubusercontent.com/u/5405744"
-        },
-        {
-          "username": "xiaolai",
-          "href": "https://github.com/xiaolai",
-          "avatar": "https://avatars.githubusercontent.com/u/152970"
+          "username": "BearHuddleston",
+          "href": "https://github.com/BearHuddleston",
+          "avatar": "https://avatars.githubusercontent.com/u/196404565"
         }
       ]
     },
     {
       "author": "HKUDS",
-      "repo": "DeepTutor",
+      "repo": "Vibe-Trading",
       "avatar": "https://github.com/HKUDS.png",
-      "repo_link": "https://github.com/HKUDS/DeepTutor",
-      "desc": "\"DeepTutor: Agent-Native Personalized Learning Assistant\"",
+      "repo_link": "https://github.com/HKUDS/Vibe-Trading",
+      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "lang": "Python",
       "languageColor": "#3572A5",
       "stars": 0,
-      "forks": 2974,
-      "added_stars": 11444,
+      "forks": 6850,
+      "added_stars": 4725,
       "builtBy": [
         {
-          "username": "pancacake",
-          "href": "https://github.com/pancacake",
-          "avatar": "https://avatars.githubusercontent.com/u/150592536"
+          "username": "warren618",
+          "href": "https://github.com/warren618",
+          "avatar": "https://avatars.githubusercontent.com/u/127300695"
         },
         {
-          "username": "tusharkhatriofficial",
-          "href": "https://github.com/tusharkhatriofficial",
-          "avatar": "https://avatars.githubusercontent.com/u/64004539"
+          "username": "shadowinlife",
+          "href": "https://github.com/shadowinlife",
+          "avatar": "https://avatars.githubusercontent.com/u/2840631"
         },
         {
-          "username": "scrrlt",
-          "href": "https://github.com/scrrlt",
-          "avatar": "https://avatars.githubusercontent.com/u/235653744"
+          "username": "he-yufeng",
+          "href": "https://github.com/he-yufeng",
+          "avatar": "https://avatars.githubusercontent.com/u/40085740"
         },
         {
-          "username": "RinZ27",
-          "href": "https://github.com/RinZ27",
-          "avatar": "https://avatars.githubusercontent.com/u/222222878"
+          "username": "claude",
+          "href": "https://github.com/claude",
+          "avatar": "https://avatars.githubusercontent.com/u/81847"
         }
       ]
     },
     {
-      "author": "Alishahryar1",
-      "repo": "free-claude-code",
-      "avatar": "https://github.com/Alishahryar1.png",
-      "repo_link": "https://github.com/Alishahryar1/free-claude-code",
-      "desc": "Use claude-code for free in the terminal, VSCode extension or via discord like openclaw",
+      "author": "jingyaogong",
+      "repo": "minimind",
+      "avatar": "https://github.com/jingyaogong.png",
+      "repo_link": "https://github.com/jingyaogong/minimind",
+      "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "lang": "Python",
       "languageColor": "#3572A5",
       "stars": 0,
-      "forks": 2322,
-      "added_stars": 14253,
+      "forks": 10019,
+      "added_stars": 8126,
       "builtBy": [
         {
-          "username": "Alishahryar1",
-          "href": "https://github.com/Alishahryar1",
-          "avatar": "https://avatars.githubusercontent.com/u/20476625"
+          "username": "jingyaogong",
+          "href": "https://github.com/jingyaogong",
+          "avatar": "https://avatars.githubusercontent.com/u/62287848"
         },
         {
-          "username": "cursoragent",
-          "href": "https://github.com/cursoragent",
-          "avatar": "https://avatars.githubusercontent.com/u/199161495"
+          "username": "iomgaa-ycz",
+          "href": "https://github.com/iomgaa-ycz",
+          "avatar": "https://avatars.githubusercontent.com/u/124225682"
+        },
+        {
+          "username": "Linxiushen",
+          "href": "https://github.com/Linxiushen",
+          "avatar": "https://avatars.githubusercontent.com/u/142557582"
+        },
+        {
+          "username": "VoyagerXvoyagerx",
+          "href": "https://github.com/VoyagerXvoyagerx",
+          "avatar": "https://avatars.githubusercontent.com/u/67947949"
+        },
+        {
+          "username": "basil-k-aji-dev",
+          "href": "https://github.com/basil-k-aji-dev",
+          "avatar": "https://avatars.githubusercontent.com/u/70605804"
+        }
+      ]
+    },
+    {
+      "author": "ahujasid",
+      "repo": "mcp-for-blender",
+      "avatar": "https://github.com/ahujasid.png",
+      "repo_link": "https://github.com/ahujasid/mcp-for-blender",
+      "desc": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+      "lang": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 3906,
+      "added_stars": 5621,
+      "builtBy": [
+        {
+          "username": "ahujasid",
+          "href": "https://github.com/ahujasid",
+          "avatar": "https://avatars.githubusercontent.com/u/11807284"
+        },
+        {
+          "username": "ElgoogUdiab",
+          "href": "https://github.com/ElgoogUdiab",
+          "avatar": "https://avatars.githubusercontent.com/u/28426666"
+        },
+        {
+          "username": "earthtojake",
+          "href": "https://github.com/earthtojake",
+          "avatar": "https://avatars.githubusercontent.com/u/10742417"
         },
         {
           "username": "claude",
@@ -1808,525 +2374,48 @@ node bin/main.js --json github -s monthly -l go ; node bin/main.js --json github
           "avatar": "https://avatars.githubusercontent.com/u/81847"
         },
         {
-          "username": "rishiskhare",
-          "href": "https://github.com/rishiskhare",
-          "avatar": "https://avatars.githubusercontent.com/u/30673002"
+          "username": "siddikisahil47",
+          "href": "https://github.com/siddikisahil47",
+          "avatar": "https://avatars.githubusercontent.com/u/134954614"
         }
       ]
     },
     {
-      "author": "microsoft",
-      "repo": "markitdown",
-      "avatar": "https://github.com/microsoft.png",
-      "repo_link": "https://github.com/microsoft/markitdown",
-      "desc": "Python tool for converting files and office documents to Markdown.",
+      "author": "google",
+      "repo": "skills",
+      "avatar": "https://github.com/google.png",
+      "repo_link": "https://github.com/google/skills",
+      "desc": "Agent Skills for Google products and technologies",
       "lang": "Python",
       "languageColor": "#3572A5",
       "stars": 0,
-      "forks": 7771,
-      "added_stars": 25592,
+      "forks": 2276,
+      "added_stars": 2733,
       "builtBy": [
         {
-          "username": "afourney",
-          "href": "https://github.com/afourney",
-          "avatar": "https://avatars.githubusercontent.com/u/4017093"
+          "username": "cloud-ix-copybara",
+          "href": "https://github.com/cloud-ix-copybara",
+          "avatar": "https://avatars.githubusercontent.com/u/277152880"
         },
         {
-          "username": "gagb",
-          "href": "https://github.com/gagb",
-          "avatar": "https://avatars.githubusercontent.com/u/13227607"
+          "username": "holtskinner",
+          "href": "https://github.com/holtskinner",
+          "avatar": "https://avatars.githubusercontent.com/u/13262395"
         },
         {
-          "username": "sugatoray",
-          "href": "https://github.com/sugatoray",
-          "avatar": "https://avatars.githubusercontent.com/u/10201242"
+          "username": "rsamborski",
+          "href": "https://github.com/rsamborski",
+          "avatar": "https://avatars.githubusercontent.com/u/1068280"
         },
         {
-          "username": "PetrAPConsulting",
-          "href": "https://github.com/PetrAPConsulting",
-          "avatar": "https://avatars.githubusercontent.com/u/173082609"
+          "username": "martinvarelaj",
+          "href": "https://github.com/martinvarelaj",
+          "avatar": "https://avatars.githubusercontent.com/u/52255361"
         },
         {
-          "username": "l-lumin",
-          "href": "https://github.com/l-lumin",
-          "avatar": "https://avatars.githubusercontent.com/u/71011125"
-        }
-      ]
-    },
-    {
-      "author": "lsdefine",
-      "repo": "GenericAgent",
-      "avatar": "https://github.com/lsdefine.png",
-      "repo_link": "https://github.com/lsdefine/GenericAgent",
-      "desc": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
-      "lang": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "forks": 902,
-      "added_stars": 6876,
-      "builtBy": [
-        {
-          "username": "lsdefine",
-          "href": "https://github.com/lsdefine",
-          "avatar": "https://avatars.githubusercontent.com/u/3377819"
-        },
-        {
-          "username": "ViviqwerAsd",
-          "href": "https://github.com/ViviqwerAsd",
-          "avatar": "https://avatars.githubusercontent.com/u/90703326"
-        },
-        {
-          "username": "shenhao-stu",
-          "href": "https://github.com/shenhao-stu",
-          "avatar": "https://avatars.githubusercontent.com/u/65658684"
-        },
-        {
-          "username": "JinyiHan99",
-          "href": "https://github.com/JinyiHan99",
-          "avatar": "https://avatars.githubusercontent.com/u/154297799"
-        },
-        {
-          "username": "wjl2023",
-          "href": "https://github.com/wjl2023",
-          "avatar": "https://avatars.githubusercontent.com/u/126332148"
-        }
-      ]
-    },
-    {
-      "author": "microsoft",
-      "repo": "VibeVoice",
-      "avatar": "https://github.com/microsoft.png",
-      "repo_link": "https://github.com/microsoft/VibeVoice",
-      "desc": "Open-Source Frontier Voice AI",
-      "lang": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "forks": 4916,
-      "added_stars": 18317,
-      "builtBy": [
-        {
-          "username": "YaoyaoChang",
-          "href": "https://github.com/YaoyaoChang",
-          "avatar": "https://avatars.githubusercontent.com/u/20237658"
-        },
-        {
-          "username": "MSLDCherryPick",
-          "href": "https://github.com/MSLDCherryPick",
-          "avatar": "https://avatars.githubusercontent.com/u/173002764"
-        },
-        {
-          "username": "pengzhiliang",
-          "href": "https://github.com/pengzhiliang",
-          "avatar": "https://avatars.githubusercontent.com/u/26346329"
-        },
-        {
-          "username": "jsoref",
-          "href": "https://github.com/jsoref",
-          "avatar": "https://avatars.githubusercontent.com/u/2119212"
-        }
-      ]
-    },
-    {
-      "author": "hugohe3",
-      "repo": "ppt-master",
-      "avatar": "https://github.com/hugohe3.png",
-      "repo_link": "https://github.com/hugohe3/ppt-master",
-      "desc": "AI generates natively editable PPTX from any document — real PowerPoint shapes, not images — no design skills needed · by Hugo He",
-      "lang": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "forks": 970,
-      "added_stars": 5540,
-      "builtBy": [
-        {
-          "username": "hugohe3",
-          "href": "https://github.com/hugohe3",
-          "avatar": "https://avatars.githubusercontent.com/u/188330578"
-        },
-        {
-          "username": "claude",
-          "href": "https://github.com/claude",
-          "avatar": "https://avatars.githubusercontent.com/u/81847"
-        },
-        {
-          "username": "shandianchengzi",
-          "href": "https://github.com/shandianchengzi",
-          "avatar": "https://avatars.githubusercontent.com/u/58585665"
-        },
-        {
-          "username": "scientificworld",
-          "href": "https://github.com/scientificworld",
-          "avatar": "https://avatars.githubusercontent.com/u/30764166"
-        },
-        {
-          "username": "ximiximi423",
-          "href": "https://github.com/ximiximi423",
-          "avatar": "https://avatars.githubusercontent.com/u/217722657"
-        }
-      ]
-    },
-    {
-      "author": "google-research",
-      "repo": "timesfm",
-      "avatar": "https://github.com/google-research.png",
-      "repo_link": "https://github.com/google-research/timesfm",
-      "desc": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
-      "lang": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "forks": 1821,
-      "added_stars": 8665,
-      "builtBy": [
-        {
-          "username": "rajatsen91",
-          "href": "https://github.com/rajatsen91",
-          "avatar": "https://avatars.githubusercontent.com/u/8039264"
-        },
-        {
-          "username": "siriuz42",
-          "href": "https://github.com/siriuz42",
-          "avatar": "https://avatars.githubusercontent.com/u/5073569"
-        },
-        {
-          "username": "misha-chertushkin",
-          "href": "https://github.com/misha-chertushkin",
-          "avatar": "https://avatars.githubusercontent.com/u/151166456"
-        },
-        {
-          "username": "darkpowerxo",
-          "href": "https://github.com/darkpowerxo",
-          "avatar": "https://avatars.githubusercontent.com/u/1857776"
-        },
-        {
-          "username": "JustinGuese",
-          "href": "https://github.com/JustinGuese",
-          "avatar": "https://avatars.githubusercontent.com/u/9588843"
-        }
-      ]
-    },
-    {
-      "author": "virattt",
-      "repo": "ai-hedge-fund",
-      "avatar": "https://github.com/virattt.png",
-      "repo_link": "https://github.com/virattt/ai-hedge-fund",
-      "desc": "An AI Hedge Fund Team",
-      "lang": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "forks": 10024,
-      "added_stars": 8132,
-      "builtBy": [
-        {
-          "username": "virattt",
-          "href": "https://github.com/virattt",
-          "avatar": "https://avatars.githubusercontent.com/u/901795"
-        },
-        {
-          "username": "arsaboo",
-          "href": "https://github.com/arsaboo",
-          "avatar": "https://avatars.githubusercontent.com/u/18319734"
-        },
-        {
-          "username": "KittatamSaisaard",
-          "href": "https://github.com/KittatamSaisaard",
-          "avatar": "https://avatars.githubusercontent.com/u/50354903"
-        },
-        {
-          "username": "jsemldonado",
-          "href": "https://github.com/jsemldonado",
-          "avatar": "https://avatars.githubusercontent.com/u/172995042"
-        },
-        {
-          "username": "ak4631",
-          "href": "https://github.com/ak4631",
-          "avatar": "https://avatars.githubusercontent.com/u/132299371"
-        }
-      ]
-    },
-    {
-      "author": "onyx-dot-app",
-      "repo": "onyx",
-      "avatar": "https://github.com/onyx-dot-app.png",
-      "repo_link": "https://github.com/onyx-dot-app/onyx",
-      "desc": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
-      "lang": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "forks": 3835,
-      "added_stars": 9960,
-      "builtBy": [
-        {
-          "username": "Weves",
-          "href": "https://github.com/Weves",
-          "avatar": "https://avatars.githubusercontent.com/u/25087905"
-        },
-        {
-          "username": "yuhongsun96",
-          "href": "https://github.com/yuhongsun96",
-          "avatar": "https://avatars.githubusercontent.com/u/32520769"
-        },
-        {
-          "username": "pablonyx",
-          "href": "https://github.com/pablonyx",
-          "avatar": "https://avatars.githubusercontent.com/u/171597620"
-        },
-        {
-          "username": "jmelahman",
-          "href": "https://github.com/jmelahman",
-          "avatar": "https://avatars.githubusercontent.com/u/23436978"
-        }
-      ]
-    },
-    {
-      "author": "AIDC-AI",
-      "repo": "Pixelle-Video",
-      "avatar": "https://github.com/AIDC-AI.png",
-      "repo_link": "https://github.com/AIDC-AI/Pixelle-Video",
-      "desc": "🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine",
-      "lang": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "forks": 1166,
-      "added_stars": 3822,
-      "builtBy": [
-        {
-          "username": "puke3615",
-          "href": "https://github.com/puke3615",
-          "avatar": "https://avatars.githubusercontent.com/u/9640444"
-        },
-        {
-          "username": "lltt90511",
-          "href": "https://github.com/lltt90511",
-          "avatar": "https://avatars.githubusercontent.com/u/17017736"
-        },
-        {
-          "username": "AuroraChloe",
-          "href": "https://github.com/AuroraChloe",
-          "avatar": "https://avatars.githubusercontent.com/u/139871909"
-        },
-        {
-          "username": "xianshi-yyds",
-          "href": "https://github.com/xianshi-yyds",
-          "avatar": "https://avatars.githubusercontent.com/u/150135158"
-        },
-        {
-          "username": "strict235",
-          "href": "https://github.com/strict235",
-          "avatar": "https://avatars.githubusercontent.com/u/196629462"
-        }
-      ]
-    },
-    {
-      "author": "sherlock-project",
-      "repo": "sherlock",
-      "avatar": "https://github.com/sherlock-project.png",
-      "repo_link": "https://github.com/sherlock-project/sherlock",
-      "desc": "Hunt down social media accounts by username across social networks",
-      "lang": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "forks": 9630,
-      "added_stars": 8639,
-      "builtBy": [
-        {
-          "username": "sdushantha",
-          "href": "https://github.com/sdushantha",
-          "avatar": "https://avatars.githubusercontent.com/u/27065646"
-        },
-        {
-          "username": "hoadlck",
-          "href": "https://github.com/hoadlck",
-          "avatar": "https://avatars.githubusercontent.com/u/1666888"
-        },
-        {
-          "username": "ppfeister",
-          "href": "https://github.com/ppfeister",
-          "avatar": "https://avatars.githubusercontent.com/u/33327613"
-        },
-        {
-          "username": "TheYahya",
-          "href": "https://github.com/TheYahya",
-          "avatar": "https://avatars.githubusercontent.com/u/15307244"
-        },
-        {
-          "username": "Czechball",
-          "href": "https://github.com/Czechball",
-          "avatar": "https://avatars.githubusercontent.com/u/13371865"
-        }
-      ]
-    },
-    {
-      "author": "alirezarezvani",
-      "repo": "claude-skills",
-      "avatar": "https://github.com/alirezarezvani.png",
-      "repo_link": "https://github.com/alirezarezvani/claude-skills",
-      "desc": "232+ Claude Code skills & agent plugins for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory.",
-      "lang": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "forks": 1716,
-      "added_stars": 5654,
-      "builtBy": [
-        {
-          "username": "alirezarezvani",
-          "href": "https://github.com/alirezarezvani",
-          "avatar": "https://avatars.githubusercontent.com/u/5697919"
-        },
-        {
-          "username": "claude",
-          "href": "https://github.com/claude",
-          "avatar": "https://avatars.githubusercontent.com/u/81847"
-        },
-        {
-          "username": "olgasafonova",
-          "href": "https://github.com/olgasafonova",
-          "avatar": "https://avatars.githubusercontent.com/u/23409189"
-        },
-        {
-          "username": "fernandezbaptiste",
-          "href": "https://github.com/fernandezbaptiste",
-          "avatar": "https://avatars.githubusercontent.com/u/83458751"
-        },
-        {
-          "username": "ikala-shawn",
-          "href": "https://github.com/ikala-shawn",
-          "avatar": "https://avatars.githubusercontent.com/u/111341595"
-        }
-      ]
-    },
-    {
-      "author": "plastic-labs",
-      "repo": "honcho",
-      "avatar": "https://github.com/plastic-labs.png",
-      "repo_link": "https://github.com/plastic-labs/honcho",
-      "desc": "Memory library for building stateful agents",
-      "lang": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "forks": 339,
-      "added_stars": 1832,
-      "builtBy": [
-        {
-          "username": "VVoruganti",
-          "href": "https://github.com/VVoruganti",
-          "avatar": "https://avatars.githubusercontent.com/u/13438633"
-        },
-        {
-          "username": "dr-frmr",
-          "href": "https://github.com/dr-frmr",
-          "avatar": "https://avatars.githubusercontent.com/u/93405247"
-        },
-        {
-          "username": "Rajat-Ahuja1997",
-          "href": "https://github.com/Rajat-Ahuja1997",
-          "avatar": "https://avatars.githubusercontent.com/u/16487421"
-        },
-        {
-          "username": "vintrocode",
-          "href": "https://github.com/vintrocode",
-          "avatar": "https://avatars.githubusercontent.com/u/77507980"
-        },
-        {
-          "username": "ajspig",
-          "href": "https://github.com/ajspig",
-          "avatar": "https://avatars.githubusercontent.com/u/46900795"
-        }
-      ]
-    },
-    {
-      "author": "HKUDS",
-      "repo": "RAG-Anything",
-      "avatar": "https://github.com/HKUDS.png",
-      "repo_link": "https://github.com/HKUDS/RAG-Anything",
-      "desc": "\"RAG-Anything: All-in-One RAG Framework\"",
-      "lang": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "forks": 2183,
-      "added_stars": 4390,
-      "builtBy": [
-        {
-          "username": "LarFii",
-          "href": "https://github.com/LarFii",
-          "avatar": "https://avatars.githubusercontent.com/u/49157727"
-        },
-        {
-          "username": "Jah-yee",
-          "href": "https://github.com/Jah-yee",
-          "avatar": "https://avatars.githubusercontent.com/u/166608075"
-        },
-        {
-          "username": "chaohuang-ai",
-          "href": "https://github.com/chaohuang-ai",
-          "avatar": "https://avatars.githubusercontent.com/u/204865953"
-        },
-        {
-          "username": "LaansDole",
-          "href": "https://github.com/LaansDole",
-          "avatar": "https://avatars.githubusercontent.com/u/85084360"
-        },
-        {
-          "username": "hzywhite",
-          "href": "https://github.com/hzywhite",
-          "avatar": "https://avatars.githubusercontent.com/u/53216231"
-        }
-      ]
-    },
-    {
-      "author": "sansan0",
-      "repo": "TrendRadar",
-      "avatar": "https://github.com/sansan0.png",
-      "repo_link": "https://github.com/sansan0/TrendRadar",
-      "desc": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, and smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅，支持关键词精准筛选。AI 智能筛选新闻 + AI 翻译 + AI 分析简报直推手机，也支持接入 MCP 架构，赋能 AI 自然语言对话分析、情感洞察与趋势预测等。支持 Docker ，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/bark/slack 等渠道智能推送。",
-      "lang": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "forks": 23899,
-      "added_stars": 6043,
-      "builtBy": [
-        {
-          "username": "actions-user",
-          "href": "https://github.com/actions-user",
-          "avatar": "https://avatars.githubusercontent.com/u/65916846"
-        },
-        {
-          "username": "sansan0",
-          "href": "https://github.com/sansan0",
-          "avatar": "https://avatars.githubusercontent.com/u/77180927"
-        },
-        {
-          "username": "bing-h",
-          "href": "https://github.com/bing-h",
-          "avatar": "https://avatars.githubusercontent.com/u/9867881"
-        },
-        {
-          "username": "wtychn",
-          "href": "https://github.com/wtychn",
-          "avatar": "https://avatars.githubusercontent.com/u/48308484"
-        }
-      ]
-    },
-    {
-      "author": "microsoft",
-      "repo": "apm",
-      "avatar": "https://github.com/microsoft.png",
-      "repo_link": "https://github.com/microsoft/apm",
-      "desc": "Agent Package Manager",
-      "lang": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "forks": 148,
-      "added_stars": 1325,
-      "builtBy": [
-        {
-          "username": "danielmeppiel",
-          "href": "https://github.com/danielmeppiel",
-          "avatar": "https://avatars.githubusercontent.com/u/51440732"
-        },
-        {
-          "username": "sergio-sisternes-epam",
-          "href": "https://github.com/sergio-sisternes-epam",
-          "avatar": "https://avatars.githubusercontent.com/u/207026618"
+          "username": "helloeve",
+          "href": "https://github.com/helloeve",
+          "avatar": "https://avatars.githubusercontent.com/u/2510012"
         }
       ]
     }
@@ -2338,74 +2427,74 @@ node bin/main.js --json github -s monthly -l go ; node bin/main.js --json github
   "sort": "latest",
   "items": [
     {
-      "title": "Three Ways to Convert JSON to TypeScript. Only One Is Deterministic.",
-      "url": "https://aralroca.hashnode.dev/three-ways-to-convert-json-to-typescript-only-one-is-deterministic",
+      "title": "Rasti 5: components that render the same way on the server and in the browser, with no build step",
+      "url": "https://rasti.js.org/",
       "upvotes": "1",
       "comments": "0",
-      "created": "2026-04-27T22:03:24.000Z"
+      "created": "2026-12-21T14:15:15.000Z"
     },
     {
-      "title": "One PR to a parser unlocked prerendering in Brisa",
-      "url": "https://aralroca.hashnode.dev/one-pr-to-a-parser-unlocked-prerendering-in-brisa",
+      "title": "iDev Engine: Zero-dependency TypeScript WebGPU engine with GPU physics and procedural assets",
+      "url": "https://github.com/iDev-Games/iDev-Engine",
+      "upvotes": "1",
+      "comments": "0",
+      "created": "2026-12-21T11:58:16.000Z"
+    },
+    {
+      "title": "billboard.js 4.2.0: 4 new chart types added - Sankey, Heatmap, Boxplot & Bullet",
+      "url": "https://medium.com/@netil/billboard-js-4-2-0-4-new-chart-types-added-sankey-heatmap-boxplot-bullet-5f6d55092916",
+      "upvotes": "1",
+      "comments": "0",
+      "created": "2026-12-21T10:07:51.000Z"
+    },
+    {
+      "title": "Java and JavaScript are similar, actually",
+      "url": "https://evanhahn.com/java-and-javascript-are-similar-actually",
+      "upvotes": "1",
+      "comments": "0",
+      "created": "2026-12-12T22:36:48.000Z"
+    },
+    {
+      "title": "We tested View Transitions and Speculation Rules. Here's why we rolled them back",
+      "url": "https://dev.to/subito/we-tested-view-transitions-and-speculation-rules-heres-why-we-rolled-them-back-18lp",
+      "upvotes": "1",
+      "comments": "0",
+      "created": "2026-12-11T16:35:16.000Z"
+    },
+    {
+      "title": "10 Logic Puzzles Every Developer Should Try",
+      "url": "https://frontendcurated.curated.co/issues/4",
       "upvotes": "1",
       "comments": "1",
-      "created": "2026-04-23T20:40:05.000Z"
+      "created": "2026-12-10T17:21:57.000Z"
     },
     {
-      "title": "Honker - PosgtreSQL style NOTIFY/LISTEN with SQLite (Node/Bun Libraries)",
-      "url": "https://github.com/russellromney/honker",
+      "title": "Turn the five Platonic solids in 3D, show their duals, read their measurements",
+      "url": "https://github.com/evoluteur/platonic-solids",
       "upvotes": "1",
-      "comments": "1",
-      "created": "2026-04-23T16:03:07.000Z"
+      "comments": "0",
+      "created": "2026-12-08T04:33:31.000Z"
     },
     {
-      "title": "A Powerful Node.JS CLI Time Tracker",
-      "url": "https://datsusara.hashnode.dev/a-powerful-node-js-cli-time-tracker",
-      "upvotes": "1",
-      "comments": "1",
-      "created": "2026-04-23T08:04:17.000Z"
-    },
-    {
-      "title": "Getting started with antivirus scanning in Node.js (5 minutes)",
-      "url": "https://pompelmi.app/blog/nodejs-antivirus-getting-started.html",
-      "upvotes": "1",
-      "comments": "1",
-      "created": "2026-04-21T07:52:34.000Z"
-    },
-    {
-      "title": "WebBlackbox - A flight recorder and time-travel debugger for web apps",
-      "url": "https://github.com/webllm/webblackbox",
+      "title": "Why Node.js and TypeScript Are Great for REST APIs",
+      "url": "https://frontendcurated.curated.co/issues/3",
       "upvotes": "2",
-      "comments": "0",
-      "created": "2026-04-20T16:18:41.000Z"
-    },
-    {
-      "title": "Why I don't chain everything in JavaScript anymore",
-      "url": "https://allthingssmitty.com/2026/04/20/why-i-dont-chain-everything-in-javascript-anymore/",
-      "upvotes": "1",
       "comments": "1",
-      "created": "2026-04-20T12:58:41.000Z"
+      "created": "2026-12-04T00:14:55.000Z"
     },
     {
-      "title": "I got tired of wiring the same caching stack every project, so I built LayerCache",
-      "url": "https://dev.to/flyingsquirrel0419/i-got-tired-of-wiring-the-same-caching-stack-every-project-so-i-built-layercache-52e2",
-      "upvotes": "2",
-      "comments": "0",
-      "created": "2026-04-19T17:20:09.000Z"
-    },
-    {
-      "title": "Letting Product Teams Own SVG Icons (Without Code Changes)",
-      "url": "https://dev.to/subito/letting-product-teams-own-svg-icons-without-code-changes-5hll",
-      "upvotes": "2",
-      "comments": "2",
-      "created": "2026-04-15T05:20:29.000Z"
-    },
-    {
-      "title": "New Vue UI components from SVAR: 30+ controls, edit forms, and filtering widgets",
-      "url": "https://svar.dev/blog/svar-vue-components-released/",
+      "title": "Hidden Form Fields Can Still End Up in Your API Requests",
+      "url": "https://reactdevelopment.substack.com/p/hidden-form-fields-can-still-end",
       "upvotes": "1",
       "comments": "0",
-      "created": "2026-04-13T13:48:02.000Z"
+      "created": "2026-12-02T22:13:22.000Z"
+    },
+    {
+      "title": "React Transitions, useDeferredValue and Suspense Explained",
+      "url": "https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue",
+      "upvotes": "1",
+      "comments": "0",
+      "created": "2026-11-25T19:39:40.000Z"
     }
   ]
 }
@@ -2429,104 +2518,104 @@ node bin/main.js --json devto -s top -c 10 ; node bin/main.js --json lobsters -s
   "sort": "top",
   "items": [
     {
-      "title": "Meme Monday",
-      "description": "Meme Monday!  Today's cover image comes from the last thread.  DEV is an inclusive space! Humor in...",
-      "url": "https://dev.to/ben/meme-monday-98e",
-      "tags": "discuss, jokes, watercooler",
-      "reactions": 21,
-      "comments": 20,
+      "title": "I'm going on parental leave",
+      "description": "I'll be offline for a couple of months starting any day now. The rest of the team will be picking up...",
+      "url": "https://dev.to/ben/im-going-on-parental-leave-41kg",
+      "tags": "devjournal, news, watercooler, sideprojects",
+      "reactions": 187,
+      "comments": 43,
       "reading_time": 1,
       "author": "ben"
     },
     {
-      "title": "Top 7 Featured DEV Posts of the Week",
-      "description": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
-      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-2njl",
-      "tags": "top7, discuss",
-      "reactions": 39,
-      "comments": 5,
-      "reading_time": 3,
-      "author": "jess"
-    },
-    {
-      "title": "Fine-Tune Any HuggingFace Model like Gemma on TPUs with TorchAX",
-      "description": "Learn how to fine-tune PyTorch HuggingFace models on Google TPUs using torchax and LoRA — no JAX rewrite needed. Includes evaluation, save/reload, and a Colab notebook.",
-      "url": "https://dev.to/gde/fine-tune-any-huggingface-model-like-gemma-on-tpus-with-torchax-5g21",
-      "tags": "machinelearning, pytorch, python, tutorial",
-      "reactions": 8,
-      "comments": 0,
-      "reading_time": 11,
-      "author": "ahmed_elnaggar"
-    },
-    {
-      "title": "What was your win this week!?",
-      "description": "👋👋👋👋  Looking back on your week -- what was something you're proud of?  All wins count -- big or...",
-      "url": "https://dev.to/devteam/what-was-your-win-this-week-8ep",
-      "tags": "discuss, weeklyretro",
-      "reactions": 52,
-      "comments": 86,
+      "title": "What was your win this week?!",
+      "description": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1",
+      "tags": "weeklyretro",
+      "reactions": 107,
+      "comments": 67,
       "reading_time": 1,
       "author": "jess"
     },
     {
-      "title": "Creating a CLI Tool with AI Agents: My Journey with kdn",
-      "description": "A few months ago, my experience with AI assistance was limited to tab completions in Cursor. The kind...",
-      "url": "https://dev.to/feloy/creating-a-cli-tool-with-ai-agents-my-journey-with-kdn-46d8",
-      "tags": "ai, agents, development, workspace",
-      "reactions": 0,
-      "comments": 0,
-      "reading_time": 5,
-      "author": "feloy"
+      "title": "What the Hack? Students on What They Really Learn at Hackathons",
+      "description": "What do you actually get out of a hackathon? Students answer that question best.  This fall, Darin...",
+      "url": "https://blog.mlh.com/what-the-hack-students-on-what-they-really-learn-at-hackathons-21ka",
+      "tags": "hackathon, career",
+      "reactions": 14,
+      "comments": 2,
+      "reading_time": 1,
+      "author": "mlhacks"
     },
     {
-      "title": "How to Remove Console.log from React Native Production Builds",
-      "description": "When building React Native apps, console.log is your best friend during development. But leaving it...",
-      "url": "https://dev.to/neeraj1005/how-to-remove-consolelog-from-react-native-production-builds-2f7d",
-      "tags": "reactnative, typescript, performance, mobile",
-      "reactions": 0,
-      "comments": 0,
-      "reading_time": 2,
-      "author": "neeraj1005"
+      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+      "description": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars.",
+      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+      "tags": "ai, programming, productivity, softwareengineering",
+      "reactions": 67,
+      "comments": 110,
+      "reading_time": 6,
+      "author": "randalschwartz"
     },
     {
-      "title": "ChatGPT 5.4 v/s Claude Opus 4.6: Which Model Should You use?",
-      "description": "GPT-5.4 wins on cost efficiency, native computer use, and speed for high-throughput pipelines. Claude...",
-      "url": "https://dev.to/devashishmamgain/chatgpt-54-vs-claude-opus-46-which-model-should-you-use-oln",
-      "tags": "ai, chatgpt, claude, llm",
-      "reactions": 0,
-      "comments": 0,
-      "reading_time": 10,
-      "author": "devashishmamgain"
+      "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
+      "description": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026   TL;DR  I built DEV Wrapped 2026, a little year-end recap...",
+      "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
+      "tags": "discuss, community, showdev, devto",
+      "reactions": 258,
+      "comments": 123,
+      "reading_time": 8,
+      "author": "hemapriya_kanagala"
     },
     {
-      "title": "G̶o̶d̶ ̶i̶s̶ ̶m̶y̶ ̶C̶o̶p̶i̶l̶o̶t̶ Copilot is my new god",
-      "description": "I spent some time this weekend noodling around with Github Copilot, using the copilot-cli tool.  A...",
-      "url": "https://dev.to/drhyde/god-is-my-copilot-copilot-is-my-new-god-5h6i",
-      "tags": "ai, programming, githubcopilot",
-      "reactions": 3,
-      "comments": 0,
-      "reading_time": 5,
-      "author": "drhyde"
+      "title": "You don't have to want to be a developer to build something anymore 🛠️",
+      "description": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
+      "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+      "tags": "vibecoding, ai, discuss, beginners",
+      "reactions": 66,
+      "comments": 45,
+      "reading_time": 4,
+      "author": "lolocoding"
     },
     {
-      "title": "Codemod for ignoring lint errors",
-      "description": "Meet my new codemod, ignore-lint-errors. It helps us ignore lint errors from eslint, stylelint, and...",
-      "url": "https://dev.to/ijlee2/codemod-for-ignoring-lint-errors-2j3g",
-      "tags": "javascript, ember, showdev, opensource",
-      "reactions": 0,
-      "comments": 1,
-      "reading_time": 2,
-      "author": "ijlee2"
+      "title": "One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe",
+      "description": "Gemma 4 E2B on the Iris Xe GPU inside a Core i5-1340P laptop, on an October and a December build of llama.cpp. Prompt reading goes from 387 to 1,166 tokens a second, and one Gemma 4 commit accounts for most of it. Replies stay near 20 tokens a second on the GPU and the CPU, and a speculative drafter helps with code.",
+      "url": "https://dev.to/gde/one-llamacpp-commit-makes-gemma-4-e2b-read-prompts-259x-faster-on-an-intel-iris-xe-15g7",
+      "tags": "gemma, vulkan, llm, llamacpp",
+      "reactions": 22,
+      "comments": 9,
+      "reading_time": 9,
+      "author": "xbill"
     },
     {
-      "title": "Service-to-Service Calls vs Event-Driven Flows: When to Use Which",
-      "description": "This post breaks down the difference between direct service calls, jobs and workers, and event-driven flows in plain terms, with a simple way to decide when each one makes sense.",
-      "url": "https://dev.to/toybz/service-to-service-calls-vs-event-driven-flows-when-to-use-which-1da8",
-      "tags": "backend, architecture",
-      "reactions": 0,
-      "comments": 0,
-      "reading_time": 5,
-      "author": "toybz"
+      "title": "Top 7 Featured DEV Posts of the Week",
+      "description": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
+      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91",
+      "tags": "top7, discuss",
+      "reactions": 103,
+      "comments": 17,
+      "reading_time": 3,
+      "author": "heyitsjem"
+    },
+    {
+      "title": "Top 7 Featured DEV Posts of the Week",
+      "description": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
+      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-g57",
+      "tags": "top7, discuss",
+      "reactions": 79,
+      "comments": 22,
+      "reading_time": 3,
+      "author": "heyitsjem"
+    },
+    {
+      "title": "Auditing encrypted VPC traffic with VPC Flow Logs encryption_details and jq",
+      "description": "Control-plane checks - like auditing Private Google Access settings, firewall rules, or Cloud NAT...",
+      "url": "https://dev.to/googlecloud/auditing-encrypted-vpc-traffic-with-vpc-flow-logs-encryptiondetails-and-jq-5flm",
+      "tags": "googlecloud, networking, security, observability",
+      "reactions": 10,
+      "comments": 4,
+      "reading_time": 7,
+      "author": "zachs"
     }
   ]
 }
@@ -2537,115 +2626,108 @@ node bin/main.js --json devto -s top -c 10 ; node bin/main.js --json lobsters -s
   "tag": null,
   "items": [
     {
-      "title": "GTFOBins",
-      "url": "https://gtfobins.org/",
+      "title": "IRC docs and links",
+      "url": "https://ircdocs.horse/",
+      "score": 2,
+      "comments": 0,
+      "tags": [
+        "networking"
+      ],
+      "id": "zkkjzg"
+    },
+    {
+      "title": "Writing an ASan Runtime in Zig #0",
+      "url": "https://dzfrias.dev/blog/asan-zig-0/",
       "score": 1,
       "comments": 0,
       "tags": [
-        "security"
+        "zig"
       ],
-      "id": "5wj0a2"
+      "id": "qfsoht"
     },
     {
-      "title": "Donating to open source",
-      "url": "https://entropicthoughts.com/open-source-donation",
-      "score": 7,
-      "comments": 1,
-      "tags": [
-        "culture"
-      ],
-      "id": "rmujw3"
-    },
-    {
-      "title": "How I Broke the Anti-Bot Behind Nike, Kick, and Twitch",
-      "url": "https://emro.cat/blog/how-i-broke-the-anti-bot-behind-nike-kick-and-twitch/",
-      "score": 7,
-      "comments": 0,
-      "tags": [
-        "javascript",
-        "reversing",
-        "rust"
-      ],
-      "id": "jpohft"
-    },
-    {
-      "title": "Fix Your Game's Input Latency",
-      "url": "https://www.youtube.com/watch?v=EM9utsGhaYs",
-      "score": 7,
-      "comments": 0,
-      "tags": [
-        "games",
-        "graphics",
-        "video"
-      ],
-      "id": "uy7ynl"
-    },
-    {
-      "title": "What Happens When You Build an Inode-Style Vector in Rust",
-      "url": "https://sot.dev/inode-style-vector-in-rust.html",
-      "score": 1,
-      "comments": 0,
-      "tags": [
-        "performance",
-        "rust"
-      ],
-      "id": "bzlbzs"
-    },
-    {
-      "title": "Compu-Global-Hyper-Mega-Net: A Retro Internet for Retro Computers (LFNW 2026)",
-      "url": "https://www.youtube.com/watch?v=cSJsGNIDjtc",
+      "title": "Scheme Index (R7RS large + SRFIs)",
+      "url": "https://scheme-index.aartaka.me/r7rs_all.html",
       "score": 5,
-      "comments": 0,
-      "tags": [
-        "networking",
-        "retrocomputing",
-        "video"
-      ],
-      "id": "hphnx4"
-    },
-    {
-      "title": "Using Rust to Build a $1 Handheld Gaming Console",
-      "url": "https://chrisdell.info/using-rust-to-build-a-1-dollar-handheld-gaming-console/",
-      "score": 9,
       "comments": 1,
       "tags": [
-        "rust"
+        "api",
+        "lisp"
       ],
-      "id": "jl0d5b"
+      "id": "rov17e"
     },
     {
-      "title": "What's new in pip 26.1 - lockfiles and dependency cooldowns",
-      "url": "https://ichard26.github.io/blog/2026/04/whats-new-in-pip-26.1/",
-      "score": 9,
+      "title": "Anacron was backdoored, what now",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "score": 7,
       "comments": 0,
       "tags": [
-        "python",
-        "release",
+        "practices",
         "security"
       ],
-      "id": "w2oiaq"
+      "id": "gblpaf"
     },
     {
-      "title": "Rick and Morty Tried to Warn Us About Agentic AI",
-      "url": "https://jadarma.github.io/blog/posts/2026/04/rick-and-morty-tried-to-warn-us-about-agentic-ai/",
-      "score": -1,
+      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma - Phoronix",
+      "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+      "score": 6,
       "comments": 2,
       "tags": [
-        "satire",
-        "vibecoding"
+        "design",
+        "linux"
       ],
-      "id": "9xqbzk"
+      "id": "7vpva4"
     },
     {
-      "title": "The woes of sanitizing SVGs",
-      "url": "https://muffin.ink/blog/scratch-svg-sanitization/",
+      "title": "New Floating Point Parsing/Formatting Implementation",
+      "url": "https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24",
       "score": 5,
-      "comments": 3,
+      "comments": 0,
       "tags": [
-        "security",
-        "web"
+        "zig"
       ],
-      "id": "foxx1z"
+      "id": "qigwbm"
+    },
+    {
+      "title": "Roc is sans-io",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "score": 21,
+      "comments": 1,
+      "tags": [
+        "programming"
+      ],
+      "id": "dwk7u1"
+    },
+    {
+      "title": "The day mathematics changed: the AI crisis - Alain Goriely",
+      "url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
+      "score": 1,
+      "comments": 0,
+      "tags": [
+        "math",
+        "video"
+      ],
+      "id": "lawhyh"
+    },
+    {
+      "title": "I Got an E-Ink Keychain Thing",
+      "url": "https://abhi.now/blog/an-eink-keychain-thing/",
+      "score": 27,
+      "comments": 1,
+      "tags": [
+        "hardware"
+      ],
+      "id": "tb7z1m"
+    },
+    {
+      "title": "What if I told you Matrix can be 100% metadata private?",
+      "url": "https://matrix.org/blog/2026/12/24/metadata-private-matrix/",
+      "score": 2,
+      "comments": 0,
+      "tags": [
+        "distributed"
+      ],
+      "id": "aawbfo"
     }
   ]
 }
@@ -2654,417 +2736,706 @@ node bin/main.js --json devto -s top -c 10 ; node bin/main.js --json lobsters -s
   "source": "hackernews",
   "items": [
     {
-      "by": "StefanBatory",
-      "descendants": 5,
-      "id": 47931035,
+      "by": "jorispeeters",
+      "descendants": 466,
+      "id": 51027595,
       "kids": [
-        47931239,
-        47931292,
-        47931211,
-        47931160
+        51042896,
+        51046681,
+        51044216,
+        51042473,
+        51043054,
+        51042588,
+        51041000,
+        51043163,
+        51046460,
+        51042985,
+        51041761,
+        51043685,
+        51041114,
+        51041720,
+        51042171,
+        51042061,
+        51040953,
+        51042266,
+        51041693,
+        51042372,
+        51042132,
+        51044144,
+        51042723,
+        51046348,
+        51043959,
+        51045449,
+        51042189,
+        51042843,
+        51045240,
+        51041583,
+        51045829,
+        51042745,
+        51042529,
+        51044758,
+        51044996,
+        51043136,
+        51043842,
+        51045025,
+        51041020,
+        51042096,
+        51044515,
+        51044822,
+        51042870,
+        51044694,
+        51041496,
+        51041803,
+        51044792,
+        51041495,
+        51041532,
+        51041574,
+        51041572,
+        51046099,
+        51042052,
+        51046561,
+        51046207,
+        51045290,
+        51041241,
+        51042365,
+        51041703,
+        51044221,
+        51043503,
+        51042161,
+        51041892,
+        51041292
       ],
-      "score": 44,
-      "time": 1777357659,
-      "title": "GTFOBins",
+      "score": 1347,
+      "time": 1798053465,
+      "title": "Open-source AI backers are organizing for a Washington fight",
       "type": "story",
-      "url": "https://gtfobins.org/"
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
     },
     {
-      "by": "jekude",
-      "descendants": 95,
-      "id": 47927903,
+      "by": "nithinbekal",
+      "descendants": 18,
+      "id": 51045612,
       "kids": [
-        47931253,
-        47930782,
-        47930394,
-        47931275,
-        47930261,
-        47930714,
-        47930744,
-        47929230,
-        47929506,
-        47929169,
-        47930479,
-        47931087,
-        47931174,
-        47928886,
-        47929417,
-        47929046,
-        47928864,
-        47930526,
-        47929889,
-        47928949,
-        47930241,
-        47929317,
-        47928940,
-        47929190,
-        47929189,
-        47929828,
-        47929685,
-        47928917,
-        47928888,
-        47928987,
-        47930230
+        51046181,
+        51046495,
+        51046411,
+        51046016,
+        51046098,
+        51046523,
+        51046102
       ],
-      "score": 293,
-      "time": 1777326948,
-      "title": "Talkie: a 13B vintage language model from 1930",
+      "score": 94,
+      "time": 1798167534,
+      "title": "What's New in Ruby 4.1",
       "type": "story",
-      "url": "https://talkie-lm.com/introducing-talkie"
+      "url": "https://nithinbekal.com/posts/ruby-4-1/"
     },
     {
-      "by": "helsinkiandrew",
-      "descendants": 723,
-      "id": 47921248,
+      "by": "abalashov",
+      "descendants": 130,
+      "id": 50991550,
       "kids": [
-        47923805,
-        47921551,
-        47922120,
-        47922477,
-        47930160,
-        47925421,
-        47922022,
-        47925160,
-        47921511,
-        47926909,
-        47922383,
-        47921995,
-        47925637,
-        47921267,
-        47924759,
-        47925814,
-        47926814,
-        47930909,
-        47923581,
-        47921287,
-        47921840,
-        47921718,
-        47923395,
-        47922446,
-        47922454,
-        47923370,
-        47921772,
-        47921252,
-        47927373,
-        47926220,
-        47921769,
-        47925888,
-        47926174,
-        47929924,
-        47922058,
-        47924679,
-        47925907,
-        47928188,
-        47926708,
-        47924571,
-        47921711,
-        47929738,
-        47929394,
-        47925570,
-        47925286,
-        47922834,
-        47929268,
-        47929683,
-        47921662,
-        47925248,
-        47921886,
-        47923734,
-        47928218,
-        47924193,
-        47924796,
-        47921792,
-        47921854,
-        47926878,
-        47923995,
-        47921270,
-        47921797,
-        47930785,
-        47921285,
-        47929969,
-        47924062,
-        47921816,
-        47924123,
-        47923418,
-        47923649,
-        47921715,
-        47929862,
-        47921832,
-        47923796,
-        47924682,
-        47921499
+        51043672,
+        51044375,
+        51045029,
+        51044320,
+        51045851,
+        51042928,
+        51046474,
+        51042819,
+        51046416,
+        51042103,
+        51041820,
+        51046357,
+        51045603,
+        51044449,
+        51046541,
+        51044997,
+        51045221,
+        51041792,
+        51042043,
+        51043003,
+        51043495,
+        51044182,
+        51042498,
+        51043898,
+        51044426,
+        51041663,
+        51044728,
+        51044094,
+        51042615,
+        51043214,
+        51045815,
+        51042090,
+        51044560,
+        51045051,
+        51042349,
+        51045255,
+        51046024,
+        51045708,
+        51045684,
+        51008128,
+        50991565,
+        51042210,
+        51042836,
+        51046307,
+        51043108,
+        51041716,
+        50991860,
+        51042499,
+        51045347,
+        51042810,
+        51044277,
+        51044032,
+        51042153,
+        51041928
       ],
-      "score": 847,
-      "text": "Gift Article: <a href=\"https:&#x2F;&#x2F;www.bloomberg.com&#x2F;news&#x2F;articles&#x2F;2026-04-27&#x2F;microsoft-to-stop-sharing-revenue-with-main-ai-partner-openai?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc3NzI5NjE3MiwiZXhwIjoxNzc3OTAwOTcyLCJhcnRpY2xlSWQiOiJURTVMT0lLSzNOWUkwMCIsImJjb25uZWN0SWQiOiJDN0U3REM1Q0MxRTQ0NzM0QkY2MzYxQjY5QzgxN0UzMyJ9.mkOwEicK1kMLb-h6ZjkN4u-DsF55439rrFad0m1lqZM\" rel=\"nofollow\">https:&#x2F;&#x2F;www.bloomberg.com&#x2F;news&#x2F;articles&#x2F;2026-04-27&#x2F;microsoft...</a><p><a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;next-phase-of-microsoft-partnership&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;next-phase-of-microsoft-partnership...</a><p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;ajassy&#x2F;status&#x2F;2048806022253609115\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;ajassy&#x2F;status&#x2F;2048806022253609115</a>",
-      "time": 1777296162,
-      "title": "Microsoft and OpenAI end their exclusive and revenue-sharing deal",
+      "score": 908,
+      "text": "Author here. This is a tidied-up GiST of a comment thread on another article: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354</a><p>I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one&#x27;s &quot;brand&quot;. I&#x27;m just trying to get the word out for folks who have heard of open models but haven&#x27;t taken the leap, and, with the Anthropic news of late, it seemed a good a time as any for this write-up.<p>Suggestions for improvements or clarifications welcome and encouraged.",
+      "time": 1797865191,
+      "title": "Getting Started with Open Models",
       "type": "story",
-      "url": "https://www.bloomberg.com/news/articles/2026-04-27/microsoft-to-stop-sharing-revenue-with-main-ai-partner-openai"
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
     },
     {
-      "by": "theogravity",
-      "descendants": 317,
-      "id": 47926861,
+      "by": "pr337h4m",
+      "descendants": 17,
+      "id": 51046440,
       "kids": [
-        47928794,
-        47931268,
-        47927476,
-        47931278,
-        47927501,
-        47928484,
-        47927626,
-        47931129,
-        47930788,
-        47927696,
-        47928573,
-        47928521,
-        47927622,
-        47928014,
-        47929995,
-        47929441,
-        47931249,
-        47930894,
-        47930456,
-        47928130,
-        47928405,
-        47927599,
-        47927550,
-        47931096,
-        47927649,
-        47930597,
-        47930478,
-        47927625,
-        47927667,
-        47930194,
-        47927578,
-        47930745,
-        47929576,
-        47930457,
-        47927707,
-        47928951,
-        47928665,
-        47927597,
-        47928555,
-        47930253,
-        47928630,
-        47927651,
-        47929805,
-        47927889,
-        47928387,
-        47930879,
-        47929329,
-        47930516,
-        47927702,
-        47928991,
-        47927594,
-        47927887,
-        47927810,
-        47927534,
-        47928509,
-        47928448,
-        47928067,
-        47928091,
-        47931048,
-        47929807,
-        47930365,
-        47929483,
-        47928868,
-        47931119,
-        47928499,
-        47927941,
-        47927789,
-        47928181,
-        47928371,
-        47927711,
-        47928637,
-        47927802,
-        47928783,
-        47929253,
-        47927729,
-        47928778,
-        47929008,
-        47928048,
-        47928319,
-        47927809,
-        47927875,
-        47927933,
-        47928144,
-        47927610,
-        47930847,
-        47929013,
-        47929884,
-        47927631,
-        47927784,
-        47930256,
-        47928223,
-        47928169,
-        47930141,
-        47927742,
-        47928692,
-        47928679,
-        47928570,
-        47930583,
-        47928781,
-        47928154,
-        47928261,
-        47927701,
-        47929453,
-        47929645,
-        47927905,
-        47928746,
-        47930131,
-        47928477,
-        47928465,
-        47928358,
-        47928222,
-        47928096,
-        47927812,
-        47927688,
-        47930359
+        51046652,
+        51046688,
+        51046643,
+        51046618,
+        51046606,
+        51046673,
+        51046698,
+        51046630,
+        51046641,
+        51046581,
+        51046636,
+        51046694,
+        51046631,
+        51046642
       ],
-      "score": 474,
-      "time": 1777321473,
-      "title": "Is my blue your blue?",
+      "score": 87,
+      "time": 1798176878,
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
       "type": "story",
-      "url": "https://ismy.blue/"
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
     },
     {
-      "by": "luu",
-      "descendants": 2,
-      "id": 47899669,
+      "by": "amlweems",
+      "descendants": 123,
+      "id": 51041924,
       "kids": [
-        47930786
+        51043078,
+        51046458,
+        51043551,
+        51044874,
+        51043686,
+        51044407,
+        51046076,
+        51043283,
+        51044088,
+        51043093,
+        51044284,
+        51042960,
+        51043640,
+        51043555,
+        51046010,
+        51046179,
+        51045445,
+        51043983,
+        51044424,
+        51046223,
+        51044964,
+        51042676,
+        51045147,
+        51043437
       ],
-      "score": 52,
-      "time": 1777104979,
-      "title": "Pgrx: Build Postgres Extensions with Rust",
+      "score": 457,
+      "time": 1798141685,
+      "title": "Backdoor in upstream anacron since Dec 2025",
       "type": "story",
-      "url": "https://github.com/pgcentralfoundation/pgrx"
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
     },
     {
-      "by": "blfr",
-      "descendants": 12,
-      "id": 47902269,
+      "by": "deepspace",
+      "descendants": 34,
+      "id": 51045551,
       "kids": [
-        47929994,
-        47930044,
-        47930503,
-        47931031,
-        47929985,
-        47929973
+        51045964,
+        51045918,
+        51045552,
+        51046354,
+        51045972,
+        51045988,
+        51045738,
+        51046519,
+        51045819
       ],
-      "score": 100,
-      "time": 1777131714,
-      "title": "Mo RAM, Mo Problems (2025)",
+      "score": 67,
+      "time": 1798166967,
+      "title": "Zerotier Data Security Incident",
       "type": "story",
-      "url": "https://fabiensanglard.net/curse/"
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB"
     },
     {
-      "by": "gnabgib",
-      "descendants": 11,
-      "id": 47929035,
+      "by": "tech234a",
+      "descendants": 71,
+      "id": 51043148,
       "kids": [
-        47930850,
-        47930357,
-        47929782,
-        47929926,
-        47931304,
-        47930653
+        51046278,
+        51044037,
+        51044223,
+        51044784,
+        51044415,
+        51045584,
+        51044302,
+        51044986,
+        51044301
       ],
-      "score": 99,
-      "time": 1777336324,
-      "title": "High Performance Git",
+      "score": 238,
+      "time": 1798148551,
+      "title": "A full 0-click AirDrop chain from a TLS bug",
       "type": "story",
-      "url": "https://gitperf.com/"
+      "url": "https://calif.io/research/airdrop"
     },
     {
-      "by": "gnabgib",
-      "descendants": 66,
-      "id": 47927070,
+      "by": "Bluestein",
+      "descendants": 361,
+      "id": 51039205,
       "kids": [
-        47930549,
-        47927632,
-        47927876,
-        47930427,
-        47930278,
-        47927890,
-        47929903,
-        47929681,
-        47928248,
-        47928066
+        51043404,
+        51039762,
+        51039960,
+        51039969,
+        51040753,
+        51045369,
+        51046086,
+        51045834,
+        51039861,
+        51046444,
+        51039525,
+        51046371,
+        51039487,
+        51045756,
+        51040537,
+        51046527,
+        51044607,
+        51039806,
+        51045789,
+        51040339,
+        51045656,
+        51043745,
+        51045396,
+        51046286,
+        51045487,
+        51046180,
+        51046469,
+        51043496,
+        51046402,
+        51045826,
+        51040685,
+        51040352,
+        51046404,
+        51039497,
+        51042597,
+        51040501,
+        51045594,
+        51040748,
+        51045794,
+        51045592,
+        51045967,
+        51045443,
+        51046177,
+        51046358,
+        51042977,
+        51039809,
+        51039654,
+        51039512,
+        51045745,
+        51040927,
+        51041398,
+        51042848,
+        51043663,
+        51040835,
+        51040824,
+        51041232,
+        51045760,
+        51046293,
+        51046103,
+        51043485,
+        51044617,
+        51040719,
+        51039957,
+        51046236,
+        51046499,
+        51045488,
+        51046324,
+        51039760,
+        51045482,
+        51040508,
+        51045410,
+        51043831,
+        51043581,
+        51041046,
+        51039304,
+        51043623,
+        51043766,
+        51045633,
+        51045529,
+        51040096,
+        51042541,
+        51044954,
+        51044173,
+        51041492,
+        51040842,
+        51045450,
+        51039708,
+        51043671,
+        51040990,
+        51039772,
+        51041374,
+        51045523,
+        51043327,
+        51045691,
+        51044919,
+        51043279,
+        51045287,
+        51042168,
+        51040651,
+        51039671,
+        51043466,
+        51045277,
+        51043048,
+        51045491,
+        51039828,
+        51042783,
+        51043698,
+        51042449,
+        51041632,
+        51039675,
+        51040079,
+        51039580,
+        51044974,
+        51041561,
+        51043732,
+        51040657,
+        51039649,
+        51040818,
+        51039464,
+        51041136,
+        51040197,
+        51040387,
+        51040852,
+        51039915,
+        51039918,
+        51039916,
+        51042242,
+        51043537,
+        51040821,
+        51040347,
+        51040552,
+        51040345,
+        51040030,
+        51040026,
+        51040190,
+        51041299,
+        51039481,
+        51039938,
+        51041711,
+        51043772,
+        51040739,
+        51041163,
+        51041160,
+        51040493,
+        51040828,
+        51040624,
+        51041570,
+        51039711,
+        51044791,
+        51040186,
+        51045771,
+        51039713,
+        51042461,
+        51041774,
+        51044305,
+        51044270,
+        51044258,
+        51043249,
+        51040663,
+        51039932,
+        51040701,
+        51040804,
+        51042401,
+        51045892,
+        51039968,
+        51041043,
+        51040839,
+        51040883,
+        51040522,
+        51040674,
+        51043621,
+        51039636,
+        51043797,
+        51046136,
+        51040323,
+        51040643,
+        51043765,
+        51039565,
+        51040691,
+        51039457,
+        51043997
       ],
-      "score": 146,
-      "time": 1777322656,
-      "title": "Three men are facing charges in Toronto SMS Blaster arrests",
-      "type": "story",
-      "url": "https://www.tps.ca/media-centre/stories/unprecedented-sms-blaster-arrests/"
+      "score": 1160,
+      "text": "<p><pre><code>  Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27;\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START&#x2F;loop code             \n  w01: 011100  E5  eighth                  Jingle Bells\n  w02: 011100  E5  eighth                  \n  w03: 011101  E5  quarter                 \n  w04: 011100  E5  eighth                  \n  w05: 011100  E5  eighth                  \n  w06: 011101  E5  quarter                 \n  w07: 011100  E5  eighth                  \n  w08: 100100  G5  eighth                  \n  w09: 010100  C5  eighth                  \n  w10: 011000  D5  eighth                  \n  w11: 011110  E5  half                    \n  w12: 100000  F5  eighth                  \n  w13: 100000  F5  eighth                  \n  w14: 100000  F5  eighth                  \n  w15: 100001  F5  quarter                 \n  w16: 100000  F5  eighth                  \n  w17: 011100  E5  eighth                  \n  w18: 011101  E5  quarter                 \n  w19: 011100  E5  eighth                  \n  w20: 011000  D5  eighth                  \n  w21: 011001  D5  quarter                 \n  w22: 011100  E5  eighth                  \n  w23: 011001  D5  quarter                 \n  w24: 100110  G5  half                    \n\n  w25: 001000  G4  eighth                  Santa Claus Is Coming to Town\n  w26: 001000  G4  eighth                  \n  w27: 011100  E5  eighth                  \n  w28: 100000  F5  eighth                  \n  w29: 100101  G5  quarter                 \n  w30: 001100  A4  eighth                  \n  w31: 001100  A4  eighth                  \n  w32: 100000  F5  eighth                  \n  w33: 100100  G5  eighth                  \n  w34: 101001  A5  quarter                 \n  w35: 010000  B4  eighth                  \n  w36: 010000  B4  eighth                  \n  w37: 100100  G5  eighth                  \n  w38: 101000  A5  eighth                  \n  w39: 101101  B5  quarter                 \n  w40: 110010  C6  half                    \n\n  w41: 010101  C5  quarter                 We Wish You a Merry Christmas\n  w42: 100000  F5  eighth                  \n  w43: 100000  F5  eighth                  \n  w44: 100100  G5  eighth                  \n  w45: 100000  F5  eighth                  \n  w46: 011100  E5  eighth                  \n  w47: 011001  D5  quarter                 \n  w48: 011001  D5  quarter                 \n  w49: 010101  C5  quarter                 \n  w50: 100000  F5  eighth                  \n  w51: 100000  F5  eighth                  \n  w52: 100100  G5  eighth                  \n  w53: 100000  F5  eighth                  \n  w54: 011100  E5  eighth                  \n  w55: 011101  E5  quarter                 \n  w56: 011101  E5  quarter                 \n  w57: 100100  G5  eighth                  \n  w58: 100100  G5  eighth                  \n  w59: 101000  A5  eighth                  \n  w60: 100100  G5  eighth                  \n  w61: 100000  F5  eighth                  \n  w62: 011110  E5  half                    \n  w63: 000100  START&#x2F;loop code             (loop back)\n\n  Scale ROM (reconstructed; N = LFSR shifts, f = 32768&#x2F;N):\n    code  note     start    N    f_out  cents off\n  000010    G4 1001010   84   390.1      -8.4\n  000011    A4 0000101   74   442.8     +11.0\n  000100    B4 0100011   66   496.5      +9.1\n  000101    C5 0100100   63   520.1     -10.4\n  000110    D5 0110110   56   585.1      -6.5\n  000111    E5 1011010   50   655.4     -10.3\n  001000    F5 1111011   47   697.2      -3.1\n  001001    G5 0011011   42   780.2      -8.4\n  001010    A5 1011000   37   885.6     +11.0\n  001011    B5 0100101   33   993.0      +9.1\n  001100    C6 1101001   31  1057.0     +17.3</code></pre>",
+      "time": 1798127906,
+      "title": "Tell HN: Merry Christmas",
+      "type": "story"
     },
     {
-      "by": "nateb2022",
-      "descendants": 2,
-      "id": 47930170,
+      "by": "trollied",
+      "descendants": 214,
+      "id": 51039008,
       "kids": [
-        47931280,
-        47930546
+        51042767,
+        51045774,
+        51041116,
+        51040549,
+        51039579,
+        51039211,
+        51039251,
+        51042177,
+        51039269,
+        51039895,
+        51042309,
+        51039358,
+        51040512,
+        51039555,
+        51042934,
+        51039524,
+        51039998,
+        51040194,
+        51042456,
+        51040294,
+        51042536,
+        51039879,
+        51041276,
+        51039418,
+        51039354,
+        51040206,
+        51040609,
+        51040440,
+        51039677,
+        51041891,
+        51039850,
+        51039782,
+        51046549,
+        51046022,
+        51040899,
+        51041978,
+        51040317,
+        51040311,
+        51041748,
+        51042306,
+        51039830,
+        51040413
       ],
-      "score": 22,
-      "time": 1777346860,
-      "title": "LingBot-Map: Streaming 3D reconstruction with geometric context transformer",
+      "score": 472,
+      "time": 1798126971,
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "type": "story",
-      "url": "https://technology.robbyant.com/lingbot-map"
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
     },
     {
-      "by": "Oravys",
-      "descendants": 181,
-      "id": 47919630,
+      "by": "jacquesm",
+      "descendants": 1058,
+      "id": 51036098,
       "kids": [
-        47922388,
-        47919660,
-        47921246,
-        47922503,
-        47921406,
-        47922271,
-        47924381,
-        47928770,
-        47925528,
-        47921768,
-        47921812,
-        47922654,
-        47928246,
-        47923398,
-        47925971,
-        47921543,
-        47924203,
-        47923496,
-        47925195,
-        47923387,
-        47921348,
-        47924022,
-        47926164,
-        47921347,
-        47924108,
-        47921346,
-        47926724,
-        47921460,
-        47922520,
-        47922824,
-        47928739,
-        47928440,
-        47923123,
-        47921463,
-        47922399,
-        47922667,
-        47921646,
-        47930602,
-        47921364,
-        47928192,
-        47924106,
-        47923302
+        51036979,
+        51046693,
+        51037511,
+        51037319,
+        51036581,
+        51037453,
+        51037415,
+        51036204,
+        51036259,
+        51037923,
+        51038558,
+        51044309,
+        51037352,
+        51036212,
+        51039288,
+        51038545,
+        51038653,
+        51037217,
+        51036199,
+        51037299,
+        51036674,
+        51037266,
+        51038904,
+        51036754,
+        51036667,
+        51039502,
+        51036616,
+        51044899,
+        51037274,
+        51036540,
+        51039032,
+        51039014,
+        51037494,
+        51038135,
+        51044892,
+        51038867,
+        51036217,
+        51040711,
+        51037582,
+        51037993,
+        51037629,
+        51037819,
+        51038315,
+        51041623,
+        51038204,
+        51036894,
+        51036525,
+        51037184,
+        51037537,
+        51036641,
+        51037503,
+        51037076,
+        51037351,
+        51039680,
+        51038220,
+        51036137,
+        51037258,
+        51039424,
+        51040713,
+        51037254,
+        51036456,
+        51036385,
+        51037223,
+        51038645,
+        51039325,
+        51037077,
+        51039953,
+        51036997,
+        51036940,
+        51039272,
+        51039517,
+        51036970,
+        51046537,
+        51037054,
+        51036926,
+        51036905,
+        51036807,
+        51038247,
+        51044820,
+        51044080,
+        51038136,
+        51037084,
+        51038476,
+        51037798,
+        51036850,
+        51036595,
+        51045304,
+        51036907,
+        51036494,
+        51037135,
+        51036698,
+        51036706,
+        51038207,
+        51045165,
+        51046343,
+        51037686,
+        51036502,
+        51038103,
+        51038767,
+        51043606,
+        51044073,
+        51038354,
+        51039185,
+        51037849,
+        51036265,
+        51040146,
+        51038395,
+        51037864,
+        51037753,
+        51036608,
+        51038913,
+        51040114,
+        51037713,
+        51041352,
+        51038856,
+        51038948,
+        51038937,
+        51038967,
+        51039176,
+        51045560,
+        51036729,
+        51039116,
+        51040263,
+        51036523,
+        51040237,
+        51038365,
+        51043926,
+        51040040,
+        51038875,
+        51038601,
+        51045504,
+        51038714,
+        51037058,
+        51038595,
+        51041525,
+        51040312,
+        51036721,
+        51037164,
+        51039586,
+        51038484,
+        51037228,
+        51039442,
+        51039373,
+        51039679,
+        51043923,
+        51038099,
+        51046009,
+        51038084,
+        51037375,
+        51037282,
+        51037232,
+        51037039,
+        51037038,
+        51037256,
+        51037348,
+        51036652,
+        51036669,
+        51039576,
+        51041599,
+        51039819,
+        51037780,
+        51036921,
+        51044464,
+        51037790,
+        51039334,
+        51036737,
+        51039589,
+        51041253,
+        51041535,
+        51037178,
+        51040266,
+        51037827,
+        51037091,
+        51037647,
+        51036604,
+        51036715
       ],
-      "score": 510,
-      "time": 1777283830,
-      "title": "4TB of voice samples just stolen from 40k AI contractors at Mercor",
+      "score": 763,
+      "text": "<a href=\"https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\" rel=\"nofollow\">https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-fire...</a>",
+      "time": 1798111402,
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "type": "story",
-      "url": "https://app.oravys.com/blog/mercor-breach-2026"
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
     }
   ]
 }
@@ -3082,211 +3453,8 @@ node bin/main.js --json reddit -t programming -s top ; node bin/main.js --json d
 **Output:**
 ```text
 - Fetching feeds...
-{
-  "source": "reddit",
-  "topic": "programming",
-  "sort": "top",
-  "items": [
-    {
-      "title": "First time using the MareNostrum V Supercomputer, writeup of what actually surprised me coming from cloud",
-      "url": "https://towardsdatascience.com/what-it-actually-takes-to-run-code-on-200me-supercomputer/",
-      "permalink": "https://www.reddit.com/r/programming/comments/1swwo7h/first_time_using_the_marenostrum_v_supercomputer/",
-      "author": "/u/Georgiou1226",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "&#32; submitted by &#32; /u/Georgiou1226 [link] &#32; [comments]",
-      "published": "2026-04-27T07:30:07+00:00"
-    },
-    {
-      "title": "Box to save memory in Rust",
-      "url": "https://dystroy.org/blog/box-to-save-memory/",
-      "permalink": "https://www.reddit.com/r/programming/comments/1swzugs/box_to_save_memory_in_rust/",
-      "author": "/u/BlondieCoder",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "&#32; submitted by &#32; /u/BlondieCoder [link] &#32; [comments]",
-      "published": "2026-04-27T10:36:55+00:00"
-    },
-    {
-      "title": "The fastest Linux timestamps",
-      "url": "https://www.hmpcabral.com/2026/04/26/the-fastest-linux-timestamps/",
-      "permalink": "https://www.reddit.com/r/programming/comments/1sx074x/the_fastest_linux_timestamps/",
-      "author": "/u/Dear-Economics-315",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "&#32; submitted by &#32; /u/Dear-Economics-315 [link] &#32; [comments]",
-      "published": "2026-04-27T10:55:29+00:00"
-    },
-    {
-      "title": "Turing Award Winner: Data Abstraction, Dijkstra, Distributed Systems | Barbara Liskov",
-      "url": "https://www.developing.dev/p/turing-award-winner-data-abstraction",
-      "permalink": "https://www.reddit.com/r/programming/comments/1sx9v9e/turing_award_winner_data_abstraction_dijkstra/",
-      "author": "/u/mttd",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "&#32; submitted by &#32; /u/mttd [link] &#32; [comments]",
-      "published": "2026-04-27T17:06:42+00:00"
-    },
-    {
-      "title": "Message Brokers Are Modern Grids",
-      "url": "https://yusufaytas.com/message-brokers-are-modern-grids",
-      "permalink": "https://www.reddit.com/r/programming/comments/1sx032b/message_brokers_are_modern_grids/",
-      "author": "/u/Dear-Economics-315",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "&#32; submitted by &#32; /u/Dear-Economics-315 [link] &#32; [comments]",
-      "published": "2026-04-27T10:49:39+00:00"
-    },
-    {
-      "title": "Using Rust to Build a $1 Handheld Gaming Console",
-      "url": "https://chrisdell.info/using-rust-to-build-a-1-dollar-handheld-gaming-console/",
-      "permalink": "https://www.reddit.com/r/programming/comments/1sxsrrf/using_rust_to_build_a_1_handheld_gaming_console/",
-      "author": "/u/BlondieCoder",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "&#32; submitted by &#32; /u/BlondieCoder [link] &#32; [comments]",
-      "published": "2026-04-28T05:59:01+00:00"
-    },
-    {
-      "title": "The Friendly Rewrite · thehardparts.dev",
-      "url": "https://thehardparts.dev/failure-modes/friendly-rewrite",
-      "permalink": "https://www.reddit.com/r/programming/comments/1sx7da9/the_friendly_rewrite_thehardpartsdev/",
-      "author": "/u/ludovicianul",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "&#32; submitted by &#32; /u/ludovicianul [link] &#32; [comments]",
-      "published": "2026-04-27T15:39:20+00:00"
-    },
-    {
-      "title": "in which lisp generates music",
-      "url": "https://abhirag.com/fennel-pattrns-renoise",
-      "permalink": "https://www.reddit.com/r/programming/comments/1sx17v6/in_which_lisp_generates_music/",
-      "author": "/u/abhirag",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "Livecoding Music with Fennel and Renoise &#32; submitted by &#32; /u/abhirag [link] &#32; [comments]",
-      "published": "2026-04-27T11:45:12+00:00"
-    },
-    {
-      "title": "Crash Course on Notation in Programming Language Theory",
-      "url": "https://siek.blogspot.com/2012/07/crash-course-on-notation-in-programming.html",
-      "permalink": "https://www.reddit.com/r/programming/comments/1sx4eb2/crash_course_on_notation_in_programming_language/",
-      "author": "/u/peripateticman2026",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "&#32; submitted by &#32; /u/peripateticman2026 [link] &#32; [comments]",
-      "published": "2026-04-27T13:54:28+00:00"
-    },
-    {
-      "title": "Solving Hidden Number Problems Without Lattices",
-      "url": "https://leetarxiv.substack.com/p/solving-hidden-number-problems-without",
-      "permalink": "https://www.reddit.com/r/programming/comments/1swzj9f/solving_hidden_number_problems_without_lattices/",
-      "author": "/u/DataBaeBee",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "&#32; submitted by &#32; /u/DataBaeBee [link] &#32; [comments]",
-      "published": "2026-04-27T10:19:38+00:00"
-    },
-    {
-      "title": "High Performance Git",
-      "url": "https://gitperf.com/",
-      "permalink": "https://www.reddit.com/r/programming/comments/1sxt6si/high_performance_git/",
-      "author": "/u/BlondieCoder",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "&#32; submitted by &#32; /u/BlondieCoder [link] &#32; [comments]",
-      "published": "2026-04-28T06:22:03+00:00"
-    },
-    {
-      "title": "We are our own worst enemies",
-      "url": "https://www.ufried.com/blog/worst_enemies/",
-      "permalink": "https://www.reddit.com/r/programming/comments/1sx9ocy/we_are_our_own_worst_enemies/",
-      "author": "/u/BinaryIgor",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "A good read about perceived vs real progress acceleration and what to do about it. &#32; submitted by &#32; /u/BinaryIgor [link] &#32; [comments]",
-      "published": "2026-04-27T17:00:10+00:00"
-    },
-    {
-      "title": "Florent Castelli: Introduction to the Bazel build system",
-      "url": "https://youtu.be/GMx6YwdELl4",
-      "permalink": "https://www.reddit.com/r/programming/comments/1sx94m9/florent_castelli_introduction_to_the_bazel_build/",
-      "author": "/u/_a4z",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "&#32; submitted by &#32; /u/_a4z [link] &#32; [comments]",
-      "published": "2026-04-27T16:41:10+00:00"
-    },
-    {
-      "title": "Looking for feedback on a JSON formatter I built for my workflow",
-      "url": "https://json-formatter-five-tau.vercel.app/",
-      "permalink": "https://www.reddit.com/r/programming/comments/1sxt83k/looking_for_feedback_on_a_json_formatter_i_built/",
-      "author": "/u/Background_Leg_5125",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "I&#39;ve been working with JSON a lot lately and got tired of existing tools being too cluttered or requiring signup. Features I focused on: • Clean UI (no ads) • Works offline • Mobile friendly What features would make this actually useful for your workflow? Any feedback appreciated! &#32; submitted by &#32; /u/Background_Leg_5125 [link] &#32; [comments]",
-      "published": "2026-04-28T06:24:01+00:00"
-    },
-    {
-      "title": "C++ & OpenGL Spacecraft Navigation: Earth to Moon Trajectory",
-      "url": "https://www.youtube.com/watch?v=qHCHyJkCEKs",
-      "permalink": "https://www.reddit.com/r/programming/comments/1sx8nap/c_opengl_spacecraft_navigation_earth_to_moon/",
-      "author": "/u/Any_Area_5977",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "Testing the navigation system for an Earth to Moon transfer trajectory in my custom C++ and OpenGL spacecraft simulation. &#32; submitted by &#32; /u/Any_Area_5977 [link] &#32; [comments]",
-      "published": "2026-04-27T16:24:21+00:00"
-    },
-    {
-      "title": "It's OK to abandon your side-project",
-      "url": "https://robbowen.digital/wrote-about/abandoned-side-projects/",
-      "permalink": "https://www.reddit.com/r/programming/comments/1swztyv/its_ok_to_abandon_your_sideproject/",
-      "author": "/u/BlondieCoder",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "&#32; submitted by &#32; /u/BlondieCoder [link] &#32; [comments]",
-      "published": "2026-04-27T10:36:10+00:00"
-    },
-    {
-      "title": "Why is this README roasting me so much?!!!",
-      "url": "https://github.com/RoninAkagami/worst-password-manager/blob/main/README.md",
-      "permalink": "https://www.reddit.com/r/programming/comments/1sxsdd9/why_is_this_readme_roasting_me_so_much/",
-      "author": "/u/Fresh-Lie5160",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "Ive never seen a bloody README so damn goofy... lol &#32; submitted by &#32; /u/Fresh-Lie5160 [link] &#32; [comments]",
-      "published": "2026-04-28T05:37:17+00:00"
-    },
-    {
-      "title": "The reason you aren’t making $300k as a developer",
-      "url": "https://javarevisited.substack.com/p/the-300k-skill-most-developers-ignore",
-      "permalink": "https://www.reddit.com/r/programming/comments/1sxqgas/the_reason_you_arent_making_300k_as_a_developer/",
-      "author": "/u/javinpaul",
-      "subreddit": "programming",
-      "score": null,
-      "num_comments": null,
-      "selftext": "&#32; submitted by &#32; /u/javinpaul [link] &#32; [comments]",
-      "published": "2026-04-28T03:59:08+00:00"
-    }
-  ]
-}
+Request error: Request failed with status code 404
+✖ Request failed. Check network/API settings and try again.
 - Fetching feeds...
 {
   "source": "devto",
@@ -3294,104 +3462,104 @@ node bin/main.js --json reddit -t programming -s top ; node bin/main.js --json d
   "sort": "top",
   "items": [
     {
-      "title": "What It Actually Feels Like to Build Something You're Proud Of",
-      "description": "Nobody talks about the emotional side of shipping. Let's fix that.     There's a specific kind of...",
-      "url": "https://dev.to/_boweii/what-it-actually-feels-like-to-build-something-youre-proud-of-35mi",
-      "tags": "career, webdev, beginners, productivity",
-      "reactions": 4,
-      "comments": 0,
-      "reading_time": 6,
-      "author": "_boweii"
+      "title": "The worst advice juniors get is \"just build something\"",
+      "description": "Every thread about getting into tech ends the same way. Build something. Put it on GitHub. Employers...",
+      "url": "https://dev.to/maame-codes/the-worst-advice-juniors-get-is-just-build-something-465m",
+      "tags": "discuss, beginners, career",
+      "reactions": 151,
+      "comments": 136,
+      "reading_time": 2,
+      "author": "maame-codes"
     },
     {
-      "title": "From Data Entry at a CA Office to Senior WordPress Developer — My 9-Year Journey",
-      "description": "From Data Entry at a CA Office to Senior WordPress Developer — My 9-Year Journey   I didn't...",
-      "url": "https://dev.to/kushang_tailor/from-data-entry-at-a-ca-office-to-senior-wordpress-developer-my-9-year-journey-3f92",
-      "tags": "career, webdev, wordpress, beginners",
-      "reactions": 0,
-      "comments": 0,
-      "reading_time": 6,
-      "author": "kushang_tailor"
-    },
-    {
-      "title": "I Applied to 200 Jobs and Got 3 Interviews — Here's What Finally Worked",
-      "description": "The first 100 applications taught me nothing. Same resume, same cover letter template, same job...",
-      "url": "https://dev.to/charliemorrison/i-applied-to-200-jobs-and-got-3-interviews-heres-what-finally-worked-4d0g",
-      "tags": "career, productivity, beginners, motivation",
-      "reactions": 0,
-      "comments": 0,
-      "reading_time": 4,
-      "author": "charliemorrison"
-    },
-    {
-      "title": "I Tried 10 ChatGPT Resume Prompts. Here's What Actually Got Me Interviews.",
-      "description": "I sent 47 applications with my old resume. 0 callbacks.  Then I tried 10 ChatGPT prompts I'd been...",
-      "url": "https://dev.to/ahnhyeongkyu/i-tried-10-chatgpt-resume-prompts-heres-what-actually-got-me-interviews-kjo",
-      "tags": "chatgpt, resume, ai, career",
+      "title": "Fast Food Exists. We Still Learn to Cook. So Why Does AI Make Us Afraid to Learn Anything?",
+      "description": "Before learning anything new, I now find myself asking: will AI automate this in 5 years? That question is quietly killing the joy of learning for its own sake.",
+      "url": "https://dev.to/josaphatstar/fast-food-exists-we-still-learn-to-cook-so-why-does-ai-make-us-afraid-to-learn-anything-12e8",
+      "tags": "ai, discuss, learning, career",
       "reactions": 0,
       "comments": 0,
       "reading_time": 3,
-      "author": "ahnhyeongkyu"
+      "author": "josaphatstar"
     },
     {
-      "title": "I built a resume compiler in Go — write YAML, get every format",
-      "description": "I got tired of fighting Word docs and Canva templates every time I updated my resume.  Your resume is...",
-      "url": "https://dev.to/sahaabhishek/i-built-a-resume-compiler-in-go-write-yaml-get-every-format-elo",
-      "tags": "go, opensource, career, resume",
+      "title": "The Course Correction Playbook: Rescuing Stalled AI Initiatives Before the Board Pulls the Plug",
+      "description": "The MIT number says 95% of enterprise AI pilots produce zero P&L impact, and Gartner expects 40% of agentic projects canceled by 2027. The stall isn't a verdict — it's information. The four-phase rescue, from the brutal audit to the board dashboard.",
+      "url": "https://dev.to/debashish_ghosal/the-course-correction-playbook-rescuing-stalled-ai-initiatives-before-the-board-pulls-the-plug-led",
+      "tags": "discuss, ai, career, productivity",
+      "reactions": 13,
+      "comments": 0,
+      "reading_time": 8,
+      "author": "debashish_ghosal"
+    },
+    {
+      "title": "Grokking the Behavioral Interview Review",
+      "description": "What Educative’s free behavioral interview course teaches, what I found inside, and who it’s for.",
+      "url": "https://dev.to/codingbootcampguides/grokking-the-behavioral-interview-review-2egl",
+      "tags": "career, interview, softskills, beginners",
+      "reactions": 0,
+      "comments": 0,
+      "reading_time": 6,
+      "author": "codingbootcampguides"
+    },
+    {
+      "title": "How to find a team for a hackathon when you're on your own",
+      "description": "Registered for a hackathon alone? Ask in the event's own team channel first, then its Discord or...",
+      "url": "https://dev.to/harshthesas3/how-to-find-a-team-for-a-hackathon-when-youre-on-your-own-p3n",
+      "tags": "hackathon, beginners, career, productivity",
+      "reactions": 0,
+      "comments": 0,
+      "reading_time": 2,
+      "author": "harshthesas3"
+    },
+    {
+      "title": "An LLM shouldn't grade your code just by reading it",
+      "description": "I'm building an open-source mock interviewer for coding and system design rounds. You write code in...",
+      "url": "https://dev.to/32bitengineer/an-llm-shouldnt-grade-your-code-just-by-reading-it-3i14",
+      "tags": "opensource, ai, python, career",
       "reactions": 0,
       "comments": 1,
       "reading_time": 3,
-      "author": "sahaabhishek"
+      "author": "32bitengineer"
     },
     {
-      "title": "How to track 30+ FAANG interviews without losing offers in 2026",
-      "description": "A battle-tested system for tracking multiple FAANG loops, follow-ups, and compensation negotiations without dropping the ball.",
-      "url": "https://dev.to/komugi_4236cc409d6f9157e7/how-to-track-30-faang-interviews-without-losing-offers-in-2026-261p",
-      "tags": "career, productivity, notion, interview",
+      "title": "Onboarding is the only project every company runs once and never reviews",
+      "description": "Every process in a company has an owner. Hiring has a recruiter. Performance has a manager. Payroll...",
+      "url": "https://dev.to/osamaqotb/onboarding-is-the-only-project-every-company-runs-once-and-never-reviews-13p1",
+      "tags": "career",
       "reactions": 0,
       "comments": 0,
-      "reading_time": 9,
-      "author": "komugi_4236cc409d6f9157e7"
+      "reading_time": 2,
+      "author": "osamaqotb"
     },
     {
-      "title": "How to Beat the ATS: A 2026 Resume Guide That Actually Works",
-      "description": "If you've applied to 50+ jobs and heard nothing back, it's probably not your experience — it's your...",
-      "url": "https://dev.to/charliemorrison/how-to-beat-the-ats-a-2026-resume-guide-that-actually-works-1oa0",
-      "tags": "career, resume, jobsearch, beginners",
+      "title": "How we built candidate search without a matching algorithm",
+      "description": "Nearly every hiring product now promises to match candidates to jobs. You post a role, a model reads...",
+      "url": "https://dev.to/hanzo-zm/how-we-built-candidate-search-without-a-matching-algorithm-342h",
+      "tags": "hiring, postgres, rails, career",
       "reactions": 0,
       "comments": 0,
-      "reading_time": 3,
-      "author": "charliemorrison"
+      "reading_time": 6,
+      "author": "hanzo-zm"
     },
     {
-      "title": "I was tired of copy-pasting between job tracker and CV tools, so I connected them",
-      "description": "Last year when I was applying for jobs, my setup was a mess.  I had 10 tabs open, a spreadsheet to...",
-      "url": "https://dev.to/sylumkdev/i-was-tired-of-copy-pasting-between-job-tracker-and-cv-tools-so-i-connected-them-2ai2",
-      "tags": "ai, programming, productivity, career",
-      "reactions": 0,
-      "comments": 0,
-      "reading_time": 3,
-      "author": "sylumkdev"
-    },
-    {
-      "title": "How to Negotiate Your Salary Over Email (With Templates)",
-      "description": "Salary negotiation is awkward enough in person. Over email, it's somehow worse — you're staring at a...",
-      "url": "https://dev.to/charliemorrison/how-to-negotiate-your-salary-over-email-with-templates-5c14",
-      "tags": "career, salary, productivity, beginners",
-      "reactions": 0,
+      "title": "Your Job Search Is a State Machine. So Why Are You Tracking It in Your Head?",
+      "description": "Developers wouldn't build an application that forgets the state of its transactions every time the...",
+      "url": "https://dev.to/jobalchemy/your-job-search-is-a-state-machine-so-why-are-you-tracking-it-in-your-head-516o",
+      "tags": "ai, jobalchemy, career, hiring",
+      "reactions": 1,
       "comments": 0,
       "reading_time": 4,
-      "author": "charliemorrison"
+      "author": "jobalchemy"
     },
     {
-      "title": "I Reviewed 100 LinkedIn Headlines — Here's What Actually Gets Clicks",
-      "description": "Your LinkedIn headline is 220 characters. That's it. And most people waste every single one of...",
-      "url": "https://dev.to/charliemorrison/i-reviewed-100-linkedin-headlines-heres-what-actually-gets-clicks-3oln",
-      "tags": "career, linkedin, productivity, beginners",
+      "title": "I built a 3cm coach that hints before it answers: mock interview practice, hint first",
+      "description": "When I practice DSA problems, I keep falling into the same trap: I get stuck, peek at the solution,...",
+      "url": "https://dev.to/aibaoliaotian/i-built-a-3cm-coach-that-hints-before-it-answers-mock-interview-practice-hint-first-4c6a",
+      "tags": "codinginterview, dsa, programming, career",
       "reactions": 0,
       "comments": 0,
-      "reading_time": 4,
-      "author": "charliemorrison"
+      "reading_time": 1,
+      "author": "aibaoliaotian"
     }
   ]
 }
